@@ -3,68 +3,418 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Technology - Baztit Robotics</title>
+    <meta name="description" content="Own Manufacturing - Custom-developed photo separator solution for quality inspection and defect detection"/>
+    <title>Own Manufacturing - Baztit Robotics</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../icon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="../icon.ico">
+    <link rel="apple-touch-icon" href="../icon.ico">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
-    <script>
-        tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#0a2461", "accent": "#FF6B35", "secondary-accent": "#3BCEAC", "background-dark": "#0B1019" }, fontFamily: { "display": ["Montserrat", "sans-serif"], "body": ["Inter", "sans-serif"] } } } }
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0a2461",
+                        "accent": "#FF6B35",
+                        "secondary-accent": "#3BCEAC",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0B1019",
+                        "card-dark": "#151b26",
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        }
     </script>
+    
+    <!-- Custom Styles -->
     <link rel="stylesheet" href="../assets/css/main.css"/>
+    <link rel="stylesheet" href="../assets/css/components.css"/>
+    <link rel="stylesheet" href="../assets/css/utilities.css"/>
+    <link rel="stylesheet" href="../assets/css/animations.css"/>
 </head>
 <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-body">
-    <div class="relative min-h-screen flex flex-col">
-        <header class="fixed top-0 left-0 right-0 z-50 w-full bg-[#0a2461]/90 backdrop-blur-md border-b border-white/10">
-            <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
-                <a href="../index.html" class="flex items-center gap-3">
-                    <div class="flex size-10 items-center justify-center rounded bg-accent text-white">
-                        <span class="material-symbols-outlined text-[28px]">precision_manufacturing</span>
+    <div class="relative min-h-screen flex flex-col w-full overflow-x-hidden">
+        
+        <!-- Header -->
+        <header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 bg-[#050a1f] backdrop-blur-md border-b border-white/10">
+            <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8">
+                <div class="flex items-center gap-3">
+                    <a href="../index.html" class="flex items-center pt-[15px]">
+                        <img src="../logo.png" alt="Baztit Robotics" style="height: 173px; width: auto; object-fit: contain;">
+                    </a>
                     </div>
-                    <h1 class="text-white text-xl font-display font-bold">Baztit Robotics</h1>
-                </a>
                 <nav class="hidden md:flex items-center gap-10">
-                    <a class="text-gray-300 hover:text-white text-sm" href="solutions/">Solutions</a>
-                    <a class="text-gray-300 hover:text-white text-sm" href="technology.html">Technology</a>
-                    <a class="text-gray-300 hover:text-white text-sm" href="about.html">About</a>
-                    <a class="text-gray-300 hover:text-white text-sm" href="contact.html">Contact</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="solutions/">Solutions</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="industries/">Industries</a>
+                    <a class="text-white text-sm font-medium transition-colors" href="technology.html">Own Manufacturing</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="case-studies/">Case Studies</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="resources.html">Resources</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="contact.html">Contact</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a href="contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-10 px-6 text-white text-sm font-bold font-display tracking-wide uppercase">
+                        Request Quote
+                    </a>
+                </div>
+                <button class="mobile-menu-button md:hidden text-white" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <div class="mobile-menu hidden md:hidden fixed inset-0 z-50 bg-background-dark pt-20">
+                <nav class="flex flex-col gap-6 px-6 py-8">
+                    <a class="text-white text-lg font-medium transition-colors" href="solutions/">Solutions</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="industries/">Industries</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="technology.html">Own Manufacturing</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="case-studies/">Case Studies</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="resources.html">Resources</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="contact.html">Contact</a>
+                    <a href="contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-12 px-6 text-white text-base font-bold font-display tracking-wide uppercase mt-4">
+                        Request Quote
+                    </a>
                 </nav>
             </div>
         </header>
-        <section class="pt-32 pb-16 px-6 bg-gradient-to-b from-background-dark">
-            <div class="max-w-7xl mx-auto text-center">
-                <h1 class="text-white font-display font-bold text-5xl mb-6">Technology & Innovation</h1>
-                <p class="text-gray-300 text-xl">Cutting-edge technologies powering our solutions</p>
+
+        <!-- Hero Section -->
+        <section class="relative pt-32 pb-20 px-6 lg:px-8">
+            <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('../assets/images/products/photo-separator-1.jpeg');">
+                <div class="absolute inset-0 bg-[#0a2461]/80"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto">
+                <nav class="text-sm text-gray-300 mb-6" aria-label="Breadcrumb">
+                    <a href="../index.html" class="hover:text-white transition-colors">Home</a>
+                    <span class="mx-2">/</span>
+                    <span class="text-white">Own Manufacturing</span>
+                </nav>
+                <h1 class="text-white font-display font-bold text-5xl lg:text-6xl leading-tight mb-6">
+                    Own Manufacturing
+                </h1>
+                <p class="text-gray-200 text-xl max-w-3xl leading-relaxed mb-8">
+                    Custom-developed automation solutions designed and manufactured in-house. Our proprietary products integrate seamlessly with any production line.
+                </p>
             </div>
         </section>
-        <section class="py-24 px-6 bg-white dark:bg-background-dark">
+
+        <!-- Products Section -->
+        <section class="py-24 px-6 lg:px-8 bg-white dark:bg-background-dark">
             <div class="max-w-7xl mx-auto">
-                <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl mb-8">Our Technology Stack</h2>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                    <div class="p-6 border border-slate-200 dark:border-white/10 rounded-lg text-center">
-                        <div class="text-3xl font-bold text-accent mb-2">CV</div>
-                        <div class="text-sm text-slate-600 dark:text-gray-400">Computer Vision</div>
-                    </div>
-                    <div class="p-6 border border-slate-200 dark:border-white/10 rounded-lg text-center">
-                        <div class="text-3xl font-bold text-accent mb-2">AI</div>
-                        <div class="text-sm text-slate-600 dark:text-gray-400">AI & ML</div>
-                    </div>
-                    <div class="p-6 border border-slate-200 dark:border-white/10 rounded-lg text-center">
-                        <div class="text-3xl font-bold text-accent mb-2">PLC</div>
-                        <div class="text-sm text-slate-600 dark:text-gray-400">PLC Systems</div>
-                    </div>
-                    <div class="p-6 border border-slate-200 dark:border-white/10 rounded-lg text-center">
-                        <div class="text-3xl font-bold text-accent mb-2">IoT</div>
-                        <div class="text-sm text-slate-600 dark:text-gray-400">IoT Platforms</div>
+                <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-12 text-center">
+                    Our Products
+                </h2>
+                
+                <!-- Photo Separator Card -->
+                <div class="bg-slate-50 dark:bg-card-dark rounded-lg border border-slate-200 dark:border-white/10 overflow-hidden">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 p-8 lg:p-12">
+                        <!-- Left Column: Images and Video -->
+                        <div class="space-y-6">
+                            <div class="relative rounded-lg overflow-hidden">
+                                <img src="../assets/images/products/photo-separator-1.jpeg" alt="Photo Separator System" class="w-full h-auto rounded-lg">
+                            </div>
+                            <div class="relative rounded-lg overflow-hidden">
+                                <img src="../assets/images/products/photo-separator-2.jpeg" alt="Photo Separator Electronics" class="w-full h-auto rounded-lg">
+                            </div>
+                            <div class="relative rounded-lg overflow-hidden bg-black">
+                                <video controls class="w-full h-auto rounded-lg">
+                                    <source src="../assets/videos/sorting.mov" type="video/quicktime">
+                                    <source src="../assets/videos/sorting-2.mov" type="video/quicktime">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Column: Content -->
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                                        <span class="material-symbols-outlined text-[32px]">camera_enhance</span>
+                                    </div>
+                                    <h3 class="text-slate-900 dark:text-white text-3xl font-display font-bold">Photo Separator</h3>
+                                </div>
+                                <p class="text-slate-600 dark:text-gray-400 text-lg leading-relaxed mb-6">
+                                    Our proprietary photo separator solution uses visual object recognition on production lines to inspect and classify products, identifying quality items and defects, detecting imperfections, and automatically sorting defective items.
+                                </p>
+                            </div>
+
+                            <!-- Technical Specifications -->
+                            <div class="bg-slate-50 dark:bg-card-dark rounded-lg p-6 border border-slate-200 dark:border-white/10">
+                                <h4 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-4">Technical Specifications</h4>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="space-y-3">
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Processing Speed</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">Up to 10,000 items/hour</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Recognition Accuracy</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">99.5%+</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Camera Resolution</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">Up to 4K</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Detection Speed</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">&lt;50ms per item</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Object Size Range</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">1mm - 500mm</span>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-3">
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Operating Temperature</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">0°C to 50°C</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Interface</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">Ethernet, RS-485, Modbus</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Software Platform</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">Linux-based</span>
+                                        </div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-slate-600 dark:text-gray-400 text-sm">Installation</span>
+                                            <span class="text-slate-900 dark:text-white font-semibold text-right text-sm">Wall/ceiling mount</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Key Features -->
+                            <div class="space-y-4">
+                                <h4 class="text-slate-900 dark:text-white text-xl font-display font-bold">Key Features</h4>
+                                <div class="space-y-3">
+                                    <div class="flex items-start gap-3">
+                                        <span class="text-accent mt-1">✓</span>
+                                        <div>
+                                            <span class="text-slate-900 dark:text-white font-semibold">Universal Integration</span>
+                                            <p class="text-slate-600 dark:text-gray-400 text-sm">Designed to integrate seamlessly into any production process, regardless of object size, complexity, or defect detection requirements.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span class="text-accent mt-1">✓</span>
+                                        <div>
+                                            <span class="text-slate-900 dark:text-white font-semibold">Easy & Affordable</span>
+                                            <p class="text-slate-600 dark:text-gray-400 text-sm">Simple integration with existing production lines at a fraction of the cost of custom solutions.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span class="text-accent mt-1">✓</span>
+                                        <div>
+                                            <span class="text-slate-900 dark:text-white font-semibold">Flexible Separation Methods</span>
+                                            <p class="text-slate-600 dark:text-gray-400 text-sm">Supports both pneumatic nozzles for small particles and larger separators for bigger objects (e.g., apples) that divert items to separate collection zones.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Technical Specifications -->
+                            <div class="bg-white dark:bg-background-dark rounded-lg p-6 border border-slate-200 dark:border-white/10">
+                                <h4 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-4">Technical Details</h4>
+                                <div class="space-y-3">
+                                    <div class="flex justify-between items-start">
+                                        <span class="text-slate-600 dark:text-gray-400">Technology Base</span>
+                                        <span class="text-slate-900 dark:text-white font-semibold text-right">Computer Vision & Hikrobotics Cameras</span>
+                                    </div>
+                                    <div class="flex justify-between items-start">
+                                        <span class="text-slate-600 dark:text-gray-400">Electronics</span>
+                                        <span class="text-slate-900 dark:text-white font-semibold text-right">Custom-developed PCBs</span>
+                                    </div>
+                                    <div class="flex justify-between items-start">
+                                        <span class="text-slate-600 dark:text-gray-400">Starting Price</span>
+                                        <span class="text-slate-900 dark:text-white font-semibold text-right">From $10,000</span>
+                                    </div>
+                                    <div class="flex justify-between items-start">
+                                        <span class="text-slate-600 dark:text-gray-400">Development Time</span>
+                                        <span class="text-slate-900 dark:text-white font-semibold text-right">From 1 month</span>
+                                    </div>
+                                    <div class="flex justify-between items-start">
+                                        <span class="text-slate-600 dark:text-gray-400">Price Factors</span>
+                                        <span class="text-slate-900 dark:text-white font-semibold text-right">Production capacity & functionality</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CTA -->
+                            <div class="pt-4">
+                                <a href="contact.html" class="inline-flex items-center justify-center rounded-sm h-12 px-8 bg-accent hover:bg-accent/90 transition-all text-white text-base font-bold font-display uppercase tracking-wider shadow-lg">
+                                    Request Quote for Photo Separator
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-        <footer class="bg-background-dark border-t border-white/10 py-12 px-6">
-            <div class="max-w-7xl mx-auto text-center">
+
+        <!-- How It Works Section -->
+        <section class="py-24 px-6 lg:px-8 bg-slate-100 dark:bg-[#0F141F]">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-12 text-center">
+                    How It Works
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">visibility</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Visual Recognition</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Hikrobotics cameras capture images of objects on the production line. Our computer vision algorithms analyze each item in real-time.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">psychology</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Defect Detection</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            AI-powered algorithms identify defects, imperfections, and quality issues, classifying items as acceptable or defective.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">swap_horiz</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Automatic Sorting</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Defective items are automatically separated using pneumatic nozzles (for small particles) or mechanical separators (for larger objects).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="py-24 px-6 lg:px-8 bg-white dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-12 text-center">
+                    Why Choose Our Photo Separator?
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="flex size-16 items-center justify-center rounded-full bg-accent/10 text-accent mx-auto mb-4">
+                            <span class="material-symbols-outlined text-[40px]">link</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Easy Integration</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm">Seamlessly integrates with any production line, regardless of size or complexity.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="flex size-16 items-center justify-center rounded-full bg-accent/10 text-accent mx-auto mb-4">
+                            <span class="material-symbols-outlined text-[40px]">attach_money</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Affordable Solution</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm">Starting from $10,000, making quality control automation accessible to businesses of all sizes.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="flex size-16 items-center justify-center rounded-full bg-accent/10 text-accent mx-auto mb-4">
+                            <span class="material-symbols-outlined text-[40px]">schedule</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Fast Deployment</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm">Development and deployment from just 1 month, minimizing production downtime.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="flex size-16 items-center justify-center rounded-full bg-accent/10 text-accent mx-auto mb-4">
+                            <span class="material-symbols-outlined text-[40px]">precision_manufacturing</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Custom Electronics</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm">All PCBs and electronics are our own design, ensuring reliability and customization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 px-6 lg:px-8 bg-slate-100 dark:bg-[#0F141F]">
+            <div class="max-w-5xl mx-auto rounded-2xl bg-gradient-to-r from-primary to-[#05153f] p-10 md:p-16 text-center relative overflow-hidden shadow-2xl">
+                <div class="absolute top-0 right-0 -mt-10 -mr-10 w-64 h-64 bg-accent/20 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 -mb-10 -ml-10 w-64 h-64 bg-secondary-accent/10 rounded-full blur-3xl"></div>
+                <div class="relative z-10 flex flex-col items-center gap-6">
+                    <h2 class="text-white font-display font-bold text-3xl md:text-5xl leading-tight">
+                        Interested in Our Photo Separator Solution?
+                    </h2>
+                    <p class="text-gray-300 text-lg max-w-2xl mx-auto mb-4">
+                        Contact us to discuss your production line requirements and receive a custom quote tailored to your needs.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+                        <a href="contact.html" class="flex items-center justify-center rounded-sm h-12 px-8 bg-accent hover:bg-accent/90 transition-all text-white text-base font-bold font-display uppercase tracking-wider shadow-lg">
+                            Request Custom Quote
+                        </a>
+                        <a href="contact.html" class="flex items-center justify-center rounded-sm h-12 px-8 bg-transparent border border-white/30 hover:bg-white/10 transition-all text-white text-base font-bold font-display uppercase tracking-wider">
+                            Schedule Consultation
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-background-dark border-t border-white/10 py-12 px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-white font-display font-bold text-lg mb-4">Company</h3>
+                        <ul class="space-y-2">
+                            <li><a href="about.html#team" class="text-gray-500 hover:text-white text-sm transition-colors">Our Team</a></li>
+                            <li><a href="about.html#careers" class="text-gray-500 hover:text-white text-sm transition-colors">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-display font-bold text-lg mb-4">Solutions</h3>
+                        <ul class="space-y-2">
+                            <li><a href="solutions/" class="text-gray-500 hover:text-white text-sm transition-colors">All Solutions</a></li>
+                            <li><a href="solutions/vision-systems.html" class="text-gray-500 hover:text-white text-sm transition-colors">Vision Systems</a></li>
+                            <li><a href="solutions/integration-services.html" class="text-gray-500 hover:text-white text-sm transition-colors">Integration Services</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-display font-bold text-lg mb-4">Resources</h3>
+                        <ul class="space-y-2">
+                            <li><a href="case-studies/" class="text-gray-500 hover:text-white text-sm transition-colors">Case Studies</a></li>
+                            <li><a href="resources.html" class="text-gray-500 hover:text-white text-sm transition-colors">White Papers</a></li>
+                            <li><a href="faq.html" class="text-gray-500 hover:text-white text-sm transition-colors">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-display font-bold text-lg mb-4">Contact</h3>
+                        <ul class="space-y-2">
+                            <li><a href="tel:+971-XXX-XXXX" class="text-gray-500 hover:text-white text-sm transition-colors">+971-XXX-XXXX</a></li>
+                            <li><a href="mailto:info@baztit.com" class="text-gray-500 hover:text-white text-sm transition-colors">info@baztit.com</a></li>
+                            <li class="text-gray-500 text-sm">Dubai, UAE</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-3">
+                        <div class="flex size-8 items-center justify-center rounded bg-white/5 text-white">
+                            <span class="material-symbols-outlined text-[20px]">precision_manufacturing</span>
+                        </div>
                 <span class="text-gray-400 text-sm">© 2026 Baztit Robotics. All rights reserved.</span>
+                    </div>
+                </div>
             </div>
         </footer>
     </div>
+
+    <!-- JavaScript -->
     <script src="../assets/js/components/navigation.js"></script>
     <script src="../assets/js/main.js"></script>
 </body>

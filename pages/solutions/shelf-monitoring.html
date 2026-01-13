@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="description" content="AI Shelf Monitoring & Out-of-Stock Control - AI-powered shelf analytics for retail stores"/>
+    <title>AI Shelf Monitoring & Out-of-Stock Control - Baztit Robotics</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../../icon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="../../icon.ico">
+    <link rel="apple-touch-icon" href="../../icon.ico">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0a2461",
+                        "accent": "#FF6B35",
+                        "secondary-accent": "#3BCEAC",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0B1019",
+                        "card-dark": "#151b26",
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../../assets/css/main.css"/>
+    <link rel="stylesheet" href="../../assets/css/components.css"/>
+    <link rel="stylesheet" href="../../assets/css/utilities.css"/>
+    <link rel="stylesheet" href="../../assets/css/animations.css"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-body">
+    <div class="relative min-h-screen flex flex-col w-full overflow-x-hidden">
+        
+        <!-- Header -->
+        <header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 bg-[#050a1f] backdrop-blur-md border-b border-white/10">
+            <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8">
+                <div class="flex items-center gap-3">
+                    <a href="../../index.html" class="flex items-center pt-[15px]">
+                        <img src="../../logo.png" alt="Baztit Robotics" style="height: 173px; width: auto; object-fit: contain;">
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-10">
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="index.html">Solutions</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="../industries/">Industries</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="../technology.html">Own Manufacturing</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="../case-studies/">Case Studies</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="../resources.html">Resources</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="../contact.html">Contact</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a href="../contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-10 px-6 text-white text-sm font-bold font-display tracking-wide uppercase">
+                        Request Quote
+                    </a>
+                </div>
+                <button class="mobile-menu-button md:hidden text-white" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <div class="mobile-menu hidden md:hidden fixed inset-0 z-50 bg-background-dark pt-20">
+                <nav class="flex flex-col gap-6 px-6 py-8">
+                    <a class="text-white text-lg font-medium transition-colors" href="index.html">Solutions</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="../industries/">Industries</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="../technology.html">Own Manufacturing</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="../case-studies/">Case Studies</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="../resources.html">Resources</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="../contact.html">Contact</a>
+                    <a href="../contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-12 px-6 text-white text-base font-bold font-display tracking-wide uppercase mt-4">
+                        Request Quote
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="relative pt-32 pb-20 px-6 lg:px-8">
+            <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1920&h=1080&fit=crop');">
+                <div class="absolute inset-0 bg-[#0a2461]/80"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto">
+                <nav class="text-sm text-gray-300 mb-6" aria-label="Breadcrumb">
+                    <a href="../../index.html" class="hover:text-white transition-colors">Home</a>
+                    <span class="mx-2">/</span>
+                    <a href="index.html" class="hover:text-white transition-colors">Solutions</a>
+                    <span class="mx-2">/</span>
+                    <span class="text-white">AI Shelf Monitoring</span>
+                </nav>
+                <h1 class="text-white font-display font-bold text-5xl lg:text-6xl leading-tight mb-6">
+                    AI Shelf Monitoring & Out-of-Stock Control
+                </h1>
+                <p class="text-gray-200 text-xl max-w-3xl leading-relaxed mb-8">
+                    AI-powered shelf analytics for retail stores. Monitors planogram compliance, detects empty spaces, tracks SKU availability, and generates reports to improve merchandising
+                </p>
+                <a href="../contact.html" class="inline-flex items-center justify-center rounded-sm h-14 px-8 bg-accent hover:bg-accent/90 transition-all text-white text-base font-bold font-display uppercase tracking-wider shadow-lg">
+                    Request Custom Quote
+                </a>
+            </div>
+        </section>
+
+        <!-- Overview Section -->
+        <section class="py-24 px-6 lg:px-8 bg-white dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-6">
+                            What is AI Shelf Monitoring?
+                        </h2>
+                        <p class="text-slate-600 dark:text-gray-400 text-lg leading-relaxed mb-4">
+                            Our AI shelf monitoring systems use computer vision and machine learning to automatically analyze retail shelves. Cameras or mobile devices scan shelves, and AI models detect SKUs, count quantities, identify empty spaces, and verify planogram compliance.
+                        </p>
+                        <p class="text-slate-600 dark:text-gray-400 text-lg leading-relaxed mb-4">
+                            These systems help retailers reduce out-of-stock situations, improve planogram compliance, optimize merchandising, and generate actionable insights. They integrate with POS/ERP systems to provide real-time inventory visibility and automated alerts.
+                        </p>
+                        <div class="space-y-3 mt-6">
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent mt-1">✓</span>
+                                <span class="text-slate-600 dark:text-gray-400">Real-time inspection at production speeds</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent mt-1">✓</span>
+                                <span class="text-slate-600 dark:text-gray-400">AI-powered defect detection with high accuracy</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent mt-1">✓</span>
+                                <span class="text-slate-600 dark:text-gray-400">Seamless integration with existing systems</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-accent mt-1">✓</span>
+                                <span class="text-slate-600 dark:text-gray-400">Comprehensive analytics and reporting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop" alt="AI Shelf Monitoring System - Retail Store Shelves" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Features -->
+        <section class="py-24 px-6 lg:px-8 bg-slate-100 dark:bg-[#0F141F]">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-4">
+                        Key Features
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">storefront</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Shelf Image Analysis</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            AI analyzes shelf photos from smartphones or fixed cameras to identify SKUs, count quantities, and detect empty spaces in real-time.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">warning</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Out-of-Stock Detection</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Automatically detects empty shelf spaces and missing products, sending instant alerts to store managers and restocking systems.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">checklist</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Planogram Compliance</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Verifies shelf layouts match planogram specifications, identifies misplaced products, and generates compliance reports for merchandising teams.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">smartphone</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Mobile App Integration</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Store associates use mobile apps to scan shelves quickly. App guides scanning routes and provides instant feedback on shelf status.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">analytics</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Shelf Analytics Dashboard</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Comprehensive dashboard shows shelf-level inventory, out-of-stock trends, planogram compliance scores, and merchandising insights.
+                        </p>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-8 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-12 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <span class="material-symbols-outlined text-[32px]">link</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">POS/ERP Integration</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
+                            Integrates with POS systems and ERP platforms to sync inventory data, trigger restocking workflows, and improve demand forecasting.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Specifications -->
+        <section class="py-24 px-6 lg:px-8 bg-white dark:bg-background-dark">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-12 text-center">
+                    Technical Specifications
+                </h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 dark:bg-card-dark">
+                                <th class="border border-slate-300 dark:border-white/10 px-6 py-4 text-left text-slate-900 dark:text-white font-semibold">Specification</th>
+                                <th class="border border-slate-300 dark:border-white/10 px-6 py-4 text-left text-slate-900 dark:text-white font-semibold">Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white dark:bg-background-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">SKU Recognition Accuracy</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">97%+ recognition rate</td>
+                            </tr>
+                            <tr class="bg-slate-50 dark:bg-card-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Out-of-Stock Detection</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">95%+ accuracy</td>
+                            </tr>
+                            <tr class="bg-white dark:bg-background-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Scanning Speed</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">5-15 seconds per shelf section</td>
+                            </tr>
+                            <tr class="bg-slate-50 dark:bg-card-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Supported Devices</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">iOS, Android smartphones, fixed cameras</td>
+                            </tr>
+                            <tr class="bg-white dark:bg-background-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Planogram Compliance</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">90%+ compliance detection accuracy</td>
+                            </tr>
+                            <tr class="bg-slate-50 dark:bg-card-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Processing</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">Cloud-based AI processing</td>
+                            </tr>
+                            <tr class="bg-white dark:bg-background-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Integration</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">REST API, POS connectors, ERP systems</td>
+                            </tr>
+                            <tr class="bg-slate-50 dark:bg-card-dark">
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-600 dark:text-gray-400">Multi-Store Support</td>
+                                <td class="border border-slate-300 dark:border-white/10 px-6 py-4 text-slate-900 dark:text-white">Yes, centralized dashboard for chain management</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Applications & Use Cases -->
+        <section class="py-24 px-6 lg:px-8 bg-slate-100 dark:bg-[#0F141F]">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mb-12 text-center">
+                    Where It's Used
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white dark:bg-card-dark p-6 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-10 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                            <span class="material-symbols-outlined text-[24px]">bug_report</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Defect Detection</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+                            Identify surface defects, cracks, and imperfections in manufactured products
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">FMCG</span>
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Electronics</span>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-6 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-10 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                            <span class="material-symbols-outlined text-[24px]">sort</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Sorting & Classification</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+                            Automatically sort products by size, color, shape, or quality grade
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Food</span>
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Logistics</span>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-6 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-10 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                            <span class="material-symbols-outlined text-[24px]">qr_code_scanner</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Barcode/QR Reading</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+                            Read and verify barcodes, QR codes, and data matrix codes for traceability
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Pharma</span>
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Logistics</span>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-6 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-10 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                            <span class="material-symbols-outlined text-[24px]">straighten</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Measurement & Inspection</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+                            Precise dimensional measurement and geometric inspection of components
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Automotive</span>
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Electronics</span>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-card-dark p-6 rounded-lg border border-slate-200 dark:border-white/10">
+                        <div class="flex size-10 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                            <span class="material-symbols-outlined text-[24px]">check_circle</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-lg font-display font-bold mb-2">Assembly Verification</h3>
+                        <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+                            Verify correct assembly, component presence, and orientation
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Electronics</span>
+                            <span class="px-2 py-1 bg-slate-100 dark:bg-background-dark text-xs text-slate-600 dark:text-gray-400 rounded">Automotive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 px-6 lg:px-8 bg-background-dark">
+            <div class="max-w-5xl mx-auto rounded-2xl bg-gradient-to-r from-primary to-[#05153f] p-10 md:p-16 text-center relative overflow-hidden shadow-2xl">
+                <div class="relative z-10 flex flex-col items-center gap-6">
+                    <h2 class="text-white font-display font-bold text-3xl md:text-5xl leading-tight">
+                        Interested in AI Shelf Monitoring for Your Stores?
+                    </h2>
+                    <p class="text-gray-300 text-lg max-w-2xl mx-auto mb-4">
+                        Contact our engineering team to discuss your specific requirements and receive a custom solution proposal.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+                        <a href="../contact.html" class="flex items-center justify-center rounded-sm h-12 px-8 bg-accent hover:bg-accent/90 transition-all text-white text-base font-bold font-display uppercase tracking-wider shadow-lg">
+                            Get Custom Quote
+                        </a>
+                        <a href="../contact.html" class="flex items-center justify-center rounded-sm h-12 px-8 bg-transparent border border-white/30 hover:bg-white/10 transition-all text-white text-base font-bold font-display uppercase tracking-wider">
+                            Schedule Consultation
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-background-dark border-t border-white/10 py-12 px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-3">
+                        <div class="flex size-8 items-center justify-center rounded bg-white/5 text-white">
+                            <span class="material-symbols-outlined text-[20px]">precision_manufacturing</span>
+                        </div>
+                        <span class="text-gray-400 text-sm">© 2026 Baztit Robotics. All rights reserved.</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../../assets/js/components/navigation.js"></script>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>
+

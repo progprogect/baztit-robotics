@@ -21,6 +21,11 @@
     
     <title>Baztit Robotics - Industrial Automation Solutions</title>
     
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="icon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="icon.ico">
+    <link rel="apple-touch-icon" href="icon.ico">
+    
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -73,24 +78,19 @@
     <div class="relative min-h-screen flex flex-col w-full overflow-x-hidden">
         
         <!-- Header -->
-        <!--#include file="components/header.html" -->
-        <header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 bg-[#0a2461]/90 backdrop-blur-md border-b border-white/10">
+        <header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 bg-[#050a1f] backdrop-blur-md border-b border-white/10">
             <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8">
                 <div class="flex items-center gap-3">
-                    <a href="index.html" class="flex items-center gap-3">
-                        <div class="flex size-10 items-center justify-center rounded bg-accent text-white">
-                            <span class="material-symbols-outlined text-[28px]">precision_manufacturing</span>
-                        </div>
-                        <h1 class="text-white text-xl font-display font-bold tracking-tight">Baztit Robotics</h1>
+                    <a href="index.html" class="flex items-center pt-[15px]">
+                        <img src="logo.png" alt="Baztit Robotics" style="height: 173px; width: auto; object-fit: contain;">
                     </a>
                 </div>
                 <nav class="hidden md:flex items-center gap-10">
                     <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/solutions/">Solutions</a>
                     <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/industries/">Industries</a>
-                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/technology.html">Technology</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/technology.html">Own Manufacturing</a>
                     <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/case-studies/">Case Studies</a>
                     <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/resources.html">Resources</a>
-                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/about.html">About</a>
                     <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="pages/contact.html">Contact</a>
                 </nav>
                 <div class="hidden md:flex">
@@ -106,10 +106,9 @@
                 <nav class="flex flex-col gap-6 px-6 py-8">
                     <a class="text-white text-lg font-medium transition-colors" href="pages/solutions/">Solutions</a>
                     <a class="text-white text-lg font-medium transition-colors" href="pages/industries/">Industries</a>
-                    <a class="text-white text-lg font-medium transition-colors" href="pages/technology.html">Technology</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="pages/technology.html">Own Manufacturing</a>
                     <a class="text-white text-lg font-medium transition-colors" href="pages/case-studies/">Case Studies</a>
                     <a class="text-white text-lg font-medium transition-colors" href="pages/resources.html">Resources</a>
-                    <a class="text-white text-lg font-medium transition-colors" href="pages/about.html">About</a>
                     <a class="text-white text-lg font-medium transition-colors" href="pages/contact.html">Contact</a>
                     <a href="pages/contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-12 px-6 text-white text-base font-bold font-display tracking-wide uppercase mt-4">
                         Request Quote
@@ -139,7 +138,7 @@
                         for Production.
                     </h2>
                     <p class="text-gray-200 text-lg md:text-xl font-light leading-relaxed max-w-2xl text-shadow-sm">
-                        Streamline manufacturing with autonomous precision and scalable automation solutions designed for the factory of the future.
+                        We combine proven ready-made solutions with custom tuning for each production process, delivering stability, cost efficiency, rapid deployment, and seamless integration into your specific manufacturing workflows.
                     </p>
                     <div class="flex flex-wrap gap-4 pt-4">
                         <a href="pages/contact.html" class="flex min-w-[160px] items-center justify-center rounded-sm h-14 px-8 bg-accent hover:bg-accent/90 transition-all text-white text-base font-bold font-display uppercase tracking-wider shadow-lg shadow-accent/20">
@@ -153,18 +152,14 @@
             </div>
             <div class="relative z-20 w-full border-t border-white/10 bg-[#0a2461]/50 backdrop-blur-lg mt-auto">
                 <div class="max-w-7xl mx-auto px-6 lg:px-8 py-8">
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-white/10">
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-8 divide-x divide-white/10">
                         <div class="flex flex-col px-4 first:pl-0">
                             <span class="text-3xl md:text-4xl font-display font-bold text-white">10+</span>
                             <span class="text-sm text-gray-400 font-medium uppercase tracking-wide mt-1">Years Experience</span>
                         </div>
                         <div class="flex flex-col px-4">
-                            <span class="text-3xl md:text-4xl font-display font-bold text-white">500+</span>
-                            <span class="text-sm text-gray-400 font-medium uppercase tracking-wide mt-1">Units Deployed</span>
-                        </div>
-                        <div class="flex flex-col px-4">
-                            <span class="text-3xl md:text-4xl font-display font-bold text-white">99.9%</span>
-                            <span class="text-sm text-gray-400 font-medium uppercase tracking-wide mt-1">Uptime Guaranteed</span>
+                            <span class="text-3xl md:text-4xl font-display font-bold text-white">~50</span>
+                            <span class="text-sm text-gray-400 font-medium uppercase tracking-wide mt-1">Projects Completed</span>
                         </div>
                         <div class="flex flex-col px-4">
                             <span class="text-3xl md:text-4xl font-display font-bold text-white">24/7</span>
@@ -180,60 +175,56 @@
             <div class="max-w-7xl mx-auto">
                 <div class="flex flex-col lg:flex-row gap-16 items-start">
                     <div class="lg:w-1/3 space-y-6 sticky top-24">
-                        <span class="text-accent font-display font-bold uppercase tracking-wider text-sm">Why Choose Baztit?</span>
+                        <span class="text-accent font-display font-bold uppercase tracking-wider text-sm">Our Competitive Advantage</span>
                         <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight">
-                            We deliver end-to-end automation.
+                            Proven Solutions, Perfectly Tuned.
                         </h2>
                         <p class="text-slate-600 dark:text-gray-400 text-lg leading-relaxed">
-                            From initial concept to full-scale deployment, our engineering teams ensure your transition to Industry 4.0 is seamless, efficient, and tailored to your specific constraints.
+                            We combine ready-made solutions with custom tuning for each production process. This approach delivers stability, cost efficiency, rapid deployment, and seamless integration into your specific manufacturing workflows.
                         </p>
-                        <a class="inline-flex items-center gap-2 text-primary dark:text-white font-bold hover:text-accent transition-colors group" href="pages/about.html">
-                            Explore our process
-                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
-                        </a>
                     </div>
                     <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
                         <div class="group relative flex flex-col gap-6 rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark p-8 hover:border-accent/50 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5">
                             <div class="flex size-14 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-[#0B1019] transition-colors duration-300">
-                                <span class="material-symbols-outlined text-[32px]">factory</span>
+                                <span class="material-symbols-outlined text-[32px]">tune</span>
                             </div>
                             <div class="space-y-3">
-                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Full-Cycle Manufacturing</h3>
+                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Proven Solutions + Custom Tuning</h3>
                                 <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
-                                    We handle every step of the robotics lifecycle, from rapid prototyping in our labs to mass production deployment on your floor.
+                                    We leverage ready-made solutions and fine-tune them for each production process, ensuring stability, cost efficiency, and perfect integration into your specific workflows.
                                 </p>
                             </div>
                         </div>
                         <div class="group relative flex flex-col gap-6 rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark p-8 hover:border-accent/50 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5 md:mt-12">
                             <div class="flex size-14 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-[#0B1019] transition-colors duration-300">
-                                <span class="material-symbols-outlined text-[32px]">engineering</span>
+                                <span class="material-symbols-outlined text-[32px]">speed</span>
                             </div>
                             <div class="space-y-3">
-                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Custom Engineering</h3>
+                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Faster Deployment</h3>
                                 <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
-                                    Off-the-shelf solutions don't fit every problem. We tailor robotic architectures specifically for your spatial and operational constraints.
+                                    By starting with proven solutions and customizing them, we deliver faster implementation times while maintaining reliability and cost-effectiveness.
                                 </p>
                             </div>
                         </div>
                         <div class="group relative flex flex-col gap-6 rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark p-8 hover:border-accent/50 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5">
                             <div class="flex size-14 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-[#0B1019] transition-colors duration-300">
-                                <span class="material-symbols-outlined text-[32px]">verified</span>
+                                <span class="material-symbols-outlined text-[32px]">code</span>
                             </div>
                             <div class="space-y-3">
-                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Proven Track Record</h3>
+                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Custom Software & Integration</h3>
                                 <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
-                                    Trusted by Fortune 500 manufacturers to deliver reliable, high-uptime automation systems with zero tolerance for failure.
+                                    Beyond robotics, we develop custom software that seamlessly integrates with your existing production systems, connecting robots, legacy equipment, and enterprise systems for unified workflows.
                                 </p>
                             </div>
                         </div>
                         <div class="group relative flex flex-col gap-6 rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark p-8 hover:border-accent/50 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5 md:mt-12">
                             <div class="flex size-14 items-center justify-center rounded bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-[#0B1019] transition-colors duration-300">
-                                <span class="material-symbols-outlined text-[32px]">psychology</span>
+                                <span class="material-symbols-outlined text-[32px]">school</span>
                             </div>
                             <div class="space-y-3">
-                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Intelligent Vision</h3>
+                                <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold">Complete Training & Support</h3>
                                 <p class="text-slate-600 dark:text-gray-400 leading-relaxed">
-                                    Integrated AI-powered computer vision allows our robots to adapt to changing environments and product variations in real-time.
+                                    From implementation to staff training and ongoing support, we ensure your team is fully equipped to operate and maintain the automation systems.
                                 </p>
                             </div>
                         </div>
@@ -254,41 +245,113 @@
                         Manufacturing challenges that slow down production and increase costs
                     </p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
                         <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
-                            <span class="material-symbols-outlined text-[28px]">schedule</span>
+                            <span class="material-symbols-outlined text-[28px]">trending_up</span>
                         </div>
-                        <h3 class="text-white text-xl font-display font-bold">Manual Processes Slowing Production</h3>
+                        <h3 class="text-white text-xl font-display font-bold">Manual Processes Don't Scale</h3>
                         <p class="text-gray-400 leading-relaxed">
-                            Repetitive manual tasks create bottlenecks and reduce throughput. Our automation solutions eliminate these inefficiencies.
+                            As volumes grow, operations break down—delays, errors, and costs increase. Automation enables scaling without expanding your workforce.
                         </p>
                     </div>
                     <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
                         <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
-                            <span class="material-symbols-outlined text-[28px]">build</span>
+                            <span class="material-symbols-outlined text-[28px]">error</span>
                         </div>
-                        <h3 class="text-white text-xl font-display font-bold">Off-the-Shelf Solutions Don't Fit</h3>
+                        <h3 class="text-white text-xl font-display font-bold">High Cost of Errors</h3>
                         <p class="text-gray-400 leading-relaxed">
-                            Standard equipment doesn't match your unique production requirements. We design custom solutions tailored to your needs.
+                            Human error leads to defects, mis-sorting, incorrect shipments, and returns. Machine vision and robotics deliver consistent quality and repeatability.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">verified</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Inconsistent Product Quality</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Quality parameters are hard to control with manual packaging, assembly, or sorting. AI inspection monitors 100% of the flow and detects defects immediately.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">person_search</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Shortage of Qualified Operators</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Few people want to do complex, monotonous tasks. Robots handle routine work, while people focus on areas requiring flexibility and decision-making.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">schedule</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Long Order Fulfillment Cycle</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Manual picking, sorting, or packaging slows down the entire production cycle. Robots and automation reduce response time and delivery windows.
                         </p>
                     </div>
                     <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
                         <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
                             <span class="material-symbols-outlined text-[28px]">attach_money</span>
                         </div>
-                        <h3 class="text-white text-xl font-display font-bold">Expensive Implementation & Downtime</h3>
+                        <h3 class="text-white text-xl font-display font-bold">High Operational Costs</h3>
                         <p class="text-gray-400 leading-relaxed">
-                            Minimize production disruption with phased implementation and seamless integration into existing workflows.
+                            Manual operations require large staff and constant training. Robotics reduces long-term costs and improves profitability.
                         </p>
                     </div>
                     <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
                         <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
-                            <span class="material-symbols-outlined text-[28px]">link</span>
+                            <span class="material-symbols-outlined text-[28px]">analytics</span>
                         </div>
-                        <h3 class="text-white text-xl font-display font-bold">Poor Integration with Existing Systems</h3>
+                        <h3 class="text-white text-xl font-display font-bold">Lack of Process Data</h3>
                         <p class="text-gray-400 leading-relaxed">
-                            Our solutions integrate seamlessly with your legacy equipment and software through custom APIs and protocols.
+                            Many operations aren't measured, so they can't be improved. IoT + AI create a digital footprint and provide metrics for optimization.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">verified</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Quality & Safety Compliance Risks</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            In food, pharma, and FMCG, standards are strict. Computer vision and automated control improve compliance and transparency.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">tune</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Flexibility & Adaptation to Product Range</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Frequent changes in packaging or SKUs break manual processes. AI + computer vision help robots adapt to variability.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">account_tree</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Dependency on Human Factors</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Fatigue, staff turnover, and errors lead to inconsistent results. Robots ensure predictability and stable performance.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">shopping_cart</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Processes Not Ready for E-commerce Growth</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Online channels require fast picking and minimal errors. Automation delivers speed, accuracy, and order fulfillment transparency.
+                        </p>
+                    </div>
+                    <div class="group relative flex flex-col gap-4 rounded-lg border border-white/10 bg-card-dark p-8 hover:border-accent/50 transition-all duration-300">
+                        <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                            <span class="material-symbols-outlined text-[28px]">inventory</span>
+                        </div>
+                        <h3 class="text-white text-xl font-display font-bold">Difficulty Forecasting Inventory & Demand</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Without data and analytics, companies operate blindly, losing sales and overstocking. AI analytics make inventory manageable and transparent.
                         </p>
                     </div>
                 </div>
@@ -301,81 +364,48 @@
                 <div class="text-center mb-16">
                     <span class="text-accent font-display font-bold uppercase tracking-wider text-sm">How We Work</span>
                     <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mt-4">
-                        Our Approach
+                        Our Implementation Process
                     </h2>
                     <p class="text-slate-600 dark:text-gray-400 text-lg max-w-2xl mx-auto mt-6">
-                        From concept to deployment, we handle every step of the automation journey
+                        We visit your production facility, assess integration opportunities, design the solution, provide estimates, and execute seamless implementation with full training and support.
                     </p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     <div class="text-center">
-                        <div class="flex size-20 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-6">
-                            <span class="material-symbols-outlined text-[48px]">design_services</span>
+                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-4">
+                            <span class="text-2xl font-display font-bold text-secondary-accent">1</span>
                         </div>
-                        <h3 class="text-slate-900 dark:text-white text-2xl font-display font-bold mb-4">Design & Engineering</h3>
-                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
-                            Custom PCB design, software development, and system architecture tailored to your specific requirements.
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">On-Site Assessment</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed text-sm">
+                            We visit your production facility to understand your specific processes and identify integration opportunities.
                         </p>
-                        <ul class="text-left text-slate-600 dark:text-gray-400 space-y-2">
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>Custom PCB design</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>Software development</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>System architecture</span>
-                            </li>
-                        </ul>
                     </div>
                     <div class="text-center">
-                        <div class="flex size-20 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-6">
-                            <span class="material-symbols-outlined text-[48px]">precision_manufacturing</span>
+                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-4">
+                            <span class="text-2xl font-display font-bold text-secondary-accent">2</span>
                         </div>
-                        <h3 class="text-slate-900 dark:text-white text-2xl font-display font-bold mb-4">Manufacturing</h3>
-                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
-                            In-house production with rigorous quality testing and component assembly in our facilities.
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Design & Planning</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed text-sm">
+                            We design the solution by tuning proven systems to fit your exact production requirements and workflow.
                         </p>
-                        <ul class="text-left text-slate-600 dark:text-gray-400 space-y-2">
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>In-house production</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>Quality testing</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>Component assembly</span>
-                            </li>
-                        </ul>
                     </div>
                     <div class="text-center">
-                        <div class="flex size-20 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-6">
-                            <span class="material-symbols-outlined text-[48px]">settings</span>
+                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-4">
+                            <span class="text-2xl font-display font-bold text-secondary-accent">3</span>
                         </div>
-                        <h3 class="text-slate-900 dark:text-white text-2xl font-display font-bold mb-4">Implementation</h3>
-                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
-                            On-site integration, staff training, and ongoing support to ensure smooth operation.
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Estimate & Approval</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed text-sm">
+                            We provide detailed estimates and work with you to refine the solution before final approval and implementation.
                         </p>
-                        <ul class="text-left text-slate-600 dark:text-gray-400 space-y-2">
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>On-site integration</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>Staff training</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <span class="text-accent mt-1">•</span>
-                                <span>Ongoing support</span>
-                            </li>
-                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent mx-auto mb-4">
+                            <span class="text-2xl font-display font-bold text-secondary-accent">4</span>
+                        </div>
+                        <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Implementation & Training</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed text-sm">
+                            We implement the solution, integrate it seamlessly into your production, and train your staff for optimal operation.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -390,61 +420,86 @@
                         Core Solutions
                     </h2>
                     <p class="text-gray-400 text-lg max-w-2xl mx-auto mt-6">
-                        Comprehensive automation solutions for modern manufacturing
+                        Proven automation solutions tuned for your specific production processes
                     </p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <a href="pages/solutions/vision-systems.html" class="group relative overflow-hidden rounded-lg h-96 bg-cover bg-center transition-all duration-300 hover:scale-105" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=600&fit=crop');">
-                        <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 right-0 p-8">
-                            <div class="flex size-12 items-center justify-center rounded bg-accent/20 text-white mb-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                    <!-- Vision Inspection & Quality Control -->
+                    <a href="pages/solutions/vision-systems.html" class="group relative overflow-hidden rounded-lg bg-card-dark border border-white/10 hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 to-transparent"></div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
                                 <span class="material-symbols-outlined text-[32px]">visibility</span>
                             </div>
-                            <h3 class="text-white text-2xl font-display font-bold mb-2">Vision Systems & Quality Control</h3>
-                            <p class="text-gray-300 leading-relaxed">AI-powered computer vision for real-time quality inspection and defect detection</p>
-                            <span class="inline-flex items-center gap-2 text-accent font-semibold mt-4 group-hover:gap-4 transition-all">
-                                Learn More <span class="material-symbols-outlined">arrow_forward</span>
+                            <h3 class="text-white text-xl font-display font-bold mb-2">Vision Inspection & Quality Control</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                                AI-powered computer vision for real-time quality inspection and defect detection on production lines. Eliminates human error, reduces waste, and ensures compliance with food safety standards.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">FMCG</span>
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">Food & Beverages</span>
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">Pharma</span>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
                             </span>
                         </div>
                     </a>
-                    <a href="pages/solutions/robotics-arms.html" class="group relative overflow-hidden rounded-lg h-96 bg-cover bg-center transition-all duration-300 hover:scale-105" style="background-image: url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop');">
-                        <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 right-0 p-8">
-                            <div class="flex size-12 items-center justify-center rounded bg-accent/20 text-white mb-4">
+
+                    <!-- Robotic Packaging & Palletizing -->
+                    <a href="pages/solutions/robotics-arms.html" class="group relative overflow-hidden rounded-lg bg-card-dark border border-white/10 hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 to-transparent"></div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
                                 <span class="material-symbols-outlined text-[32px]">smart_toy</span>
                             </div>
-                            <h3 class="text-white text-2xl font-display font-bold mb-2">Robotics Arms & Automated Assembly</h3>
-                            <p class="text-gray-300 leading-relaxed">Precision robotic manipulators for automated assembly and material handling</p>
-                            <span class="inline-flex items-center gap-2 text-accent font-semibold mt-4 group-hover:gap-4 transition-all">
-                                Learn More <span class="material-symbols-outlined">arrow_forward</span>
+                            <h3 class="text-white text-xl font-display font-bold mb-2">Robotic Packaging & Palletizing</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                                Pick-and-place robots for automated packaging and palletizing. Handles multiple SKUs, reduces labor costs, improves speed and consistency, and eliminates ergonomic risks.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">FMCG</span>
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">Logistics</span>
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">E-commerce</span>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
                             </span>
                         </div>
                     </a>
-                    <a href="pages/solutions/control-systems.html" class="group relative overflow-hidden rounded-lg h-96 bg-cover bg-center transition-all duration-300 hover:scale-105" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop');">
-                        <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 right-0 p-8">
-                            <div class="flex size-12 items-center justify-center rounded bg-accent/20 text-white mb-4">
-                                <span class="material-symbols-outlined text-[32px]">memory</span>
+
+                    <!-- AMR Robots for Order Picking -->
+                    <a href="pages/solutions/amr-robots.html" class="group relative overflow-hidden rounded-lg bg-card-dark border border-white/10 hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 to-transparent"></div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">explore</span>
                             </div>
-                            <h3 class="text-white text-2xl font-display font-bold mb-2">Custom Control Systems & Software</h3>
-                            <p class="text-gray-300 leading-relaxed">Tailored control systems and software for seamless operation and integration</p>
-                            <span class="inline-flex items-center gap-2 text-accent font-semibold mt-4 group-hover:gap-4 transition-all">
-                                Learn More <span class="material-symbols-outlined">arrow_forward</span>
+                            <h3 class="text-white text-xl font-display font-bold mb-2">AMR Robots for Order Picking</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                                Autonomous mobile robots for warehouse order fulfillment. Brings shelves to operators (G2P) or follows picking routes, optimizing throughput and reducing errors in e-commerce operations.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">Logistics</span>
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">E-commerce</span>
+                                <span class="px-2 py-1 text-xs rounded bg-accent/10 text-accent">Warehouses</span>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
                             </span>
                         </div>
                     </a>
-                    <a href="pages/solutions/integration-services.html" class="group relative overflow-hidden rounded-lg h-96 bg-cover bg-center transition-all duration-300 hover:scale-105" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop');">
-                        <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 right-0 p-8">
-                            <div class="flex size-12 items-center justify-center rounded bg-accent/20 text-white mb-4">
-                                <span class="material-symbols-outlined text-[32px]">hub</span>
-                            </div>
-                            <h3 class="text-white text-2xl font-display font-bold mb-2">Integration Services</h3>
-                            <p class="text-gray-300 leading-relaxed">Seamless integration with existing production systems and legacy equipment</p>
-                            <span class="inline-flex items-center gap-2 text-accent font-semibold mt-4 group-hover:gap-4 transition-all">
-                                Learn More <span class="material-symbols-outlined">arrow_forward</span>
-                            </span>
-                        </div>
+                </div>
+                <div class="text-center">
+                    <a href="pages/solutions/index.html" class="inline-flex items-center gap-2 rounded-sm bg-accent hover:bg-accent/90 transition-all h-14 px-8 text-white text-base font-bold font-display uppercase tracking-wider shadow-lg shadow-accent/20">
+                        View All Solutions
+                        <span class="material-symbols-outlined">arrow_forward</span>
                     </a>
                 </div>
             </div>
@@ -492,7 +547,7 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="pages/case-studies/mcdonalds-queue-analytics.html" class="inline-flex items-center gap-2 text-accent font-bold hover:gap-4 transition-all">
+                        <a href="pages/case-studies/tire-recycling.html" class="inline-flex items-center gap-2 text-accent font-bold hover:gap-4 transition-all">
                             View Full Case Study <span class="material-symbols-outlined">arrow_forward</span>
                         </a>
                     </div>
@@ -501,59 +556,214 @@
         </section>
 
         <!-- Industries We Serve Section -->
-        <section class="relative w-full bg-background-dark py-24 px-6 lg:px-8">
+        <section class="relative w-full bg-white dark:bg-background-dark py-24 px-6 lg:px-8">
             <div class="max-w-7xl mx-auto">
                 <div class="text-center mb-16">
                     <span class="text-accent font-display font-bold uppercase tracking-wider text-sm">Industries</span>
-                    <h2 class="text-white font-display font-bold text-4xl lg:text-5xl leading-tight mt-4">
+                    <h2 class="text-slate-900 dark:text-white font-display font-bold text-4xl lg:text-5xl leading-tight mt-4">
                         Industries We Serve
                     </h2>
-                    <p class="text-gray-400 text-lg max-w-2xl mx-auto mt-6">
-                        Specialized automation solutions across diverse manufacturing sectors
+                    <p class="text-slate-600 dark:text-gray-400 text-lg max-w-2xl mx-auto mt-6">
+                        Specialized automation solutions tailored to your industry's unique challenges and processes
                     </p>
                 </div>
-                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-6">
-                    <a href="pages/industries/fmcg-food.html" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">restaurant</span>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- FMCG & Food & Beverages -->
+                    <a href="pages/industries/fmcg-food.html" class="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">FMCG & Food</span>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">restaurant</span>
+                            </div>
+                            <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">FMCG & Food & Beverages</h3>
+                            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Automation solutions for food production, packaging, and quality control. We address manual quality inspection bottlenecks, packaging inefficiencies, and palletizing challenges.
+                            </p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Vision inspection & quality control with AI</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Robotic packaging & palletizing (pick & place)</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Palletizing & depalletizing automation</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Explore Solutions <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </span>
+                        </div>
                     </a>
-                    <a href="pages/industries/pharmaceuticals.html" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">medication</span>
+
+                    <!-- Logistics, Warehouses & E-commerce -->
+                    <a href="pages/industries/logistics.html" class="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">Pharmaceuticals</span>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">local_shipping</span>
+                            </div>
+                            <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Logistics, Warehouses & E-commerce</h3>
+                            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Warehouse automation and order fulfillment solutions. We solve manual picking bottlenecks, sorting inefficiencies, and inventory control challenges in e-commerce and logistics operations.
+                            </p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">AMR robots for order picking</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Automated sortation systems</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Inventory control with computer vision</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Explore Solutions <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </span>
+                        </div>
                     </a>
-                    <a href="pages/industries/logistics.html" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">local_shipping</span>
+
+                    <!-- Retail -->
+                    <a href="pages/industries/retail.html" class="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">Logistics</span>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">storefront</span>
+                            </div>
+                            <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Retail</h3>
+                            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Front-office automation for retail stores. We address planogram compliance issues, out-of-stock problems, and shelf monitoring challenges that impact sales and customer satisfaction.
+                            </p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">AI shelf monitoring & out-of-stock control</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Planogram compliance tracking</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Inventory visibility & analytics</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Explore Solutions <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </span>
+                        </div>
                     </a>
-                    <a href="pages/industries/automotive.html" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">directions_car</span>
+
+                    <!-- Pharmaceuticals -->
+                    <a href="pages/industries/pharmaceuticals.html" class="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">Automotive</span>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">medication</span>
+                            </div>
+                            <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Pharmaceuticals</h3>
+                            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Precision automation for pharmaceutical manufacturing. We ensure compliance with strict quality standards, reduce contamination risks, and automate packaging and labeling processes.
+                            </p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Vision inspection & quality control</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Automated packaging & labeling</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Compliance & traceability systems</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Explore Solutions <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </span>
+                        </div>
                     </a>
-                    <a href="pages/industries/automotive.html" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">devices</span>
+
+                    <!-- Automotive -->
+                    <a href="pages/industries/automotive.html" class="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">Electronics</span>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">directions_car</span>
+                            </div>
+                            <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Automotive</h3>
+                            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Advanced automation for automotive manufacturing. We provide robotic assembly, quality inspection, and material handling solutions for production lines and component manufacturing.
+                            </p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Robotic assembly & material handling</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Quality inspection systems</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Palletizing & logistics automation</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Explore Solutions <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </span>
+                        </div>
                     </a>
-                    <a href="pages/industries/rubber-plastics.html" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">category</span>
+
+                    <!-- Rubber & Plastics -->
+                    <a href="pages/industries/rubber-plastics.html" class="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-card-dark hover:border-accent/50 transition-all duration-300">
+                        <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&h=400&fit=crop');">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">Rubber & Plastics</span>
-                    </a>
-                    <a href="pages/industries/" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-card-dark hover:border-accent/50 transition-all duration-300">
-                        <div class="flex size-16 items-center justify-center rounded-full bg-secondary-accent/10 text-secondary-accent group-hover:bg-secondary-accent group-hover:text-background-dark transition-colors">
-                            <span class="material-symbols-outlined text-[40px]">more_horiz</span>
+                        <div class="p-6">
+                            <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent mb-4">
+                                <span class="material-symbols-outlined text-[32px]">category</span>
+                            </div>
+                            <h3 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-3">Rubber & Plastics</h3>
+                            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Automation for rubber and plastics manufacturing. We address quality control challenges, packaging automation, and material handling needs in production environments.
+                            </p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Quality inspection & defect detection</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Automated packaging & palletizing</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span class="text-slate-600 dark:text-gray-400 text-sm">Material handling automation</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 text-accent font-semibold text-sm group-hover:gap-4 transition-all">
+                                Explore Solutions <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </span>
                         </div>
-                        <span class="text-white text-sm font-medium text-center">More Industries</span>
                     </a>
                 </div>
             </div>
@@ -638,9 +848,6 @@
                     <div>
                         <h3 class="text-white font-display font-bold text-lg mb-4">Company</h3>
                         <ul class="space-y-2">
-                            <li><a href="pages/about.html" class="text-gray-500 hover:text-white text-sm transition-colors">About Us</a></li>
-                            <li><a href="pages/about.html#team" class="text-gray-500 hover:text-white text-sm transition-colors">Our Team</a></li>
-                            <li><a href="pages/about.html#careers" class="text-gray-500 hover:text-white text-sm transition-colors">Careers</a></li>
                             <li><a href="pages/blog/" class="text-gray-500 hover:text-white text-sm transition-colors">Blog</a></li>
                             <li><a href="pages/contact.html" class="text-gray-500 hover:text-white text-sm transition-colors">Press & Media</a></li>
                         </ul>
