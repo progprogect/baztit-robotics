@@ -1,0 +1,5584 @@
+# ТЕХНИЧЕСКОЕ ЗАДАНИЕ НА РАЗРАБОТКУ САЙТА
+## Baztit Robotics
+
+---
+
+**Версия документа:** 1.0  
+**Дата:** 13 января 2026  
+**Заказчик:** Baztit Robotics  
+**Тип проекта:** Разработка корпоративного веб-сайта на WordPress
+
+---
+
+## СОДЕРЖАНИЕ
+
+1. [Общая информация о проекте](#1-общая-информация-о-проекте)
+2. [Цели и задачи сайта](#2-цели-и-задачи-сайта)
+3. [Целевая аудитория](#3-целевая-аудитория)
+4. [Позиционирование и УТП](#4-позиционирование-и-утп)
+5. [Техническая платформа](#5-техническая-платформа)
+6. [Структура сайта](#6-структура-сайта)
+7. [Дизайн и визуальная концепция](#7-дизайн-и-визуальная-концепция)
+8. [Анимации и интерактивные элементы](#8-анимации-и-интерактивные-элементы)
+9. [Функциональные требования](#9-функциональные-требования)
+10. [Требования к производительности](#10-требования-к-производительности)
+11. [SEO требования](#11-seo-требования)
+12. [Безопасность](#12-безопасность)
+13. [Интеграции](#13-интеграции)
+14. [Контент](#14-контент)
+15. [Этапы разработки](#15-этапы-разработки)
+16. [Требования к хостингу](#16-требования-к-хостингу)
+17. [Послепроектная поддержка](#17-послепроектная-поддержка)
+
+---
+
+## 1. ОБЩАЯ ИНФОРМАЦИЯ О ПРОЕКТЕ
+
+### 1.1. О компании
+
+**Название:** Baztit Robotics
+
+**Сфера деятельности:** Проектирование, производство и внедрение роботизированных и автоматизированных решений для промышленных предприятий.
+
+**Ключевые особенности бизнеса:**
+- Полный цикл производства: от проектирования систем и разработки PCB до программирования, сборки и внедрения
+- Собственное производство электроники и программного обеспечения
+- Кастомизация готовых решений под конкретные производственные линии
+- Разработка решений на заказ для уникальных задач
+- Интеграция с существующими производственными системами
+
+**География:**
+- ИП в Грузии
+- ООО в Беларуси
+- Основной рынок: ОАЭ (Dubai)
+- Фокус: MENA регион
+
+**Основные направления:**
+- Computer Vision системы и контроль качества
+- Роботизированные манипуляторы и автоматизированная сборка
+- Кастомные системы управления и ПО
+- Интеграционные услуги
+
+### 1.2. Предыстория проекта
+
+Компания имеет значительный опыт и реализованные кейсы (McDonald's, фотосепаратор для резиновых гранул), но только начинает формальный выход на рынок ОАЭ как бизнес. Требуется профессиональный веб-сайт как основа маркетинговой стратегии для привлечения первых клиентов в регионе.
+
+---
+
+## 2. ЦЕЛИ И ЗАДАЧИ САЙТА
+
+### 2.1. Бизнес-цели
+
+**Основная цель:** Генерация квалифицированных B2B лидов от производственных компаний в UAE и MENA регионе.
+
+**Метрики успеха (12 месяцев):**
+- 20-30 квалифицированных лидов в месяц
+- Конверсия посетителей в лиды: 3-5%
+- 70%+ лидов с оценкой качества 7+ из 10
+- 3,000-5,000 уникальных посетителей в месяц
+
+### 2.2. Маркетинговые задачи
+
+1. **Позиционирование** как гибкая альтернатива крупным поставщикам автоматизации
+2. **Демонстрация экспертизы** через кейсы и технический контент
+3. **Построение доверия** через подробное описание процессов и компетенций
+4. **Сегментация аудитории** по индустриям и типам решений
+5. **Сбор контактов** через lead magnets и формы
+
+### 2.3. Пользовательские задачи
+
+Сайт должен помочь посетителям:
+- Понять, чем Baztit отличается от конкурентов
+- Найти решение для своей индустрии/задачи
+- Оценить опыт и компетенции компании
+- Получить представление о процессе работы
+- Связаться с командой удобным способом
+
+---
+
+## 3. ЦЕЛЕВАЯ АУДИТОРИЯ
+
+### 3.1. Первичная аудитория (Primary)
+
+**Профиль 1: Директор по производству / Operations Manager**
+- Возраст: 35-55 лет
+- Образование: Техническое/Инженерное + MBA
+- Локация: UAE (Dubai, Abu Dhabi, Sharjah)
+- Индустрия: FMCG, Pharmaceuticals, Logistics, Automotive
+- Задачи: Повышение эффективности производства, снижение затрат, масштабирование
+- Pain points: Медленные процессы, высокие затраты на труд, низкая гибкость стандартных решений
+- Поведение: Ищет надежных подрядчиков, изучает кейсы, сравнивает предложения
+
+**Профиль 2: Главный инженер / Technical Lead**
+- Возраст: 30-50 лет
+- Образование: Инженерное (Automation, Robotics, Mechatronics)
+- Локация: UAE, GCC
+- Индустрия: Manufacturing, Production facilities
+- Задачи: Техническая оценка решений, интеграция с существующими системами
+- Pain points: Совместимость оборудования, надежность, техподдержка
+- Поведение: Изучает технические спецификации, анализирует стек технологий, оценивает компетенции команды
+
+### 3.2. Вторичная аудитория (Secondary)
+
+**Профиль 3: Владелец бизнеса / CEO**
+- Возраст: 40-60 лет
+- Локация: UAE, GCC
+- Фокус: ROI, стратегическое развитие, конкурентные преимущества
+- Принимает финальное решение о крупных инвестициях
+
+**Профиль 4: Procurement Manager / Закупщик**
+- Возраст: 30-45 лет
+- Задачи: Сбор предложений, сравнение цен, согласование контрактов
+- Поведение: Запрашивает коммерческие предложения, проверяет сертификации
+
+### 3.3. Сегментация по индустриям
+
+**Приоритетные индустрии:**
+1. FMCG & Food Production
+2. Pharmaceuticals & Healthcare
+3. Logistics & Warehousing
+4. Automotive & Electronics
+5. Rubber & Plastics Manufacturing
+
+---
+
+## 4. ПОЗИЦИОНИРОВАНИЕ И УТП
+
+### 4.1. Positioning Statement
+
+**"Agile Industrial Robotics - Custom Automation Solutions Engineered for Your Production Line"**
+
+**Русский:** "Гибкая промышленная робототехника - индивидуальные решения для вашего производства"
+
+### 4.2. Уникальное торговое предложение (УТП)
+
+**Основное УТП:**
+"В отличие от крупных производителей стандартного оборудования, мы создаем автоматизацию, идеально подходящую для ВАШЕЙ производственной линии - от проектирования плат до программного обеспечения и внедрения. Полный цикл. Под ключ."
+
+**Ключевые дифференциаторы:**
+
+1. **Полный цикл in-house** 
+   - PCB проектирование и производство
+   - Разработка ПО
+   - Сборка и тестирование
+   - Установка и интеграция
+   - = Полный контроль качества и сроков
+
+2. **Гибкость и кастомизация**
+   - Готовые решения адаптируются под конкретный процесс
+   - Разработка уникальных систем на заказ
+   - Быстрая итерация и изменения
+
+3. **Интеграция с legacy системами**
+   - Работаем с существующим оборудованием
+   - API и протоколы для любых систем
+   - Минимум простоев при внедрении
+
+4. **Прямой доступ к экспертизе**
+   - Общение напрямую с техническим директором
+   - Быстрые решения без бюрократии
+   - Прозрачность процессов
+
+### 4.3. Конкурентное окружение
+
+**Основные конкуренты:**
+- Крупные игроки: Siemens, ABB, Schneider Electric, Rockwell Automation
+- Локальные интеграторы в UAE
+- Импортеры готового оборудования
+
+**Наши преимущества vs крупных игроков:**
+- ✅ Быстрее (нет бюрократии)
+- ✅ Гибче (кастомизация под клиента)
+- ✅ Прозрачнее (полный цикл in-house)
+- ✅ Персонализированный сервис
+
+---
+
+## 5. ТЕХНИЧЕСКАЯ ПЛАТФОРМА
+
+### 5.1. CMS
+
+**Платформа:** WordPress 6.4 или выше
+
+**Обоснование выбора:**
+- Гибкость и расширяемость
+- Удобство управления контентом без технических знаний
+- Огромная экосистема плагинов
+- Отличные возможности для SEO
+- Надежность и безопасность (при правильной настройке)
+
+### 5.2. Технические требования
+
+**Язык программирования:**
+- PHP 8.1 или выше
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+
+**База данных:**
+- MySQL 8.0 или выше
+- Или MariaDB 10.6+
+
+**Веб-сервер:**
+- Apache 2.4+ с mod_rewrite
+- Или Nginx 1.20+
+
+**SSL/TLS:**
+- Обязателен SSL сертификат (минимум Let's Encrypt)
+- Принудительное перенаправление HTTP → HTTPS
+- HSTS заголовки
+
+### 5.3. Page Builder
+
+**Основной:** Elementor Pro 3.18+
+
+**Обоснование:**
+- Визуальное редактирование
+- Drag & drop интерфейс
+- Поддержка custom CSS/JS
+- Motion effects встроенно
+- Theme Builder для шаблонов
+- Popup Builder для lead magnets
+- Responsive редактирование
+
+**Альтернативы (на усмотрение разработчика):**
+- Oxygen Builder
+- Bricks Builder
+- GeneratePress + GenerateBlocks
+
+### 5.4. Обязательные плагины
+
+#### Производительность и оптимизация
+
+**WP Rocket** (премиум) - Кэширование
+- Page caching
+- Cache preloading
+- GZIP compression
+- Minification HTML/CSS/JS
+- Lazy loading images
+- Database optimization
+
+**Imagify** (премиум) - Оптимизация изображений
+- Автоматическая конвертация в WebP
+- Сжатие без потери качества
+- Resize больших изображений
+- Bulk optimization
+
+**Autoptimize** (бесплатный) - Оптимизация кода
+- Aggregate и minify CSS/JS
+- Inline critical CSS
+- Defer non-critical JavaScript
+
+#### SEO
+
+**Rank Math Pro** (премиум) или **Yoast SEO Premium**
+- SEO анализ страниц
+- XML sitemap
+- Schema markup (JSON-LD)
+- Breadcrumbs
+- Redirect manager
+- Local SEO (если нужен)
+
+**Schema Pro** (опционально, если не используется Rank Math)
+- Rich snippets
+- Organization schema
+- Product schema
+- Review schema
+
+#### Безопасность
+
+**Wordfence Security** (премиум)
+- Firewall
+- Malware scanning
+- Two-factor authentication
+- Login security
+- Real-time traffic monitoring
+
+**iThemes Security Pro** (альтернатива)
+- Брутфорс защита
+- File change detection
+- Strong password enforcement
+- 2FA
+
+#### Формы и лидогенерация
+
+**WPForms Pro** или **Gravity Forms**
+- Drag & drop form builder
+- Multi-step forms
+- Conditional logic
+- File uploads
+- Payment integration (если нужно)
+- Anti-spam (reCAPTCHA, hCaptcha)
+- Email notifications
+- CRM integrations
+
+**OptinMonster** (опционально)
+- Exit-intent popups
+- Slide-in forms
+- Lead magnets
+- A/B testing
+
+#### Анимации и визуальные эффекты
+
+**Premium Addons for Elementor**
+- Lottie animations widget
+- Particles effect
+- Advanced carousel
+- Advanced buttons with hover effects
+
+**JetElements** (от Crocoblock)
+- Animated boxes
+- Advanced heading effects
+- Timeline widget
+- Pricing tables
+
+**Essential Addons for Elementor**
+- Interactive animations
+- Data tables
+- Team member showcases
+
+#### Backup и восстановление
+
+**UpdraftPlus Premium**
+- Scheduled backups
+- Remote storage (Google Drive, Dropbox, S3)
+- Easy restore
+- Migration support
+
+**WP Time Capsule** (альтернатива)
+- Incremental backups
+- Staging environment
+
+#### Email
+
+**WP Mail SMTP Pro**
+- SMTP configuration
+- Email logs
+- Multiple providers support (SendGrid, Mailgun, Amazon SES)
+
+#### Аналитика
+
+**MonsterInsights Pro**
+- Google Analytics integration
+- Dashboard reporting
+- Event tracking
+- eCommerce tracking (если нужно)
+- Form tracking
+
+**Google Site Kit** (бесплатный, дополнительно)
+- Search Console integration
+- PageSpeed insights
+- Analytics dashboard
+
+#### Многоязычность (если требуется)
+
+**WPML** (премиум)
+- Multilingual support
+- Translation management
+- Language switcher
+- SEO for multilingual sites
+
+**Polylang** (бесплатный) + **Polylang Pro** (альтернатива)
+
+#### Прочие необходимые плагины
+
+**Advanced Custom Fields (ACF) Pro**
+- Custom post types
+- Custom fields для Case Studies, Solutions, Team
+- Flexible content layouts
+- Repeater fields
+
+**Custom Post Type UI** (если не используется код)
+- Создание CPT через интерфейс
+
+**Redirection**
+- 301 redirects management
+- 404 monitoring
+- Redirect logs
+
+**Safe SVG**
+- Безопасная загрузка SVG файлов
+- Sanitization
+
+**WP Fastest Cache** (альтернатива WP Rocket, если бюджет ограничен)
+
+**Really Simple SSL**
+- Автоматическая настройка SSL
+- Mixed content fixer
+
+### 5.5. Дополнительные опциональные плагины
+
+**Smush Pro** (альтернатива Imagify)
+**ShortPixel** (альтернатива для изображений)
+**Lottie Player** (для Lottie анимаций)
+**Calendly** (букирование встреч)
+**HubSpot** (CRM integration)
+**Tawk.to** (live chat, бесплатный)
+**WP Rollback** (откат плагинов при проблемах)
+
+### 5.6. Технологии для анимаций
+
+**JavaScript библиотеки (подключаются отдельно):**
+
+1. **GSAP (GreenSock Animation Platform) 3.12+**
+   - ScrollTrigger plugin
+   - Smooth scrolling animations
+   - Timeline animations
+
+2. **Three.js** (для 3D элементов)
+   - 3D модели роботов
+   - Интерактивные сцены
+   - WebGL эффекты
+
+3. **Particles.js** или **tsParticles**
+   - Технологичный фон с частицами
+   - Интерактивные particle эффекты
+
+4. **AOS (Animate On Scroll)**
+   - Простые scroll animations
+   - Fade, slide, zoom эффекты
+
+5. **Typed.js**
+   - Эффект печатной машинки
+   - Для hero section
+
+6. **Swiper.js**
+   - Современные слайдеры
+   - Touch-friendly
+   - Параллакс эффекты
+
+7. **Chart.js** или **ApexCharts**
+   - Анимированные графики
+   - Для отображения результатов
+
+8. **Lottie Web Player**
+   - JSON анимации
+   - Легковесные векторные анимации
+
+### 5.7. Шрифты
+
+**Основные шрифты:**
+- **Заголовки:** Inter Bold или Montserrat Bold
+- **Основной текст:** Inter Regular или Open Sans
+- **Технические данные:** Roboto Mono
+
+**Загрузка:**
+- Google Fonts (с локальным хостингом для GDPR)
+- Или самостоятельный хостинг .woff2 файлов
+- Font Display: swap
+
+---
+
+## 6. СТРУКТУРА САЙТА
+
+### 6.1. Архитектура сайта (Sitemap)
+
+```
+HOME (Главная)
+│
+├── SOLUTIONS (Решения)
+│   ├── Vision Systems & Quality Control
+│   ├── Robotics Arms & Automated Assembly
+│   ├── Custom Control Systems & Software
+│   └── Integration Services
+│
+├── INDUSTRIES (Индустрии)
+│   ├── FMCG & Food Production
+│   ├── Pharmaceuticals
+│   ├── Logistics & Warehousing
+│   ├── Automotive & Electronics
+│   ├── Rubber & Plastics
+│   └── Other Manufacturing
+│
+├── TECHNOLOGY (Технологии)
+│   ├── Our Tech Stack
+│   ├── R&D Approach
+│   ├── Quality Assurance
+│   └── Manufacturing Capabilities
+│
+├── CASE STUDIES (Кейсы)
+│   ├── [Listing page - фильтруемый]
+│   ├── McDonald's Queue Analytics
+│   ├── Photoseparator Project
+│   └── [Future case studies]
+│
+├── RESOURCES (Ресурсы)
+│   ├── BLOG (Блог)
+│   ├── White Papers & Downloads
+│   ├── Videos & Webinars
+│   └── FAQ
+│
+├── ABOUT (О компании)
+│   ├── Our Story
+│   ├── Team
+│   ├── Capabilities
+│   ├── Certifications & Partners
+│   └── Careers
+│
+└── CONTACT (Контакты)
+    ├── Contact Form
+    ├── Request Quote
+    └── Schedule Consultation
+```
+
+### 6.2. Навигация (Header)
+
+**Структура главного меню:**
+
+```
+[LOGO: Baztit Robotics]
+
+Solutions ▼  |  Industries ▼  |  Technology  |  Case Studies  |  Resources ▼  |  About  |  Contact
+
+[CTA Button: Request Quote]
+```
+
+**Dropdown меню:**
+
+**Solutions:**
+- Vision Systems & Quality Control
+- Robotics Arms & Assembly
+- Control Systems & Software
+- Integration Services
+- [View All Solutions →]
+
+**Industries:**
+- FMCG & Food Production
+- Pharmaceuticals
+- Logistics & Warehousing
+- Automotive & Electronics
+- Rubber & Plastics
+- [View All Industries →]
+
+**Resources:**
+- Blog
+- Case Studies
+- White Papers
+- Videos & Webinars
+- FAQ
+
+**Mobile menu:**
+- Hamburger icon (☰)
+- Full-screen overlay
+- Большие кликабельные элементы
+- Accordion для submenu
+
+### 6.3. Footer
+
+**4-колоночная структура:**
+
+**Колонка 1: Company**
+- About Us
+- Our Team
+- Careers
+- Blog
+- Press & Media
+
+**Колонка 2: Solutions**
+- Vision Systems
+- Robotics & Assembly
+- Control Systems
+- Integration Services
+
+**Колонка 3: Resources**
+- Case Studies
+- White Papers
+- Videos
+- FAQ
+- Privacy Policy
+- Terms of Service
+
+**Колонка 4: Contact**
+- Request Quote Form (mini)
+- Phone: +971-XXX-XXXX
+- Email: info@baztit.com
+- Dubai, UAE
+- Social Media Icons:
+  - LinkedIn
+  - YouTube
+  - Instagram (optional)
+  - Twitter/X (optional)
+
+**Sub-footer:**
+```
+© 2026 Baztit Robotics. All rights reserved.  |  Made with ❤️ in Dubai
+```
+
+---
+
+## 7. ДИЗАЙН И ВИЗУАЛЬНАЯ КОНЦЕПЦИЯ
+
+### 7.1. Брендинг
+
+**Название:** Baztit Robotics
+
+**Логотип:** 
+- Основной: Горизонтальный (иконка + текст)
+- Альтернативный: Иконка отдельно (для favicon, social media)
+- Вертикальный: Для специальных применений
+- Монохромные версии: Черный и белый
+
+**Форматы логотипа:**
+- SVG (основной для веба)
+- PNG (с прозрачностью, разные размеры)
+- PDF/EPS (для печати)
+
+### 7.2. Цветовая палитра
+
+**Primary Colors:**
+
+```
+Deep Tech Blue: #0A2463
+RGB: 10, 36, 99
+Use: Основной цвет бренда, заголовки, акценты
+
+Electric Orange: #FF6B35
+RGB: 255, 107, 53
+Use: CTA кнопки, акценты, hover states
+```
+
+**Secondary Colors:**
+
+```
+Platinum: #E8E9EB
+RGB: 232, 233, 235
+Use: Фоны секций, разделители
+
+Charcoal: #36454F
+RGB: 54, 69, 79
+Use: Основной текст, темные элементы
+
+Light Blue: #3BCEAC
+RGB: 59, 206, 172
+Use: Дополнительные акценты, иконки
+
+White: #FFFFFF
+Use: Фон, текст на темном фоне
+
+Dark Background: #0D1B2A
+RGB: 13, 27, 42
+Use: Контрастные темные секции
+```
+
+**Gradient:**
+```
+Blue Gradient: linear-gradient(135deg, #0A2463 0%, #3BCEAC 100%)
+Orange Gradient: linear-gradient(135deg, #FF6B35 0%, #FFA500 100%)
+```
+
+### 7.3. Типографика
+
+**Заголовки (Headings):**
+
+```css
+H1: 
+  Font: Inter Bold / Montserrat Bold
+  Size: 56px (desktop) / 36px (mobile)
+  Line-height: 1.2
+  Color: #0A2463
+  Letter-spacing: -0.02em
+
+H2:
+  Font: Inter Bold
+  Size: 42px (desktop) / 28px (mobile)
+  Line-height: 1.3
+  Color: #0A2463
+
+H3:
+  Font: Inter SemiBold
+  Size: 32px (desktop) / 24px (mobile)
+  Line-height: 1.4
+  Color: #36454F
+
+H4:
+  Font: Inter SemiBold
+  Size: 24px (desktop) / 20px (mobile)
+  Line-height: 1.4
+
+H5:
+  Font: Inter Medium
+  Size: 20px (desktop) / 18px (mobile)
+
+H6:
+  Font: Inter Medium
+  Size: 18px (desktop) / 16px (mobile)
+```
+
+**Основной текст (Body Text):**
+
+```css
+Body:
+  Font: Inter Regular / Open Sans
+  Size: 18px (desktop) / 16px (mobile)
+  Line-height: 1.7
+  Color: #36454F
+  
+Small text:
+  Font: Inter Regular
+  Size: 14px
+  Line-height: 1.6
+  Color: #36454F
+  
+Technical specs:
+  Font: Roboto Mono
+  Size: 14px
+  Line-height: 1.8
+  Color: #36454F
+```
+
+**Кнопки и UI элементы:**
+
+```css
+Button text:
+  Font: Inter SemiBold
+  Size: 16px
+  Letter-spacing: 0.03em
+  Text-transform: none (или uppercase для акцента)
+```
+
+### 7.4. UI компоненты
+
+#### Кнопки (Buttons)
+
+**Primary Button:**
+```css
+Background: linear-gradient(135deg, #FF6B35 0%, #FFA500 100%)
+Color: #FFFFFF
+Border-radius: 8px
+Padding: 16px 32px
+Font: Inter SemiBold, 16px
+Box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3)
+
+Hover:
+  Transform: translateY(-2px) scale(1.02)
+  Box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4)
+  Transition: all 0.3s ease
+```
+
+**Secondary Button:**
+```css
+Background: transparent
+Color: #0A2463
+Border: 2px solid #0A2463
+Border-radius: 8px
+Padding: 14px 30px
+
+Hover:
+  Background: #0A2463
+  Color: #FFFFFF
+  Transform: translateY(-2px)
+```
+
+**Ghost Button:**
+```css
+Background: transparent
+Color: #FFFFFF
+Border: 2px solid #FFFFFF
+Border-radius: 8px
+Padding: 14px 30px
+
+Hover:
+  Background: rgba(255, 255, 255, 0.1)
+  Backdrop-filter: blur(10px)
+```
+
+#### Карточки (Cards)
+
+**Solution Card:**
+```css
+Background: #FFFFFF
+Border-radius: 16px
+Padding: 32px
+Box-shadow: 0 4px 24px rgba(10, 36, 99, 0.08)
+
+Hover:
+  Transform: translateY(-8px)
+  Box-shadow: 0 8px 40px rgba(10, 36, 99, 0.15)
+  Transition: all 0.4s ease
+
+Structure:
+  - Icon (Lottie animation, 64x64px)
+  - Title (H3)
+  - Description (2-3 lines)
+  - [Learn More →] link
+```
+
+**Case Study Card:**
+```css
+Background: #FFFFFF
+Border-radius: 16px
+Overflow: hidden
+Box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08)
+
+Structure:
+  - Featured Image (16:9 ratio, cover)
+  - Industry Badge (top-left overlay)
+  - Content padding: 24px
+    - Title (H4)
+    - Brief (2 lines, truncated)
+    - Results metrics (highlighted numbers)
+  - [Read Case Study →] CTA
+
+Hover:
+  Image: Scale(1.05)
+  Card: translateY(-4px)
+```
+
+**Team Member Card:**
+```css
+Background: #FFFFFF
+Border-radius: 12px
+Text-align: center
+
+Structure:
+  - Photo (circular, 150x150px)
+  - Name (H5)
+  - Position (Small text)
+  - LinkedIn icon (link)
+```
+
+#### Формы (Forms)
+
+**Input Fields:**
+```css
+Background: #FFFFFF
+Border: 2px solid #E8E9EB
+Border-radius: 8px
+Padding: 14px 18px
+Font: Inter Regular, 16px
+Color: #36454F
+
+Focus:
+  Border-color: #0A2463
+  Box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.1)
+  Outline: none
+
+Error:
+  Border-color: #FF6B35
+  
+Placeholder:
+  Color: #A0A0A0
+```
+
+**Labels:**
+```css
+Font: Inter Medium, 14px
+Color: #36454F
+Margin-bottom: 8px
+```
+
+**Textarea:**
+```css
+Same as input
+Min-height: 120px
+Resize: vertical
+```
+
+**Checkbox/Radio:**
+```css
+Custom styled
+Accent color: #FF6B35
+Size: 20px
+```
+
+**Select Dropdown:**
+```css
+Background: #FFFFFF
+Border: 2px solid #E8E9EB
+Border-radius: 8px
+Padding: 14px 18px
+Custom arrow icon
+```
+
+#### Разделители и линии
+
+**Section Separator:**
+```css
+Height: 1px
+Background: linear-gradient(90deg, transparent 0%, #E8E9EB 50%, transparent 100%)
+Margin: 80px 0
+```
+
+**Decorative Line (under headings):**
+```css
+Width: 80px
+Height: 4px
+Background: linear-gradient(90deg, #FF6B35, #FFA500)
+Border-radius: 2px
+Margin-top: 16px
+```
+
+### 7.5. Spacing System
+
+```css
+--space-xs: 8px
+--space-sm: 16px
+--space-md: 24px
+--space-lg: 48px
+--space-xl: 72px
+--space-xxl: 120px
+
+Section padding (desktop): 120px 0
+Section padding (mobile): 60px 0
+Container max-width: 1320px
+Container padding: 0 24px (mobile), 0 48px (tablet), 0 24px (desktop)
+```
+
+### 7.6. Breakpoints (Responsive)
+
+```css
+/* Mobile */
+@media (max-width: 767px) { }
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) { }
+
+/* Desktop */
+@media (min-width: 1024px) and (max-width: 1439px) { }
+
+/* Wide Desktop */
+@media (min-width: 1440px) { }
+```
+
+### 7.7. Иконки
+
+**Стиль:** Line icons (outline style)
+
+**Библиотека:** 
+- Font Awesome 6 Pro (если доступен)
+- Или Feather Icons
+- Или Material Design Icons
+
+**Размеры:**
+- Small: 20px
+- Medium: 32px
+- Large: 48px
+
+**Цвет:** 
+- Primary: #0A2463
+- Accent: #FF6B35
+- На темном фоне: #FFFFFF
+
+**Использование:**
+- Навигация
+- Социальные сети
+- Преимущества/Features
+- Технические спецификации
+- Контактная информация
+
+### 7.8. Изображения
+
+**Стиль фотографий:**
+- Высокое качество (профессиональная съемка)
+- Реалистичные, не stock photos
+- Показывают реальное оборудование и процессы
+- Цветовая коррекция в синих/оранжевых тонах бренда
+- Глубина резкости для фокуса на оборудовании
+
+**Форматы и размеры:**
+
+```
+Hero images: 1920x1080px, WebP + JPEG fallback, max 200KB
+Card thumbnails: 800x450px, WebP, max 80KB
+Gallery images: 1200x800px, WebP, max 150KB
+Team photos: 400x400px, WebP, max 50KB
+Icons: SVG (векторные)
+Logos: SVG
+```
+
+**Lazy Loading:** Обязательно для всех изображений ниже fold
+
+**Alt text:** Обязательно для SEO и accessibility
+
+### 7.9. Видео
+
+**Форматы:**
+- MP4 (основной)
+- WebM (для поддержки современных браузеров)
+
+**Hero video backgrounds:**
+- Разрешение: 1920x1080
+- Длительность: 10-30 секунд (looped)
+- Без звука
+- Легкий blur/overlay для читаемости текста
+- Pause на мобильных устройствах (или статичное изображение)
+
+**Content videos (YouTube embed):**
+- Lazy load
+- Thumbnail с play button
+- Responsive embed (16:9 ratio)
+
+### 7.10. Анимация принципы
+
+**Timing:**
+- Fast interactions: 0.2-0.3s
+- Standard animations: 0.4-0.6s
+- Complex transitions: 0.8-1.2s
+
+**Easing:**
+- Standard: cubic-bezier(0.4, 0.0, 0.2, 1)
+- Entrance: cubic-bezier(0.0, 0.0, 0.2, 1)
+- Exit: cubic-bezier(0.4, 0.0, 1, 1)
+
+**Принципы:**
+- Subtle, не отвлекающие
+- Поддерживают UX, не мешают
+- Respect `prefers-reduced-motion` для accessibility
+- 60 FPS (плавность)
+
+---
+
+## 8. АНИМАЦИИ И ИНТЕРАКТИВНЫЕ ЭЛЕМЕНТЫ
+
+### 8.1. Hero Section Animation
+
+**Эффект при загрузке страницы:**
+
+```
+1. 3D робот появляется (fade + rotate) - 0.8s
+2. Заголовок печатается (Typed.js effect) - 2s
+3. Подзаголовок fade in - 0.5s (delay 2s)
+4. CTA кнопки scale in - 0.4s (delay 2.5s)
+5. Статистика счетчики считают вверх - 1.5s (delay 3s)
+```
+
+**3D элементы (Three.js):**
+- Вращающаяся 3D модель робота-манипулятора
+- Mouse tracking (робот следует за курсором, subtle)
+- Floating particles вокруг робота
+- Lighting effects
+
+**Fallback:** 
+- На мобильных: статичное изображение + простые CSS анимации
+- Low-end devices: отключить 3D, показать 2D анимацию
+
+### 8.2. Scroll Animations (GSAP ScrollTrigger)
+
+**Sections появление:**
+```javascript
+// Каждая секция fade + slide up при скролле
+gsap.from('.section', {
+  scrollTrigger: {
+    trigger: '.section',
+    start: 'top 80%',
+    end: 'top 20%',
+    scrub: 1
+  },
+  y: 100,
+  opacity: 0,
+  duration: 1
+});
+```
+
+**Parallax эффекты:**
+- Фоновые изображения двигаются медленнее контента
+- Декоративные элементы с разной скоростью
+- Создание глубины
+
+**Pinned sections:**
+- "How We Work" процесс: каждый этап pin'ится при скролле
+- Изображение слева остается, текст справа меняется
+
+### 8.3. Lottie Animations
+
+**Где использовать:**
+
+1. **Solution icons** (64x64px)
+   - Computer vision: Анимированный глаз/камера
+   - Robotics: Роботическая рука
+   - Software: Код/чип
+   - Integration: Соединяющиеся элементы
+
+2. **Process steps** (128x128px)
+   - Design → Engineering → Manufacturing → Installation
+   - Каждый этап = Lottie анимация
+
+3. **Loading states**
+   - Форма submission
+   - Content loading
+
+4. **Success/Error states**
+   - Checkmark animation (форма отправлена)
+   - Error icon (что-то не так)
+
+**Источники Lottie файлов:**
+- LottieFiles.com (бесплатные + premium)
+- Кастомные (заказ у аниматора, если бюджет позволяет)
+
+**Оптимизация:**
+- Max размер файла: 50KB
+- Loop только где уместно
+- Autoplay on viewport enter (IntersectionObserver)
+
+### 8.4. Hover Effects
+
+**Cards:**
+```css
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card img:hover {
+  transform: scale(1.08);
+  transition: transform 0.6s ease;
+}
+```
+
+**Buttons:**
+```css
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.5);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+```
+
+**Links:**
+```css
+a {
+  position: relative;
+  color: #0A2463;
+  text-decoration: none;
+}
+
+a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #FF6B35;
+  transition: width 0.3s ease;
+}
+
+a:hover::after {
+  width: 100%;
+}
+```
+
+**Images (lightbox/zoom):**
+- Click to enlarge
+- Smooth modal open
+- Escape/click outside to close
+
+### 8.5. Particles Background (Particles.js)
+
+**Где использовать:**
+- Hero section (subtle, не отвлекающий)
+- Dark sections (контрастные секции)
+- Footer background
+
+**Настройки:**
+```javascript
+{
+  particles: {
+    number: { value: 80 },
+    color: { value: "#3BCEAC" },
+    opacity: { value: 0.3 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      color: "#0A2463",
+      opacity: 0.2
+    },
+    move: {
+      speed: 1,
+      direction: "none"
+    }
+  },
+  interactivity: {
+    events: {
+      onhover: { enable: true, mode: "repulse" },
+      onclick: { enable: true, mode: "push" }
+    }
+  }
+}
+```
+
+### 8.6. Counter Animations
+
+**Статистика на homepage:**
+```javascript
+// Animated counters (countUp.js или GSAP)
+ScrollTrigger.create({
+  trigger: '.stats-section',
+  start: 'top 70%',
+  onEnter: () => {
+    animateValue('counter-1', 0, 1400, 2000); // 1400+ Installations
+    animateValue('counter-2', 0, 50, 1500);   // 50+ Projects
+    animateValue('counter-3', 0, 15, 1800);   // 15+ Industries
+  },
+  once: true
+});
+```
+
+### 8.7. Interactive Elements
+
+**ROI Calculator:**
+- Sliders (input ranges)
+- Real-time calculation updates
+- Animated result numbers
+- [Download Report] button появляется после расчета
+
+**Case Study Filter:**
+```javascript
+// AJAX filtering без page reload
+- Industry checkboxes
+- Solution type checkboxes
+- Year dropdown
+- Search input
+- Results update smoothly (fade out → update → fade in)
+```
+
+**Timeline (How We Work):**
+- Horizontal или vertical timeline
+- Progress indicator
+- Scroll-based reveal each step
+- Lottie icons for each stage
+
+**Technology Stack Interactive Diagram:**
+- Clickable layers (Hardware, Control, Software, Integration)
+- Hover shows details tooltip
+- Click opens expanded view with description
+
+### 8.8. Scroll Progress Indicator
+
+```html
+<!-- Progress bar at top of page -->
+<div class="scroll-progress">
+  <div class="scroll-progress-bar"></div>
+</div>
+```
+
+```javascript
+// Updates on scroll
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  document.querySelector('.scroll-progress-bar').style.width = scrolled + '%';
+});
+```
+
+### 8.9. Smooth Scroll
+
+```javascript
+// Lenis smooth scroll library
+const lenis = new Lenis({
+  duration: 1.2,
+  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))
+});
+
+function raf(time) {
+  lenis.raf(time);
+  requestAnimationFrame(raf);
+}
+requestAnimationFrame(raf);
+```
+
+### 8.10. Micro-interactions
+
+**Form inputs:**
+- Label floats up on focus
+- Success checkmark animation when valid
+- Shake animation on error
+
+**Notifications:**
+- Toast messages (success/error/info)
+- Slide in from top-right
+- Auto-dismiss after 5s
+- Progress bar показывает оставшееся время
+
+**Navigation:**
+- Logo: Subtle scale on hover
+- Menu items: Underline animation
+- Dropdown: Smooth height expand
+- Mobile menu: Slide from right с backdrop blur
+
+**Scroll to Top button:**
+- Appears after scrolling 50vh
+- Fade + scale in
+- Smooth scroll to top on click
+- Circular progress indicator showing scroll position
+
+### 8.11. Performance considerations
+
+**Анимации оптимизация:**
+- Use `transform` and `opacity` (GPU accelerated)
+- Avoid animating `width`, `height`, `top`, `left`
+- Use `will-change` для сложных анимаций (осторожно)
+- Debounce scroll events
+- IntersectionObserver для lazy animations
+
+**Accessibility:**
+```css
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+```
+
+---
+
+## 9. ФУНКЦИОНАЛЬНЫЕ ТРЕБОВАНИЯ
+
+### 9.1. Homepage (Главная страница)
+
+**Обязательные секции:**
+
+#### 9.1.1. Hero Section
+```
+Элементы:
+- 3D анимированный робот (Three.js) или видео фон
+- H1 заголовок: "Custom Robotics & Automation Engineered for Your Production Line"
+- Subtitle: краткое описание (2 предложения)
+- [Primary CTA: "Schedule Free Consultation"]
+- [Secondary CTA: "View Our Solutions"]
+- Animated статистика:
+  * 10+ Years Experience
+  * 50+ Installations
+  * 15+ Industries Served
+
+Требования:
+- Full viewport height
+- Responsive (мобильная версия: статичный background)
+- Autoplay video/3D (с возможностью отключить)
+- CTA кнопки ведут на /contact и /solutions
+```
+
+#### 9.1.2. Problems We Solve
+```
+Формат: 2x2 или 1x4 grid карточек
+
+Карточки:
+1. "Manual processes slowing production"
+2. "Off-the-shelf solutions don't fit your needs"
+3. "Expensive implementation & downtime"
+4. "Poor integration with existing systems"
+
+Каждая карточка:
+- Icon (Lottie или статичный)
+- Problem headline
+- Brief description (1-2 предложения)
+
+→ Transition section: "Our Custom Approach Solves This"
+```
+
+#### 9.1.3. Our Approach (Process)
+```
+Формат: 3 колонки (desktop) / 1 колонка (mobile)
+
+Этапы:
+1. DESIGN & ENGINEERING
+   - Custom PCB design
+   - Software development
+   - System architecture
+   
+2. MANUFACTURING
+   - In-house production
+   - Quality testing
+   - Component assembly
+   
+3. IMPLEMENTATION
+   - On-site integration
+   - Staff training
+   - Ongoing support
+
+Визуализация:
+- Arrows/lines соединяют этапы
+- Lottie animations для каждого этапа
+- Hover effect: детали expand
+```
+
+#### 9.1.4. Core Solutions
+```
+Формат: 2x2 Grid с изображениями и hover overlay
+
+Решения:
+1. Vision Systems & Quality Control
+2. Robotics Arms & Automated Assembly
+3. Custom Control Systems & Software
+4. Integration Services
+
+Каждая карточка:
+- Background image (оборудование)
+- Gradient overlay
+- Title + icon
+- Brief description (на hover или всегда видимо)
+- [Learn More →] button
+
+Клик → переход на /solutions/[slug]
+```
+
+#### 9.1.5. Featured Case Study (Carousel)
+```
+Формат: Large featured card (carousel если >1 кейс)
+
+Структура:
+- Large image/video (левая половина)
+- Content (правая половина):
+  * Industry badge
+  * H2: Project name
+  * Challenge (2-3 предложения)
+  * Solution (2-3 предложения)
+  * Results:
+    - Metric 1 (e.g., "1,400 restaurants")
+    - Metric 2 (e.g., "30% efficiency gain")
+  * [View Full Case Study] button
+
+Carousel controls:
+- Dots navigation
+- Auto-rotate (optional, 8s interval)
+- Swipe on mobile
+```
+
+#### 9.1.6. Industries We Serve
+```
+Формат: Icon grid (7 колонок desktop / 3 mobile)
+
+Индустрии:
+- FMCG
+- Pharmaceuticals
+- Logistics
+- Food Production
+- Automotive
+- Electronics
+- Rubber & Plastics
+
+Каждая:
+- Animated icon (Lottie on hover)
+- Industry name
+- Клик → /industries/[slug]
+```
+
+#### 9.1.7. Why Choose Us (Differentiators)
+```
+Формат: 3 колонки с иконками
+
+Преимущества:
+1. Full-Cycle Manufacturing
+   - "We design PCBs, develop software, assemble, install—all in-house."
+   
+2. Tailored Solutions
+   - "Not off-the-shelf. Every system tuned to YOUR production needs."
+   
+3. International Reach
+   - "Operating from UAE, serving MENA & beyond. Flexible legal entities."
+
+Design:
+- Large icons (64x64px)
+- Bold numbers/headlines
+- Brief descriptions
+- Background: subtle pattern or gradient
+```
+
+#### 9.1.8. Technology Stack
+```
+Формат: Logo cloud с tooltips
+
+Технологии (примеры):
+- Computer Vision: OpenCV, TensorFlow
+- PLC: Siemens, Allen-Bradley
+- Robotics: Universal Robots, ABB
+- Software: Python, C++, .NET
+- IoT: MQTT, OPC UA
+- Cloud: AWS, Azure
+
+Hover на logo:
+- Tooltip с кратким описанием
+- Subtle zoom effect
+
+[Learn More About Our Technology →] button
+```
+
+#### 9.1.9. Testimonials (если есть)
+```
+Формат: Slider/Carousel
+
+Каждый testimonial:
+- Quote (2-4 предложения)
+- Author name
+- Position & Company
+- Photo (optional)
+- Company logo
+
+Carousel:
+- 1 testimonial visible at a time
+- Fade transition
+- Navigation arrows + dots
+```
+
+#### 9.1.10. CTA Section (Pre-Footer)
+```
+Формат: Full-width с gradient background + particles
+
+Content:
+- H2: "Ready to Transform Your Production?"
+- Subheading: "Talk to our engineering team..."
+- [Primary CTA: "Schedule Free Consultation"]
+- [Secondary: Phone number (clickable)]
+
+Design:
+- Центрированный текст
+- Контрастные white CTA buttons
+- Animated background
+```
+
+### 9.2. Solutions Pages (Страницы решений)
+
+**Template применим ко всем:**
+- Vision Systems & Quality Control
+- Robotics Arms & Automated Assembly
+- Custom Control Systems & Software
+- Integration Services
+
+**Структура страницы:**
+
+#### Hero Section
+```
+- Background: Изображение решения (blur + overlay)
+- Breadcrumb: Home > Solutions > [Solution Name]
+- H1: Solution Name
+- Tagline: Краткое описание (1 предложение)
+- [Primary CTA: "Request Custom Quote"]
+```
+
+#### Overview Section
+```
+- H2: "What is [Solution Name]?"
+- Detailed description (3-4 абзаца)
+- Benefits list (bullets с иконками)
+- Image/Video демонстрация
+```
+
+#### Key Features
+```
+Формат: Grid 2x3 или list
+
+Каждая feature:
+- Icon
+- Feature name
+- Description (2-3 предложения)
+
+Examples (Vision Systems):
+- Real-time detection
+- AI-powered analysis
+- Multi-camera support
+- Integration with production lines
+- Customizable detection algorithms
+- Detailed reporting & analytics
+```
+
+#### Technical Specifications
+```
+Формат: Таблица или accordion
+
+Specs (примеры):
+- Detection speed
+- Accuracy
+- Supported cameras
+- Processing power requirements
+- Software compatibility
+- Communication protocols
+- Environmental operating conditions
+
+Design:
+- Clean table design
+- Alternating row colors
+- Mobile: Responsive table или accordion
+```
+
+#### Applications & Use Cases
+```
+H2: "Where It's Used"
+
+Формат: Icon + text list или cards
+
+Examples:
+- Defect detection in manufacturing
+- Sorting & classification
+- Barcode/QR code reading
+- Measurement & inspection
+- Assembly verification
+
+Каждое:
+- Icon
+- Application name
+- Brief description
+- Industry tags
+```
+
+#### ROI Calculator (интерактивный)
+```
+H2: "Calculate Your ROI"
+
+Form:
+- Current production rate (input)
+- Labor costs (input)
+- Expected improvement (slider %)
+- Investment budget (range)
+
+[Calculate] button
+
+Results display:
+- Payback period
+- Annual savings
+- 3-year ROI
+
+[Download Detailed Report] button
+→ PDF generate или lead capture form first
+```
+
+#### Case Study Spotlight
+```
+1-2 релевантных кейса для этого решения
+
+Формат: Cards с image + snippet
+
+[View All Case Studies →]
+```
+
+#### CTA Section
+```
+"Interested in [Solution Name] for Your Production?"
+
+[Get Custom Quote] [Schedule Consultation]
+```
+
+### 9.3. Industries Pages (Страницы индустрий)
+
+**Template для всех индустрий:**
+
+#### Hero
+```
+- Industry-specific image
+- H1: "[Industry Name] Automation Solutions"
+- Tagline
+```
+
+#### Challenges Section
+```
+H2: "Challenges in [Industry]"
+
+List (3-5 challenges):
+- Regulatory compliance (Pharma)
+- High-speed requirements (FMCG)
+- Sterile environments (Pharma/Food)
+- Etc.
+
+Each challenge:
+- Icon
+- Challenge name
+- Brief description
+```
+
+#### Our Solutions for [Industry]
+```
+Grid или list решений, релевантных для индустрии
+
+Example (Pharmaceuticals):
+- Vision inspection systems (compliance)
+- Cleanroom-compatible robotics
+- Automated packaging
+- Traceability & documentation
+
+Each:
+- Icon/Image
+- Solution name
+- How it helps this industry
+- [Learn More →]
+```
+
+#### Featured Projects
+```
+2-3 case studies для этой индустрии (если есть)
+
+Card format с кратким описанием
+```
+
+#### Industry-Specific Benefits
+```
+H2: "Why Automate Your [Industry] Production?"
+
+List (5-7 benefits):
+- Increased throughput
+- Reduced errors
+- Compliance assurance
+- Cost savings
+- Scalability
+
+Icons + descriptions
+```
+
+#### CTA
+```
+"Ready to Discuss Your [Industry] Automation Needs?"
+
+[Get Industry-Specific Consultation]
+```
+
+### 9.4. Case Studies (Кейсы)
+
+#### 9.4.1. Case Studies Listing Page
+
+**Filters:**
+```
+Sidebar or top bar:
+- Industry (checkboxes or dropdown)
+  * All
+  * FMCG
+  * Pharmaceuticals
+  * Logistics
+  * Automotive
+  * Etc.
+  
+- Solution Type (checkboxes)
+  * Vision Systems
+  * Robotics
+  * Control Systems
+  * Integration
+  
+- Year (dropdown)
+  * All Years
+  * 2026
+  * 2025
+  * 2024
+  * Etc.
+
+- Search (input field)
+  * Search by keyword in title/description
+```
+
+**Results Grid:**
+```
+2 или 3 колонки (desktop) / 1 колонка (mobile)
+
+Each card:
+- Featured image (16:9)
+- Industry badge (top-left overlay)
+- Title (H3)
+- Brief description (2-3 lines, truncated)
+- Key results:
+  * Metric 1 (highlighted number + label)
+  * Metric 2
+- [Read Full Case Study →]
+
+Pagination:
+- 9 кейсов per page
+- Load More button или classic pagination
+```
+
+**AJAX Filtering:**
+- Results update без page reload
+- Smooth transition (fade out → update → fade in)
+- URL updates (для bookmarking)
+
+#### 9.4.2. Single Case Study Page
+
+**Template structure:**
+
+**Hero:**
+```
+- Large featured image/video
+- Breadcrumb: Home > Case Studies > [Case Name]
+- Industry badge
+- H1: Project Name
+- Client name (если можно раскрыть) или "Confidential Client"
+- Location
+- Year completed
+- Solution type tags
+```
+
+**Challenge Section:**
+```
+H2: "The Challenge"
+
+- Icon: 🎯
+- Detailed description (3-5 абзацев)
+- Key pain points:
+  * Point 1
+  * Point 2
+  * Point 3
+  
+- Optional: Image/diagram showing problem
+```
+
+**Solution Section:**
+```
+H2: "Our Solution"
+
+- Icon: 💡
+- Detailed description (3-5 абзацев)
+- Technical approach:
+  * Technology used
+  * Custom components designed
+  * Integration points
+  * Timeline
+  
+- Images/diagrams showing solution
+- Video demo (если есть)
+```
+
+**Implementation Process:**
+```
+H2: "Implementation"
+
+Timeline (horizontal or vertical):
+- Phase 1: Discovery & Planning (X weeks)
+- Phase 2: Design & Engineering (X weeks)
+- Phase 3: Manufacturing & Testing (X weeks)
+- Phase 4: Installation & Training (X weeks)
+- Phase 5: Go-Live & Support (ongoing)
+
+Each phase:
+- Brief description
+- Key milestones
+- Deliverables
+```
+
+**Results Section:**
+```
+H2: "Results"
+
+Metrics (large numbers, visually highlighted):
+- Efficiency increase: +30%
+- Defect reduction: -95%
+- ROI period: 8 months
+- Cost savings: $XXX annually
+- Locations deployed: 1,400
+
+Визуализация:
+- Animated counters
+- Progress bars
+- Before/After comparison
+- Charts (если applicable)
+```
+
+**Testimonial (если есть):**
+```
+Large quote card:
+- Client photo (optional)
+- Quote (2-4 предложения)
+- Name, Position, Company
+- Company logo
+```
+
+**Gallery:**
+```
+H2: "Project Gallery"
+
+Image grid (3 колонки):
+- Photos оборудования
+- Installation процесс
+- Final result
+- Team on site (optional)
+
+Lightbox on click:
+- Full size image
+- Navigation arrows
+- Caption
+```
+
+**Technologies Used:**
+```
+H2: "Technologies & Solutions"
+
+Tags or grid:
+- Hardware: [list]
+- Software: [list]
+- Protocols: [list]
+- Integrations: [list]
+```
+
+**Related Case Studies:**
+```
+H2: "Similar Projects"
+
+3 карточки:
+- Same industry
+- Same solution type
+- Similar scale
+
+Mini cards с image + title + brief
+```
+
+**CTA:**
+```
+"Want Similar Results for Your Production?"
+
+[Discuss Your Project] [Download Case Study PDF]
+```
+
+### 9.5. Technology Page
+
+**Структура:**
+
+#### Hero
+```
+H1: "Technology & Innovation"
+Subtitle: "How We Build Custom Automation Solutions"
+```
+
+#### Tech Stack Diagram (Interactive)
+```
+H2: "Our Technology Stack"
+
+Layers (clickable/expandable):
+
+Layer 1: HARDWARE
+- Sensors (Vision cameras, Proximity, Temperature, etc.)
+- Actuators (Motors, Pneumatics, Grippers)
+- PLCs & Controllers (Siemens, Allen-Bradley, Beckhoff)
+- Industrial PCs
+- Network equipment
+
+Layer 2: CONTROL SYSTEMS
+- Real-time operating systems
+- PLC programming (Ladder Logic, Structured Text)
+- Motion control
+- Safety systems (E-stop, Light curtains)
+
+Layer 3: SOFTWARE
+- Computer Vision (OpenCV, TensorFlow, PyTorch)
+- SCADA systems
+- MES integration
+- Custom applications (Python, C++, .NET)
+- HMI interfaces
+
+Layer 4: INTEGRATION & CONNECTIVITY
+- APIs (REST, GraphQL)
+- Industrial protocols (OPC UA, Modbus, Profinet)
+- IoT platforms (MQTT, AWS IoT)
+- ERP integration (SAP, Oracle)
+- Cloud services (AWS, Azure)
+
+Визуализация:
+- Pyramid или layered diagram
+- Click на layer → expand с подробностями
+- Icons для каждой технологии
+- Tooltips on hover
+```
+
+#### R&D Approach
+```
+H2: "Our R&D Process"
+
+4 этапа:
+
+1. Discovery & Analysis
+   - Understanding your production process
+   - Identifying automation opportunities
+   - Feasibility studies
+   
+2. Prototyping
+   - Rapid prototyping
+   - Proof of concept
+   - Testing & validation
+   
+3. Engineering
+   - Detailed design (CAD, circuit diagrams)
+   - Software development
+   - Simulations
+   
+4. Testing & Refinement
+   - Lab testing
+   - Stress testing
+   - Iterative improvements
+
+Icons + descriptions
+Video: "Inside Our R&D Lab" (если есть)
+```
+
+#### Manufacturing Capabilities
+```
+H2: "In-House Manufacturing"
+
+Grid showing capabilities:
+
+- PCB Design & Production
+  * Custom circuit boards
+  * Multi-layer PCBs
+  * High-frequency designs
+  
+- Electronics Assembly
+  * SMD & Through-hole soldering
+  * Automated pick & place
+  * Quality inspection
+  
+- Software Development
+  * Embedded systems
+  * Desktop applications
+  * Mobile apps (if relevant)
+  * Cloud platforms
+  
+- Mechanical Fabrication
+  * Enclosures
+  * Mounting systems
+  * Cable assemblies
+
+Each:
+- Icon/Image
+- Capability name
+- Equipment used
+- Certifications (if any)
+```
+
+#### Quality Assurance
+```
+H2: "Quality & Testing"
+
+Process:
+- Design validation
+- Component sourcing & inspection
+- Assembly testing
+- Integration testing
+- On-site validation
+- Continuous monitoring
+
+Certifications (если есть):
+- ISO 9001
+- CE marking
+- UL certifications
+- Industry-specific standards
+
+Images/Video of testing process
+```
+
+#### Technology Partners
+```
+H2: "Technology Partners"
+
+Logo grid:
+- PLC manufacturers (Siemens, Rockwell, etc.)
+- Vision system providers
+- Robotics brands (если есть partnerships)
+- Software platforms
+- Cloud providers
+
+Hover: Brief description of partnership
+```
+
+#### CTA
+```
+"Interested in Our Technical Capabilities?"
+
+[Download Technical Brochure] [Schedule Technical Discussion]
+```
+
+### 9.6. About Page
+
+**Структура:**
+
+#### Hero
+```
+H1: "About Baztit Robotics"
+Tagline: "Engineering Excellence in Industrial Automation"
+Hero image: Team photo или facility
+```
+
+#### Our Story
+```
+H2: "Our Story"
+
+Content (3-5 абзацев):
+- How company started
+- Founder background (Nick's experience)
+- Mission & vision
+- Growth journey
+- Current focus (UAE/MENA market)
+
+Timeline (optional):
+- 2014: Started in IT/Automation
+- 2020: McDonald's project (1400 locations)
+- 2025: Photoseparator project
+- 2026: Launch Baztit Robotics, focus UAE
+```
+
+#### Mission & Values
+```
+H2: "Our Mission"
+
+Mission statement (1-2 абзаца)
+
+Core Values (3-5):
+- Innovation
+- Customer Focus
+- Quality Excellence
+- Transparency
+- Agility
+
+Each value:
+- Icon
+- Value name
+- Brief description
+```
+
+#### Geographic Presence
+```
+H2: "Where We Operate"
+
+Interactive map (optional) или simple visual:
+- IP in Georgia
+- LLC in Belarus
+- Operating from Dubai, UAE
+- Serving MENA region
+
+Each location:
+- Flag/icon
+- City name
+- Legal entity type
+- Primary function
+```
+
+#### Team
+```
+H2: "Meet Our Team"
+
+Grid of team members:
+
+Nick Shvedov - Founder & Technical Director
+- Photo
+- Bio (3-4 предложения):
+  * 10+ years in IT
+  * 19,200+ hours of experience
+  * Technical leadership background
+  * Key projects (McDonald's, etc.)
+- LinkedIn link
+- Email (optional)
+
+[Other team members]
+- Name
+- Position
+- Photo
+- Brief bio
+- LinkedIn link
+
+Design:
+- Clean cards
+- Circular photos
+- Hover effect (показывает больше info)
+```
+
+#### Capabilities
+```
+H2: "What We Can Do"
+
+Icon grid или list:
+- Full-cycle engineering
+- PCB design & manufacturing
+- Software development
+- On-site installation
+- Integration services
+- Training & support
+- Maintenance packages
+
+[View Our Solutions →]
+```
+
+#### Certifications & Partners (если есть)
+```
+H2: "Certifications & Memberships"
+
+Logo grid:
+- Industry certifications
+- Professional associations
+- Chamber of Commerce memberships
+- Technology partnerships
+
+Each logo:
+- Organization name
+- Link to their website (optional)
+```
+
+#### Careers (если актуально)
+```
+H2: "Join Our Team"
+
+Brief text о культуре компании
+
+[View Open Positions →]
+Or
+"Not hiring right now, but send your CV to careers@baztit.com"
+```
+
+#### CTA
+```
+"Want to Work With Us?"
+
+[Start a Project] [Contact Us]
+```
+
+### 9.7. Contact Page
+
+**Структура:**
+
+#### Hero
+```
+H1: "Get in Touch"
+Subtitle: "Let's discuss your automation project"
+```
+
+#### Contact Form (Primary)
+```
+Form fields:
+
+Basic Info:
+- Name* (text input)
+- Company* (text input)
+- Email* (email input)
+- Phone* (tel input with country code selector)
+
+Project Details:
+- Industry* (dropdown):
+  * Select Industry
+  * FMCG & Food Production
+  * Pharmaceuticals
+  * Logistics & Warehousing
+  * Automotive & Electronics
+  * Rubber & Plastics
+  * Other Manufacturing
+  
+- Solutions Interested In (checkboxes, multiple):
+  ☐ Vision Systems & Quality Control
+  ☐ Robotics & Assembly
+  ☐ Control Systems & Software
+  ☐ Integration Services
+  ☐ Consulting
+  ☐ Not Sure / Need Advice
+  
+- Budget Range (select or slider):
+  * < $50,000
+  * $50,000 - $100,000
+  * $100,000 - $250,000
+  * $250,000 - $500,000
+  * $500,000+
+  * Prefer to Discuss
+  
+- Timeline (select):
+  * Immediate (< 3 months)
+  * Short-term (3-6 months)
+  * Mid-term (6-12 months)
+  * Long-term (12+ months)
+  * Just Exploring
+
+- Project Description* (textarea, 5 rows):
+  Placeholder: "Tell us about your production process and automation challenges..."
+
+- How did you hear about us? (optional, dropdown):
+  * Google Search
+  * LinkedIn
+  * Referral
+  * Trade Show
+  * Other
+
+Privacy:
+☐ I agree to Privacy Policy and Terms of Service*
+
+reCAPTCHA v3 (invisible) или v2 (checkbox)
+
+[Submit Request] button
+
+After submission:
+- Success message (inline or modal)
+- Confirmation email
+- Redirect to Thank You page (optional)
+```
+
+#### Quick Contact (Sidebar or Right Column)
+```
+Contact Information:
+
+📞 Phone:
++971-XXX-XXXX (UAE)
+Available: Mon-Fri, 9AM-6PM GST
+
+📧 Email:
+info@baztit.com
+
+📍 Location:
+Dubai, United Arab Emirates
+(Full address if есть physical office)
+
+🕐 Schedule a Call:
+[Calendly embed or button]
+"Book a 30-minute consultation"
+
+Social Media:
+- LinkedIn icon → company page
+- YouTube icon → channel
+- Instagram (if active)
+```
+
+#### Alternative Contact Methods
+```
+H2: "Other Ways to Reach Us"
+
+Cards:
+
+1. Schedule Consultation
+   - Icon: 📅
+   - "Book a time that works for you"
+   - [Open Calendar] → Calendly
+
+2. Live Chat
+   - Icon: 💬
+   - "Chat with us now"
+   - [Start Chat] → triggers chat widget
+
+3. WhatsApp (if applicable)
+   - Icon: WhatsApp logo
+   - "Message us on WhatsApp"
+   - [Open WhatsApp] → wa.me link
+
+4. Email Directly
+   - Icon: ✉️
+   - "Send us an email"
+   - info@baztit.com (clickable mailto:)
+```
+
+#### FAQ Quick Links (optional)
+```
+H2: "Common Questions"
+
+5-7 frequently asked questions с ответами (accordion или links):
+- "What industries do you serve?"
+- "Do you work with small businesses or only large enterprises?"
+- "How long does a typical project take?"
+- "Do you provide support after installation?"
+- "Can you integrate with our existing systems?"
+
+[View All FAQs →]
+```
+
+#### Map (если есть physical офис)
+```
+Google Maps embed:
+- Location pinned
+- Clickable to open in Google Maps
+- Directions link
+```
+
+#### Office Hours
+```
+If applicable:
+Monday - Friday: 9:00 AM - 6:00 PM GST
+Saturday - Sunday: Closed
+
+Note: We respond to inquiries within 24 business hours.
+```
+
+### 9.8. Blog
+
+#### Blog Listing Page
+
+**Layout:**
+```
+Sidebar + Main content
+
+Sidebar:
+- Categories (list)
+  * All Posts
+  * Industry Insights
+  * Technical Guides
+  * Case Studies
+  * Automation Trends
+  * Product Updates
+  
+- Search (input field)
+
+- Popular Posts (5 latest)
+  * Thumbnail
+  * Title
+  * Date
+
+- Newsletter Signup (mini form)
+  * Email input
+  * [Subscribe] button
+
+- Tags Cloud (optional)
+```
+
+**Main Content:**
+```
+Hero Post (Latest/Featured):
+- Large featured image
+- Category badge
+- H2: Title
+- Excerpt (2-3 lines)
+- Author + Date + Read Time
+- [Read More →]
+
+Post Grid (2 columns):
+Each post card:
+- Thumbnail image (16:9)
+- Category badge
+- H3: Title
+- Excerpt (2 lines)
+- Author avatar + Name
+- Date
+- Read time (e.g., "5 min read")
+- [Read More →]
+
+Pagination:
+- 9 posts per page
+- Previous / Next
+- Load More button (optional)
+```
+
+#### Single Blog Post
+
+**Structure:**
+```
+Breadcrumb: Home > Blog > [Category] > [Post Title]
+
+Hero:
+- Featured image (wide, 16:9)
+- Category badge
+- H1: Post Title
+- Author info:
+  * Avatar
+  * Name (link to author archive)
+  * Position (e.g., "Technical Director")
+  * Published date
+  * Updated date (if applicable)
+  * Read time
+- Social share buttons:
+  * LinkedIn
+  * Twitter/X
+  * Facebook
+  * Copy link
+
+Content:
+- Rich text (WYSIWYG)
+- Proper typography hierarchy (H2, H3, H4)
+- Images (aligned, captioned)
+- Code blocks (syntax highlighted, if technical)
+- Block quotes
+- Lists (bulleted, numbered)
+- Tables (responsive)
+- Video embeds (YouTube, Vimeo)
+- Callout boxes (tips, warnings, notes)
+
+Table of Contents (for long posts):
+- Auto-generated from H2, H3
+- Sticky sidebar (desktop)
+- Scroll spy (highlights current section)
+
+CTA Box (mid-content or end):
+- "Interested in this solution?"
+- Brief description
+- [Get a Quote] or [Learn More] button
+
+Author Bio (end of post):
+- Author photo
+- Name + position
+- Bio (2-3 предложения)
+- Social links
+- [View All Posts by Author →]
+
+Tags:
+- Clickable tags (keyword-based)
+- Link to tag archive
+
+Share (bottom):
+- Social share buttons (repeat)
+
+Related Posts:
+- H2: "You Might Also Like"
+- 3 cards (similar category or tags)
+  * Thumbnail
+  * Title
+  * Date
+
+Comments (optional):
+- Disqus or native WordPress comments
+- Or "Have questions? [Contact us →]"
+
+Newsletter CTA (bottom):
+- "Get More Insights Like This"
+- Email input
+- [Subscribe] button
+```
+
+#### Blog Categories (Archive Pages)
+
+**Template:**
+```
+Hero:
+- H1: [Category Name] (e.g., "Technical Guides")
+- Description (1-2 предложения about the category)
+
+Posts grid:
+- Same as main blog listing
+- Filtered by category
+```
+
+#### Author Archive
+
+**Template:**
+```
+Hero:
+- Author photo (large)
+- H1: Author name
+- Position
+- Bio (3-4 предложения)
+- Social links (LinkedIn, etc.)
+
+Posts by Author:
+- Grid of all posts by this author
+- Same card format as blog listing
+```
+
+### 9.9. Resources Page (Hub)
+
+**Structure:**
+```
+H1: "Resources"
+Subtitle: "Everything you need to know about industrial automation"
+
+Sections (tabs or separate sections):
+
+1. Case Studies
+   - Grid of case study cards (6 latest)
+   - [View All Case Studies →]
+
+2. White Papers & Downloads
+   - List of downloadable resources:
+     * "The Complete Guide to Automation ROI"
+     * "Vision Systems Buyer's Guide"
+     * "Integration Checklist for Manufacturers"
+     * Etc.
+   - Each:
+     * Icon (PDF)
+     * Title
+     * Brief description
+     * File size
+     * [Download] button (may require email)
+
+3. Videos & Webinars
+   - Grid of video thumbnails (YouTube embeds)
+   - Each:
+     * Thumbnail
+     * Title
+     * Duration
+     * View count (optional)
+     * [Watch Video] button
+   - [Visit Our YouTube Channel →]
+
+4. Blog Posts
+   - 6 latest posts (cards)
+   - [Visit Blog →]
+
+5. FAQ
+   - Accordion list of frequently asked questions
+   - Grouped by category:
+     * General
+     * Solutions
+     * Process
+     * Pricing & Timeline
+     * Support
+   - [View Full FAQ Page →]
+```
+
+### 9.10. FAQ Page
+
+**Structure:**
+```
+H1: "Frequently Asked Questions"
+
+Search bar:
+- "Search FAQs..."
+- Live filter as you type
+
+Categories (tabs or sections):
+- All
+- General
+- Solutions & Technology
+- Process & Timeline
+- Pricing & Budget
+- Support & Maintenance
+
+Accordion format:
+Question (click to expand)
+- Answer (rich text, может включать links, images)
+
+Examples:
+
+General:
+Q: What industries do you serve?
+A: We work with manufacturers across FMCG, Pharmaceuticals, Logistics, Automotive, and more. [View Industries →]
+
+Q: Do you work with small businesses or only large enterprises?
+A: We work with businesses of all sizes...
+
+Solutions:
+Q: What's the difference between custom and off-the-shelf automation?
+A: [Detailed answer]
+
+Q: Can you integrate with our existing systems?
+A: Yes, we specialize in integration...
+
+Process:
+Q: How long does a typical project take?
+A: Timeline varies based on complexity...
+
+Q: What happens after installation?
+A: We provide training, support, and maintenance...
+
+Pricing:
+Q: How much does industrial automation cost?
+A: Projects typically range from...
+
+Q: Do you offer financing options?
+A: [Answer]
+
+Support:
+Q: What kind of support do you provide?
+A: [Answer]
+
+Q: Do you offer remote support?
+A: [Answer]
+
+Still have questions?
+[Contact Us] button
+```
+
+### 9.11. Thank You Page (После form submission)
+
+**Structure:**
+```
+Icon: ✅ (большой, animated checkmark)
+
+H1: "Thank You!"
+
+Message:
+"We've received your inquiry and will get back to you within 24 hours."
+
+What happens next:
+1. Our team will review your request
+2. We'll schedule a call to discuss your needs
+3. You'll receive a custom proposal
+
+In the meantime:
+- [Download Our Capabilities Brochure] (PDF)
+- [Watch Our Intro Video] (modal or new tab)
+- [Read Customer Success Stories] → Case Studies
+
+Social proof:
+"Join 50+ companies who trust Baztit for their automation needs"
+
+[Return to Homepage] button
+```
+
+### 9.12. 404 Error Page
+
+**Structure:**
+```
+Illustration: Confused robot or 404 graphic
+
+H1: "404 - Page Not Found"
+
+Message:
+"Oops! It looks like this page has been automated away."
+
+Suggestions:
+- [Return to Homepage]
+- [Browse Solutions]
+- [Contact Us]
+
+Search bar:
+"Or search for what you're looking for:"
+
+Popular pages:
+- Solutions
+- Case Studies
+- About Us
+- Contact
+```
+
+### 9.13. Legal Pages
+
+**Privacy Policy:**
+```
+H1: "Privacy Policy"
+Last Updated: [Date]
+
+Sections:
+- Information we collect
+- How we use information
+- Data storage & security
+- Cookies policy
+- Third-party services
+- Your rights (GDPR compliance if applicable)
+- Contact for privacy concerns
+
+[Download PDF version]
+```
+
+**Terms of Service:**
+```
+H1: "Terms of Service"
+Last Updated: [Date]
+
+Sections:
+- Acceptance of terms
+- Services description
+- User obligations
+- Intellectual property
+- Limitation of liability
+- Dispute resolution
+- Changes to terms
+
+[Download PDF version]
+```
+
+**Cookie Policy:**
+```
+H1: "Cookie Policy"
+
+- What are cookies
+- Cookies we use
+- How to manage cookies
+- Contact
+```
+
+---
+
+## 10. ТРЕБОВАНИЯ К ПРОИЗВОДИТЕЛЬНОСТИ
+
+### 10.1. Целевые показатели (Google Lighthouse)
+
+**Минимальные требования:**
+
+```
+Performance:  90+ (desktop) / 85+ (mobile)
+Accessibility: 95+
+Best Practices: 95+
+SEO: 95+
+```
+
+**Идеальные показатели:**
+```
+Performance: 95+ / 90+
+Все остальное: 100
+```
+
+### 10.2. Core Web Vitals
+
+**LCP (Largest Contentful Paint):**
+- Desktop: < 2.0s
+- Mobile: < 2.5s
+
+**FID (First Input Delay):**
+- < 100ms
+
+**CLS (Cumulative Layout Shift):**
+- < 0.1
+
+### 10.3. Оптимизация изображений
+
+**Требования:**
+
+1. **Формат:**
+   - WebP (основной) с JPEG/PNG fallback
+   - SVG для icons и logos
+   - Избегать GIF (использовать video или animated WebP)
+
+2. **Размеры:**
+   ```
+   Hero images: max 200KB (WebP)
+   Card thumbnails: max 80KB
+   Gallery images: max 150KB
+   Icons: SVG (текстовый формат)
+   ```
+
+3. **Responsive images:**
+   - srcset и sizes attributes
+   - Multiple sizes для разных breakpoints
+   - Picture element где нужно art direction
+
+4. **Lazy loading:**
+   ```html
+   <img src="image.jpg" loading="lazy" alt="...">
+   ```
+   - Все изображения ниже fold
+   - Native lazy loading + JavaScript fallback
+
+5. **Alt text:**
+   - Обязательно для всех изображений
+   - Описательный, но краткий
+   - Keywords естественным образом (для SEO)
+
+### 10.4. CSS Оптимизация
+
+**Требования:**
+
+1. **Критический CSS:**
+   - Inline CSS для above-the-fold content
+   - Остальной CSS defer loading
+
+2. **Минификация:**
+   - Удаление whitespace, comments
+   - Shorthand properties где возможно
+
+3. **Удаление неиспользуемого CSS:**
+   - PurgeCSS или встроенные инструменты билдера
+   - Особенно для frameworks (Bootstrap, Tailwind)
+
+4. **CSS файлы:**
+   - Комбинировать в 1-2 файла (где возможно)
+   - GZIP/Brotli compression
+
+### 10.5. JavaScript Оптимизация
+
+**Требования:**
+
+1. **Defer/Async loading:**
+   ```html
+   <script src="script.js" defer></script>
+   <script src="analytics.js" async></script>
+   ```
+
+2. **Минификация:**
+   - Uglify/Terser
+   - Remove console.logs в production
+
+3. **Code splitting:**
+   - Load только нужный JS для конкретной страницы
+   - Избегать загрузки всего на каждой странице
+
+4. **Third-party scripts:**
+   - Загружать асинхронно
+   - Использовать Partytown (если доступен)
+   - Lazy load где возможно (chat widgets, etc.)
+
+5. **Bundle size:**
+   - Main JS bundle: < 100KB (gzipped)
+   - Total JS size: < 300KB
+
+### 10.6. Кэширование
+
+**Browser Caching:**
+
+```apache
+# .htaccess
+<IfModule mod_expires.c>
+  ExpiresActive On
+  
+  # Images
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  
+  # CSS and JavaScript
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  
+  # Fonts
+  ExpiresByType font/woff2 "access plus 1 year"
+  
+  # HTML (short cache)
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+```
+
+**Cache-Control Headers:**
+```
+Static assets: cache-control: public, max-age=31536000, immutable
+HTML: cache-control: no-cache
+API responses: case-by-case
+```
+
+**WordPress Caching:**
+- Page cache (WP Rocket или аналог)
+- Object cache (Redis или Memcached, если доступно)
+- Database query cache
+
+### 10.7. CDN (Content Delivery Network)
+
+**Требование:** Обязательно для static assets
+
+**Рекомендуемые CDN:**
+- Cloudflare (бесплатный tier для начала)
+- AWS CloudFront
+- BunnyCDN (недорогой)
+- StackPath
+
+**Что размещать на CDN:**
+- Изображения
+- CSS файлы
+- JavaScript файлы
+- Fonts
+- Videos (или использовать video platform)
+
+### 10.8. Compression
+
+**GZIP/Brotli:**
+
+```apache
+# .htaccess
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/xml application/xhtml+xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+```
+
+**Brotli (если поддерживается сервером):**
+- Лучше сжатие чем GZIP
+- Особенно для text/css и application/javascript
+
+### 10.9. Database Optimization
+
+**WordPress Database:**
+
+1. **Regular cleanup:**
+   - Удаление revisions (или ограничить до 3-5)
+   - Удаление transients
+   - Удаление spam comments
+   - Оптимизация таблиц (WP-Optimize плагин)
+
+2. **Query optimization:**
+   - Избегать n+1 queries
+   - Use proper indexes
+   - Limit number of posts/pages queried
+
+3. **Regular backups:**
+   - Перед каждой оптимизацией
+   - Automated daily backups
+
+### 10.10. Loading Strategy
+
+**Above-the-fold приоритет:**
+1. Critical HTML
+2. Critical CSS (inline)
+3. Hero image (preload)
+4. Logo (preload если SVG небольшой)
+
+**Below-the-fold:**
+- Lazy load всё остальное
+- Images, iframes, scripts
+
+**Third-party content:**
+- Загружать последним
+- Async/defer
+- Consider self-hosting Google Fonts
+
+**Preload important resources:**
+```html
+<link rel="preload" as="image" href="hero-image.webp">
+<link rel="preload" as="font" href="inter-bold.woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+```
+
+### 10.11. Monitoring
+
+**Performance Monitoring Tools:**
+
+1. **Google PageSpeed Insights**
+   - Weekly checks
+   - Mobile + Desktop
+   - Track Core Web Vitals
+
+2. **GTmetrix**
+   - Additional metrics
+   - Waterfall analysis
+
+3. **WebPageTest**
+   - Detailed performance analysis
+   - Different locations/devices
+
+4. **Google Analytics**
+   - Page load times
+   - Bounce rate correlation
+
+5. **Real User Monitoring (RUM):**
+   - Google Analytics 4 (built-in)
+   - Or специализированные инструменты
+
+**Performance Budget:**
+```
+Total page weight: < 3MB
+HTML: < 50KB
+CSS: < 100KB
+JavaScript: < 300KB (total)
+Images: < 2MB (total, with lazy loading)
+Fonts: < 200KB
+```
+
+**Alerts:**
+- Setup alerts если page load time > 3s
+- Setup alerts если Lighthouse score drops < 85
+
+---
+
+## 11. SEO ТРЕБОВАНИЯ
+
+### 11.1. On-Page SEO
+
+#### Meta Tags (для каждой страницы)
+
+**Title Tag:**
+```html
+<title>[Primary Keyword] | Baztit Robotics</title>
+```
+
+Требования:
+- Длина: 50-60 символов (оптимально 55)
+- Include primary keyword в начале
+- Brand name в конце
+- Unique для каждой страницы
+
+Examples:
+```
+Homepage: "Custom Industrial Automation Solutions | Baztit Robotics"
+Solutions: "Computer Vision Quality Control Systems | Baztit Robotics"
+Industry: "Pharmaceutical Automation Solutions Dubai | Baztit Robotics"
+Case Study: "McDonald's Queue Analytics Case Study | Baztit Robotics"
+```
+
+**Meta Description:**
+```html
+<meta name="description" content="[Brief, compelling description with keywords]">
+```
+
+Требования:
+- Длина: 150-160 символов (оптимально 155)
+- Include primary + secondary keywords естественно
+- Call-to-action (e.g., "Get a free consultation")
+- Unique для каждой страницы
+- Compelling (encourage clicks)
+
+Examples:
+```
+Homepage: "Baztit Robotics designs and manufactures custom automation solutions for industrial production lines in UAE. Full-cycle engineering from PCB design to installation. Get a free consultation."
+
+Solutions: "AI-powered computer vision systems for automated quality control in manufacturing. Custom designed, in-house manufactured, seamlessly integrated. Learn more about our vision systems."
+```
+
+**Open Graph Tags (Social Media):**
+```html
+<meta property="og:title" content="[Page Title]">
+<meta property="og:description" content="[Description]">
+<meta property="og:image" content="[URL to image]">
+<meta property="og:url" content="[Page URL]">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Baztit Robotics">
+```
+
+**Twitter Cards:**
+```html
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="[Page Title]">
+<meta name="twitter:description" content="[Description]">
+<meta name="twitter:image" content="[URL to image]">
+```
+
+**Canonical URL:**
+```html
+<link rel="canonical" href="https://baztit.com/solutions/vision-systems/">
+```
+- На каждой странице
+- Избегать duplicate content issues
+
+#### Heading Structure
+
+**H1:**
+- Один H1 на странице
+- Include primary keyword
+- Descriptive и compelling
+
+**H2-H6:**
+- Логичная иерархия
+- Include secondary keywords естественно
+- Не пропускать уровни (H2 → H4 без H3 ❌)
+
+Example structure:
+```html
+<h1>Computer Vision Quality Control Systems</h1>
+
+<h2>What Are Vision Systems?</h2>
+<p>...</p>
+
+<h2>Key Features</h2>
+<h3>Real-Time Detection</h3>
+<h3>AI-Powered Analysis</h3>
+
+<h2>Applications</h2>
+<h3>Defect Detection</h3>
+<h3>Measurement & Inspection</h3>
+```
+
+#### Content Requirements
+
+**Length:**
+- Homepage: 800-1200 words (разбито на секции)
+- Solutions pages: 1500-2500 words
+- Industry pages: 1200-2000 words
+- Case studies: 1000-1500 words
+- Blog posts: 1500-3000 words (зависит от темы)
+
+**Keyword Strategy:**
+
+1. **Primary Keyword:**
+   - In title tag
+   - In H1
+   - In first paragraph
+   - In URL slug
+   - Naturally 2-3 раза в content (не keyword stuffing!)
+
+2. **Secondary Keywords:**
+   - In H2/H3 headings
+   - Throughout content naturally
+   - In image alt text
+
+3. **Long-tail Keywords:**
+   - В подзаголовках
+   - В FAQ section
+   - Natural placement
+
+**Example Keyword Distribution (Vision Systems page):**
+```
+Primary: "computer vision quality control"
+Secondary: "automated inspection systems", "industrial vision systems", "AI-powered quality assurance"
+Long-tail: "how to implement vision system in manufacturing", "benefits of automated inspection", "vision system ROI calculator"
+```
+
+**Content Quality:**
+- Original (не копировать)
+- Valuable (helpful for reader)
+- Well-structured (headings, lists, images)
+- Scannable (short paragraphs, bullets)
+- Comprehensive (cover topic in-depth)
+- Updated regularly (especially blog, industry pages)
+
+#### Internal Linking
+
+**Requirements:**
+- Link to relevant pages naturally в content
+- Use descriptive anchor text (не "click here")
+- 3-5 internal links per page (минимум)
+- Link deep (не только homepage)
+
+**Link Structure:**
+```
+Homepage → Solutions → Specific Solution
+Homepage → Industries → Specific Industry → Relevant Case Study
+Blog Post → Related Solutions Page
+Case Study → Technology Used → Solution Page
+```
+
+**Anchor Text Best Practices:**
+```
+❌ Bad: "Click here to learn more"
+✅ Good: "Learn more about computer vision systems"
+
+❌ Bad: "Read this"
+✅ Good: "Discover how we helped McDonald's improve efficiency by 30%"
+```
+
+**Breadcrumbs:**
+```html
+<nav aria-label="Breadcrumb">
+  Home > Solutions > Vision Systems
+</nav>
+```
+- На всех страницах кроме homepage
+- Schema markup для breadcrumbs (см. ниже)
+
+#### Image SEO
+
+**Alt Text:**
+```html
+<img src="vision-system-camera.jpg" alt="Industrial vision camera inspecting product on assembly line">
+```
+
+Requirements:
+- Descriptive
+- Include keywords естественно (где relevant)
+- 10-15 words оптимально
+- Не "image of", "picture of"
+- Для decorative images: alt=""
+
+**File Names:**
+```
+❌ Bad: IMG_1234.jpg, photo.png
+✅ Good: vision-system-manufacturing-line.jpg, robotic-arm-assembly.png
+```
+
+**Image Title (optional):**
+```html
+<img src="..." alt="..." title="Additional context on hover">
+```
+
+#### URL Structure
+
+**Requirements:**
+- Clean, readable, descriptive
+- Include keywords
+- Lowercase
+- Hyphens (не underscores)
+- Short (< 100 characters)
+- No stop words ("a", "the", "and" где возможно убрать)
+
+**Good URL Structure:**
+```
+✅ https://baztit.com/solutions/vision-systems/
+✅ https://baztit.com/industries/pharmaceuticals/
+✅ https://baztit.com/case-studies/mcdonalds-queue-analytics/
+✅ https://baztit.com/blog/automation-roi-guide/
+
+❌ https://baztit.com/page?id=123
+❌ https://baztit.com/product_category/vision_systems_2026/
+❌ https://baztit.com/this-is-a-very-long-url-with-lots-of-unnecessary-words-that-makes-it-hard-to-read/
+```
+
+### 11.2. Schema Markup (Structured Data)
+
+**Обязательные Schema types:**
+
+#### Organization Schema (Homepage)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Baztit Robotics",
+  "url": "https://baztit.com",
+  "logo": "https://baztit.com/logo.png",
+  "description": "Custom industrial automation and robotics solutions for manufacturing",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dubai",
+    "addressCountry": "AE"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+971-XXX-XXXX",
+    "contactType": "Sales",
+    "areaServed": "AE",
+    "availableLanguage": ["en", "ru"]
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/baztit-robotics",
+    "https://www.youtube.com/@bazitrobotics"
+  ]
+}
+```
+
+#### Product Schema (для Solutions)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Computer Vision Quality Control System",
+  "description": "AI-powered vision inspection system...",
+  "brand": {
+    "@type": "Brand",
+    "name": "Baztit Robotics"
+  },
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "priceCurrency": "USD",
+    "price": "Contact for Quote"
+  }
+}
+```
+
+#### Article Schema (для Blog Posts)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Ultimate Guide to Industrial Automation ROI",
+  "image": "https://baztit.com/images/article-image.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Nick Shvedov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Baztit Robotics",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://baztit.com/logo.png"
+    }
+  },
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-01-20",
+  "description": "Learn how to calculate ROI for industrial automation projects..."
+}
+```
+
+#### Review/Rating Schema (для Case Studies, если есть testimonials)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "itemReviewed": {
+    "@type": "Organization",
+    "name": "Baztit Robotics"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "John Smith"
+  },
+  "reviewRating": {
+    "@type": "Rating",
+    "ratingValue": "5",
+    "bestRating": "5"
+  },
+  "reviewBody": "Baztit delivered exceptional automation solution..."
+}
+```
+
+#### Breadcrumb Schema (на всех страницах с breadcrumbs)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://baztit.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Solutions",
+      "item": "https://baztit.com/solutions/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Vision Systems",
+      "item": "https://baztit.com/solutions/vision-systems/"
+    }
+  ]
+}
+```
+
+#### FAQ Schema (для FAQ section)
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What industries do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve FMCG, Pharmaceuticals, Logistics, Automotive..."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does implementation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Project timeline varies from 3-12 months..."
+      }
+    }
+  ]
+}
+```
+
+### 11.3. Technical SEO
+
+#### XML Sitemap
+
+**Requirements:**
+- Автоматическая генерация (Yoast/Rank Math)
+- Submit to Google Search Console
+- Submit to Bing Webmaster Tools
+- Update frequency: автоматически при новом контенте
+
+**Priority levels:**
+```
+Homepage: 1.0
+Main pages (Solutions, Industries, About): 0.8
+Solution/Industry detail pages: 0.7
+Case studies: 0.6
+Blog posts: 0.5
+Old blog posts: 0.4
+```
+
+**Exclude from sitemap:**
+- Thank you pages
+- Admin pages
+- Search results pages
+- Tag/category archives (optional, если не valuable)
+
+**Sitemap index structure:**
+```
+sitemap.xml (index)
+├── post-sitemap.xml (blog posts)
+├── page-sitemap.xml (static pages)
+├── solution-sitemap.xml (CPT: Solutions)
+├── industry-sitemap.xml (CPT: Industries)
+├── case-study-sitemap.xml (CPT: Case Studies)
+└── category-sitemap.xml (categories, если included)
+```
+
+#### Robots.txt
+
+```
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/themes/
+Disallow: /?s=
+Disallow: /search/
+Disallow: /author/
+Disallow: /thank-you/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://baztit.com/sitemap.xml
+```
+
+#### Redirects
+
+**301 Redirects:**
+- Если меняется URL структура
+- Если удаляются старые страницы (redirect to relevant new page)
+- Если меняется domain (если applicable)
+
+**Manage через:**
+- Redirection плагин
+- Или встроено в Rank Math/Yoast
+
+**Monitor 404 errors:**
+- Regularly check 404 log
+- Setup redirects для часто встречающихся 404
+
+#### Page Speed (см. также раздел Performance)
+
+- Lighthouse score 90+ mobile
+- Core Web Vitals в green zone
+- Optimize images, CSS, JS
+- Enable caching
+- Use CDN
+
+#### Mobile-First
+
+**Requirements:**
+- Mobile responsive design
+- Touch-friendly elements (min 48x48px targets)
+- No flash или unsupported plugins
+- Mobile viewport meta tag:
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+- Test на реальных devices или Chrome DevTools
+
+#### HTTPS
+
+- SSL certificate обязателен
+- HSTS headers
+- Mixed content check (no http:// resources на https:// page)
+
+#### Structured URLs (Clean Permalinks)
+
+WordPress settings:
+```
+Settings > Permalinks > Post name
+✅ https://baztit.com/blog/post-title/
+❌ https://baztit.com/?p=123
+```
+
+### 11.4. Local SEO (если applicable)
+
+#### Google Business Profile
+
+**If physical office exists:**
+- Create/claim Google Business Profile
+- Complete all fields:
+  * Business name: Baztit Robotics
+  * Category: Manufacturing, Industrial Automation
+  * Address
+  * Phone
+  * Website
+  * Hours
+  * Description
+  * Photos (office, equipment, team)
+- Respond to reviews
+- Post updates regularly
+
+**Local Citations:**
+- Consistent NAP (Name, Address, Phone) везде
+- List in local directories:
+  * Dubai Chamber of Commerce
+  * Yellow Pages UAE
+  * Trade directories
+
+#### LocalBusiness Schema (если applicable)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Baztit Robotics",
+  "image": "...",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "...",
+    "addressLocality": "Dubai",
+    "postalCode": "...",
+    "addressCountry": "AE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": ...,
+    "longitude": ...
+  },
+  "telephone": "+971-XXX-XXXX",
+  "openingHours": "Mo-Fr 09:00-18:00"
+}
+```
+
+### 11.5. Content Strategy для SEO
+
+#### Keyword Research
+
+**Tools to use:**
+- Ahrefs
+- SEMrush
+- Google Keyword Planner
+- AnswerThePublic
+- Google Search Console (existing queries)
+
+**Target keyword types:**
+
+1. **Commercial Intent (High Priority):**
+   - "industrial automation dubai"
+   - "custom robotics manufacturer uae"
+   - "vision system integration services"
+   - "automated assembly line solutions"
+
+2. **Informational (Medium Priority, for blog):**
+   - "how to automate manufacturing process"
+   - "benefits of industrial automation"
+   - "roi of robotics in production"
+
+3. **Long-tail (Content opportunities):**
+   - "best computer vision system for pharmaceutical manufacturing"
+   - "how much does factory automation cost uae"
+
+#### Content Calendar (первые 3 месяца)
+
+**Month 1: Foundation**
+- Week 1: "Complete Guide to Industrial Automation in UAE"
+- Week 2: "Custom vs Off-the-Shelf Robotics: Comparison"
+- Week 3: "ROI Calculator: When Does Automation Pay Off?"
+- Week 4: Case Study feature (McDonald's)
+
+**Month 2: Industry-Specific**
+- Week 1: "FMCG Automation: 5 Critical Applications"
+- Week 2: "Pharmaceutical Compliance: Automated Solutions"
+- Week 3: "Warehouse Robotics Trends Dubai 2026"
+- Week 4: "Automotive Manufacturing Automation Guide"
+
+**Month 3: Technical & Thought Leadership**
+- Week 1: "How Computer Vision Transforms Quality Control"
+- Week 2: "PLC Programming: Best Practices for Integration"
+- Week 3: "IoT in Manufacturing: Real-time Data Benefits"
+- Week 4: "Future of Automation: AI & Machine Learning"
+
+**Content Types:**
+- Long-form guides (2000-3000 words)
+- How-to tutorials
+- Industry reports
+- Case studies
+- Comparison articles
+- Lists (Top X, Best X)
+- Video content (YouTube SEO)
+
+#### Link Building Strategy
+
+**Internal Linking:**
+- Hub and spoke model:
+  * Hub: Main Solutions page
+  * Spokes: Individual solution pages, related case studies, blog posts
+- Link from blog posts to service pages
+- Link from case studies to relevant solutions
+
+**External Link Building (Backlinks):**
+
+1. **Content Marketing:**
+   - Guest posts на industry blogs
+   - Original research/surveys (linkable assets)
+   - Infographics
+   - White papers
+
+2. **Digital PR:**
+   - Press releases (новые проекты, company news)
+   - Industry awards applications
+   - Speaking at conferences (speaker profile links)
+
+3. **Resource Links:**
+   - Industry directories
+   - Supplier directories (если relevant partnerships)
+   - University/research partnerships
+   - Trade associations
+
+4. **Relationships:**
+   - Partner with complementary businesses
+   - Client testimonials (with backlinks)
+   - Technology vendor partner pages
+
+**Link Quality over Quantity:**
+- DR (Domain Rating) 40+ preferred
+- Relevant industries
+- Natural anchor text
+- Avoid spammy link farms
+
+### 11.6. Monitoring & Reporting
+
+#### Google Search Console
+
+**Setup:**
+- Verify site ownership
+- Submit sitemap
+- Monitor coverage issues
+- Track search performance
+
+**Weekly checks:**
+- Coverage errors
+- Mobile usability issues
+- Core Web Vitals
+- Manual actions
+
+**Monthly reports:**
+- Top performing pages
+- Top queries
+- CTR analysis
+- Position changes
+
+#### Google Analytics 4
+
+**Setup:**
+- Install GA4 tag
+- Link to Search Console
+- Setup goals/conversions:
+  * Form submissions
+  * Phone clicks
+  * Downloads
+  * Video views
+
+**Track:**
+- Organic traffic
+- Bounce rate
+- Average session duration
+- Pages per session
+- Conversion rate
+- Traffic by channel
+
+#### Rank Tracking
+
+**Track keywords (20-30 primary):**
+- Brand terms
+- Commercial intent keywords
+- Informational keywords
+- Competitor terms
+
+**Tools:**
+- Ahrefs Rank Tracker
+- SEMrush Position Tracking
+- Google Search Console (average position)
+
+**Frequency:**
+- Weekly checks
+- Monthly reports
+- Compare month-over-month
+
+#### Competitor Analysis
+
+**Monitor:**
+- Competitor rankings for target keywords
+- Их backlink profiles
+- Content gaps (topics they cover, we don't)
+- New content publishing frequency
+
+**Tools:**
+- Ahrefs Site Explorer
+- SEMrush Competitive Research
+- SpyFu
+
+#### Monthly SEO Report
+
+**Include:**
+1. Traffic overview (organic, direct, referral, social)
+2. Top 10 landing pages
+3. Top 10 keywords with position changes
+4. New backlinks acquired
+5. Technical issues (if any)
+6. Content published
+7. Recommendations for next month
+
+
+# ТЕХНИЧЕСКОЕ ЗАДАНИЕ НА РАЗРАБОТКУ САЙТА - ЧАСТЬ 2
+## Baztit Robotics
+
+---
+
+## 12. БЕЗОПАСНОСТЬ
+
+### 12.1. SSL/TLS
+
+**Требования:**
+- SSL сертификат обязателен (минимум Let's Encrypt бесплатный)
+- Премиум SSL (рекомендуется):
+  * Wildcard certificate (для subdomains если нужно)
+  * Organization Validation (OV) или Extended Validation (EV) для доверия
+
+**Настройки:**
+```apache
+# Force HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# HSTS Header
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+```
+
+**Certificate Requirements:**
+- TLS 1.2 minimum (TLS 1.3 preferred)
+- Strong cipher suites
+- No mixed content warnings
+- Certificate auto-renewal setup
+
+### 12.2. WordPress Security
+
+#### Core Security
+
+**WordPress Updates:**
+- Автоматические обновления minor versions (security patches)
+- Manual review для major updates
+- Test на staging before production updates
+
+**Admin Access:**
+- Strong passwords (min 16 characters, mixed case, numbers, symbols)
+- Unique usernames (не "admin")
+- Limit login attempts (3-5 attempts, lockout 15-30 min)
+- Two-factor authentication (2FA) обязательно для admins
+- Change /wp-admin URL (optional, через плагин)
+
+**Database Security:**
+- Change default table prefix (не wp_)
+- Regular backups (ежедневно)
+- Restrict database user privileges (только необходимые)
+
+**File Permissions:**
+```
+Directories: 755
+Files: 644
+wp-config.php: 600 или 640
+```
+
+**Disable File Editing:**
+```php
+// wp-config.php
+define('DISALLOW_FILE_EDIT', true);
+```
+
+**Hide WordPress Version:**
+```php
+// functions.php
+remove_action('wp_head', 'wp_generator');
+```
+
+#### Security Headers
+
+**Добавить в .htaccess или через плагин:**
+
+```apache
+# X-Content-Type-Options
+Header always set X-Content-Type-Options "nosniff"
+
+# X-Frame-Options (Clickjacking protection)
+Header always set X-Frame-Options "SAMEORIGIN"
+
+# X-XSS-Protection
+Header always set X-XSS-Protection "1; mode=block"
+
+# Referrer-Policy
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+# Permissions-Policy
+Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+# Content-Security-Policy (настроить под сайт)
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' https://www.youtube.com;"
+```
+
+#### Firewall (WAF)
+
+**Wordfence или аналог:**
+- Enable firewall (extended protection)
+- Block malicious IPs automatically
+- Rate limiting (против brute force)
+- Country blocking (если applicable)
+
+**Cloudflare WAF (optional, премиум):**
+- DDoS protection
+- Bot management
+- Custom firewall rules
+
+#### Malware Scanning
+
+**Wordfence или Sucuri:**
+- Daily automated scans
+- File integrity monitoring
+- Alert на suspicious changes
+
+**Manual checks:**
+- Monthly review
+- After any security incident
+
+#### Backup Strategy
+
+**Frequency:**
+- Database: Ежедневно
+- Files: Еженедельно
+- Full site: Еженедельно
+- Before any update: Always
+
+**Storage:**
+- Local backup (на сервере, но separate partition)
+- Remote backup:
+  * Google Drive
+  * Dropbox
+  * AWS S3
+  * Dedicated backup service
+
+**Retention:**
+- Daily backups: Keep 7 days
+- Weekly backups: Keep 4 weeks
+- Monthly backups: Keep 12 months
+
+**Testing:**
+- Test restore раз в квартал
+- Document restore process
+
+**Tools:**
+- UpdraftPlus Premium
+- BackupBuddy
+- WP Time Capsule
+- VaultPress (Jetpack)
+
+### 12.3. Form Security
+
+**Anti-Spam:**
+- reCAPTCHA v3 (invisible) или v2 (checkbox)
+- hCaptcha (альтернатива)
+- Honeypot fields (hidden fields для bot detection)
+- Time-based submission (block instant submissions)
+
+**Input Validation:**
+- Server-side validation (не только frontend)
+- Sanitize all inputs
+- Escape output
+- Prepare SQL statements (prevent SQL injection)
+
+**CSRF Protection:**
+- Nonces для всех forms
+- WordPress built-in CSRF protection
+
+**Rate Limiting:**
+- Limit form submissions per IP (e.g., 5 per hour)
+- Email notification при многочисленных submissions
+
+### 12.4. User Data Protection (GDPR/Privacy)
+
+**Cookie Consent:**
+- Cookie consent banner (если EU traffic)
+- Clearly explain cookies used
+- Allow opt-out
+
+**Privacy Policy:**
+- Comprehensive privacy policy page
+- Explain data collection, storage, usage
+- Contact for privacy inquiries
+- Update date visible
+
+**Data Collection:**
+- Collect минимум necessary data
+- Clear purpose для каждого поля
+- Secure storage
+- Option to delete user data (если applicable)
+
+**Third-party Services:**
+- List all third-party services (Analytics, Chat, etc.)
+- Links to их privacy policies
+
+### 12.5. Monitoring & Alerts
+
+**Security Monitoring:**
+- Failed login attempts
+- File changes
+- Malware detection
+- Suspicious plugin/theme installs
+
+**Uptime Monitoring:**
+- Monitor site availability (99.9% uptime goal)
+- Tools: UptimeRobot, Pingdom, StatusCake
+- Alert methods: Email, SMS, Slack
+
+**Incident Response Plan:**
+1. Detect (monitoring tools alert)
+2. Assess (severity, impact)
+3. Contain (block threat, take site offline если necessary)
+4. Eradicate (remove malware, patch vulnerability)
+5. Recover (restore from backup, test)
+6. Review (post-mortem, improve defenses)
+
+---
+
+## 13. ИНТЕГРАЦИИ
+
+### 13.1. Email Marketing
+
+**Platform:** Mailchimp, HubSpot, или ActiveCampaign
+
+**Integration points:**
+- Newsletter subscription forms (footer, popups)
+- Contact form submissions → add to CRM/Email list
+- Download lead magnets → email sequence
+- Webinar registration → automated reminders
+
+**API Integration:**
+- REST API или native plugin
+- Automated sync (real-time или scheduled)
+
+**Email Lists/Segments:**
+- Newsletter subscribers
+- Consultation requests
+- Download leads
+- Webinar attendees
+- By industry
+- By solution interest
+
+**Automated Workflows:**
+- Welcome sequence
+- Lead nurture campaigns
+- Re-engagement campaigns
+- Post-webinar follow-up
+
+### 13.2. CRM
+
+**Platform:** HubSpot (бесплатный tier для начала), Salesforce, или Zoho CRM
+
+**Integration:**
+- Form submissions create Contacts/Leads automatically
+- Track website activity (если HubSpot tracking)
+- Sync contact data
+- Deal pipeline management
+
+**Data Flow:**
+```
+Website Form → CRM Lead
+→ Sales team notification
+→ Follow-up tasks created
+→ Track interactions
+→ Update deal stage
+```
+
+**Integration Method:**
+- Native plugin (если есть)
+- Zapier (no-code)
+- Custom API integration (если сложнее)
+
+### 13.3. Analytics & Tracking
+
+**Google Analytics 4:**
+- Installation via GTM
+- Enhanced measurement enabled
+- Custom events:
+  * Form submissions (by form type)
+  * Button clicks (CTA tracking)
+  * PDF downloads
+  * Video plays
+  * Scroll depth
+  * Outbound link clicks
+  * Phone number clicks
+
+**Google Tag Manager:**
+- Container setup
+- All tracking scripts через GTM:
+  * Google Analytics
+  * Google Ads conversion tracking
+  * LinkedIn Insight Tag
+  * Facebook Pixel (если используется)
+  * Hotjar/Clarity
+  * Any custom scripts
+
+**Conversion Tracking:**
+- Thank you page views (form submissions)
+- Phone clicks
+- Email clicks
+- Calendar bookings
+- Downloads
+
+### 13.4. Live Chat
+
+**Platform:** Tawk.to (бесплатный), Drift, Intercom, или Tidio
+
+**Installation:**
+- Widget на всех страницах
+- Customized для бренда (colors, avatar)
+- Mobile-responsive
+
+**Features:**
+- Automated greeting (время-based)
+- Pre-chat form (name, email, question)
+- Routing rules (если несколько agents)
+- Offline messages (когда team unavailable)
+- Chat history
+- Mobile app для operators
+
+**Integrations:**
+- Email notifications для new chats
+- CRM integration (create contact from chat)
+- Analytics integration
+
+**Chat Triggers:**
+- Homepage: Появляется через 15 seconds
+- Contact page: Появляется сразу
+- Pricing/Solutions: Появляется через 30 seconds
+- Blog: Не появляется (или delayed)
+
+### 13.5. Calendar/Booking
+
+**Platform:** Calendly (recommended), Acuity Scheduling, или ScheduleOnce
+
+**Integration:**
+- Embed на Contact page
+- Buttons linking to calendar (CTA buttons)
+- Email signature link
+
+**Features:**
+- Multiple meeting types:
+  * 30-min intro consultation (free)
+  * 1-hour technical discussion
+  * Custom project briefing
+- Buffer time между meetings
+- Calendar sync (Google Calendar, Outlook)
+- Automated reminders (email, SMS)
+- Timezone detection
+- Video conferencing links (Zoom, Google Meet, Teams)
+
+**Form Fields (Pre-booking):**
+- Name
+- Email
+- Company
+- Industry
+- Brief description of project
+
+**Post-Booking:**
+- Confirmation email (automated)
+- Add to CRM as lead
+- Notification to sales team
+- Follow-up sequence
+
+### 13.6. Google Services
+
+**Google Search Console:**
+- Site verification
+- Sitemap submission
+- Monitor search performance
+- Coverage issues alerts
+
+**Google My Business:**
+- Create profile (если physical location)
+- Complete all fields
+- Regular posts/updates
+- Review management
+
+**Google Maps:**
+- Embed на Contact page (если applicable)
+- Accurate location pin
+
+### 13.7. Social Media
+
+**LinkedIn:**
+- Company Page link в navigation/footer
+- LinkedIn Insight Tag (tracking)
+- Share buttons на blog posts
+- LinkedIn follow button (optional)
+
+**YouTube:**
+- Channel link
+- Video embeds (responsive, lazy load)
+- Subscribe button (optional)
+
+**Instagram (optional):**
+- Feed widget (если активно используется)
+- Link in bio to website
+
+**Social Sharing:**
+- Share buttons на blog posts:
+  * LinkedIn (primary для B2B)
+  * Twitter/X
+  * Facebook
+  * Copy link
+- Open Graph tags для preview (см. SEO раздел)
+
+### 13.8. Video Hosting
+
+**Platform:** YouTube (primary)
+
+**Benefits:**
+- Free hosting
+- SEO benefits (Google ownership)
+- Large audience reach
+- Player features (quality selection, captions, etc.)
+
+**Embeds:**
+- Responsive embed (16:9 ratio)
+- Lazy load (load on viewport enter)
+- Privacy-enhanced mode (youtube-nocookie.com)
+- Custom thumbnail until play
+
+**Vimeo (optional alternative):**
+- Cleaner player (no ads)
+- Privacy options
+- Better for professional/sales videos
+- Paid plan для storage
+
+### 13.9. Payment (если applicable)
+
+**Если selling products/services online:**
+
+**Platform:** Stripe или PayPal
+
+**WooCommerce (если нужен e-commerce):**
+- Products: Может быть "services" или "consultation packages"
+- Payment gateways: Stripe, PayPal
+- Invoicing
+- Order management
+
+**Или simple payment links:**
+- Stripe Payment Links
+- PayPal.me
+- Не требует полноценного e-commerce setup
+
+### 13.10. Webinar Platform
+
+**Platform:** Zoom Webinars, WebinarJam, или Demio
+
+**Integration:**
+- Registration form → add to email list
+- Automated reminders
+- Recording hosted на YouTube после
+- Follow-up email sequence
+
+### 13.11. Phone Tracking
+
+**CallRail или CallTrackingMetrics:**
+- Dynamic number insertion
+- Call recording
+- Call analytics
+- Integration с CRM
+
+**Benefits:**
+- Track which marketing channels drive calls
+- Call transcription for quality/training
+- Lead qualification
+
+---
+
+## 14. КОНТЕНТ
+
+### 14.1. Copywriting Requirements
+
+**Tone of Voice:**
+- Professional, но approachable
+- Technical, но clear (avoid jargon или explain it)
+- Confident, но не arrogant
+- Solution-focused
+- Customer-centric
+
+**Style Guidelines:**
+- Use active voice
+- Short sentences (< 25 words ideal)
+- Short paragraphs (3-4 sentences)
+- Use bullet points для lists
+- Include examples где relevant
+- Use numbers/stats where possible (credibility)
+- Avoid superlatives without proof ("best", "leading" - only if can back it up)
+
+**Writing for Web:**
+- Front-load important information (inverted pyramid)
+- Scannable (headings, bullets, bold key terms)
+- Use whitespace
+- Break up text с images, quotes, callouts
+
+**Call-to-Actions:**
+- Clear и specific (не generic "Learn More")
+- Action-oriented verbs ("Schedule", "Download", "Discover")
+- Benefit-focused ("Get Your Free ROI Assessment")
+- Contrasting color, visible placement
+
+### 14.2. Content Inventory (что нужно создать)
+
+#### Written Content
+
+**Homepage:**
+- Hero headline + tagline
+- Value proposition (2-3 абзаца)
+- Process description (3 этапа)
+- Benefits/Differentiators (3 sections)
+- Industry overview
+- ~800-1000 words total
+
+**Solutions (4 pages × ~1500 words):**
+- Vision Systems & Quality Control
+- Robotics Arms & Automated Assembly
+- Custom Control Systems & Software
+- Integration Services
+
+**Industries (6 pages × ~1200 words):**
+- FMCG & Food Production
+- Pharmaceuticals
+- Logistics & Warehousing
+- Automotive & Electronics
+- Rubber & Plastics
+- Other Manufacturing (general)
+
+**Technology:**
+- Tech stack descriptions
+- R&D process
+- Manufacturing capabilities
+- ~1500 words
+
+**About:**
+- Company story (300-400 words)
+- Mission & values
+- Team bios (150 words each × number of team members)
+- ~800-1000 words total
+
+**Case Studies (3-5 case studies × ~1000 words each):**
+- McDonald's Queue Analytics
+- Photoseparator Project
+- [Future projects]
+
+**Blog Posts (5 initial posts × 1500-2500 words):**
+- "5 Signs Your Production Needs Automation"
+- "Custom vs Off-the-Shelf Robotics"
+- "How Computer Vision Transforms Quality Control"
+- "ROI of Industrial Automation"
+- "Integrating Robotics with Legacy Systems"
+
+**Other Pages:**
+- Contact page intro
+- FAQ content (20-30 Q&A pairs)
+- Privacy Policy (template + customization)
+- Terms of Service (template + customization)
+
+**Total Word Count:** ~25,000-30,000 words
+
+#### Visual Content
+
+**Photography/Images:**
+
+**Product/Equipment Photos (20-30 images):**
+- Vision systems в action
+- Robotic arms/equipment
+- Control panels/interfaces
+- Manufacturing process
+- Installation/setup
+- High-resolution, professional quality
+
+**Facility/Team Photos (10-15 images):**
+- Lab/workshop environment
+- Team working (candid + posed)
+- Team headshots (круглые для About page)
+- Founder portrait (professional)
+
+**Process/Behind-the-Scenes (10-15 images):**
+- PCB design на экране
+- Electronic assembly
+- Testing процедура
+- Quality control
+
+**Stock/Generic (supplement где нужно):**
+- Industry-specific production lines
+- Technology concepts
+- Icons/illustrations
+
+**Technical:**
+- Diagrams (process flows, system architecture)
+- Infographics (benefits, stats, comparisons)
+- Icons (Lottie или SVG)
+
+**Image Specifications:**
+- Format: WebP (с JPEG fallback)
+- Hero images: 1920×1080px min
+- Card images: 800×450px (16:9)
+- Team photos: 400×400px (square)
+- Gallery: 1200×800px
+- Compressed, optimized (см. Performance раздел)
+
+#### Video Content
+
+**Hero/Background Videos (1-3 короткие ролики):**
+- Production line в action
+- Robot assembly process
+- Time-lapse manufacturing
+- 10-30 seconds each, looped, no audio
+
+**Introductory Video (1 video, 60-90 seconds):**
+- Company introduction
+- "Who we are, what we do, why choose us"
+- Professional production
+- Voiceover или on-camera founder
+
+**Case Study Videos (1-2 videos, 2-3 min each):**
+- Project walkthrough
+- Client testimonial (если possible)
+- Results demonstration
+- B-roll оборудования
+
+**Process/How-It-Works (1 video, 2-3 min):**
+- From consultation to installation
+- Behind-the-scenes
+- Explanatory
+
+**YouTube Channel Content (ongoing):**
+- Technical tutorials
+- Industry insights
+- Q&A sessions
+- Project updates
+
+**Video Specifications:**
+- Format: MP4 (H.264)
+- Resolution: 1080p minimum (4K для future-proofing)
+- Aspect ratio: 16:9 (primary), 9:16 (social media versions)
+- Captions: English (transcripts для accessibility)
+- Hosting: YouTube (embeds на website)
+
+#### Downloads/Lead Magnets
+
+**White Papers/Guides (3-5 PDFs):**
+- "Complete Guide to Evaluating Automation Vendors" (10-15 pages)
+- "ROI Calculator Worksheet" (interactive PDF или Excel)
+- "Automation Readiness Checklist" (2-3 pages)
+- "Industry Report: Automation Trends in UAE" (если есть данные)
+
+**Technical Resources:**
+- Product datasheets (1-pagers для каждого решения)
+- Technical specifications sheets
+- Case study PDFs (downloadable versions)
+
+**PDF Design:**
+- Branded template
+- Professional layout
+- Include contact info, CTAs
+- Optimized file size (< 5MB)
+
+### 14.3. Content Creation Process
+
+**Phase 1: Research & Outline (Week 1-2)**
+- Keyword research (см. SEO раздел)
+- Competitor content analysis
+- Create detailed outlines для всех pages
+- Approve structure
+
+**Phase 2: Copywriting (Week 3-5)**
+- Draft all website copy
+- Review cycles (2 rounds)
+- Finalize copy
+- SEO optimization (keywords, meta tags)
+
+**Phase 3: Visual Content (Week 4-6, parallel)**
+- Photography session (equipment, team, facility)
+- Video production (planning, shoot, edit)
+- Graphic design (infographics, diagrams)
+- Sourcing/creation Lottie animations
+- Stock photography selection (где нужно supplement)
+
+**Phase 4: Assets Preparation (Week 6-7)**
+- Image optimization (resize, compress, WebP conversion)
+- Video editing, encoding, upload to YouTube
+- PDF creation (lead magnets)
+- Final asset organization
+
+**Phase 5: Content Population (Week 8, during site build)**
+- Input copy into CMS
+- Upload и embed media
+- Internal linking
+- Final proofread
+- Client review
+
+### 14.4. Content Guidelines Document
+
+**Создать style guide включая:**
+- Brand voice & tone
+- Writing style (grammar, punctuation preferences)
+- Terminology glossary (industry terms)
+- Product/service naming conventions
+- Formatting guidelines (headings, lists, emphasis)
+- Image style guidelines
+- Approved stock photo sources
+- Citation/reference style (если technical content)
+
+**For future content creation:**
+- Template для blog posts
+- Checklist для publishing
+- SEO checklist
+- Content review process
+
+---
+
+## 15. ЭТАПЫ РАЗРАБОТКИ
+
+### 15.1. Project Timeline (8-12 недель)
+
+**Общая структура:**
+
+| Этап | Недели | Deliverables |
+|------|--------|--------------|
+| Discovery & Planning | 1-2 | Утвержденное ТЗ, Site map, Wireframes |
+| Design | 2-3 | Mockups (Homepage, ключевые templates) |
+| Content Creation | 3-5 | Весь copy, фото/видео, графика |
+| Development | 4-7 | Fully built website (staging) |
+| Testing & QA | 7-8 | Bug-free site, performance optimized |
+| Content Population | 8 | Все контент на сайте |
+| Final Review & Launch | 8-9 | Live website |
+| Post-Launch Support | 9-12 | Fixes, training, optimization |
+
+### 15.2. Detailed Breakdown
+
+#### Phase 1: Discovery & Planning (Weeks 1-2)
+
+**Week 1:**
+- Kickoff meeting
+  * Align на goals, audience, timeline
+  * Review ТЗ в деталях
+  * Discuss any open questions
+  * Assign responsibilities
+- Competitive analysis
+  * Review 5-10 competitor sites
+  * Identify best practices, gaps
+- Technical planning
+  * Confirm hosting solution
+  * Domain setup
+  * SSL procurement
+  * Staging environment setup
+
+**Week 2:**
+- Information Architecture
+  * Finalize site map
+  * Navigation structure
+  * URL structure
+- Wireframing
+  * Low-fidelity wireframes для:
+    - Homepage
+    - Solutions template
+    - Industry template
+    - Case Study template
+    - Blog post template
+    - Contact page
+  * Mobile wireframes
+- Review & approval
+  * Client review session
+  * Revisions (1 round)
+  * Final approval
+
+**Deliverables:**
+- ✅ Approved site map
+- ✅ Approved wireframes (desktop + mobile)
+- ✅ Project timeline finalized
+- ✅ Content outline approved
+
+#### Phase 2: Design (Weeks 2-4)
+
+**Week 2-3:**
+- Mood board & style tiles
+  * Color palette
+  * Typography samples
+  * UI element styles
+  * Image treatment examples
+- Homepage design (desktop)
+  * Hero section
+  * All homepage sections
+  * Footer
+- Review & revisions (Round 1)
+
+**Week 3-4:**
+- Homepage mobile design
+- Key page templates:
+  * Solutions page template
+  * Industry page template
+  * Case Study page template
+  * Blog post template
+  * Contact page
+- Review & revisions (Round 2)
+- Final design approval
+
+**Deliverables:**
+- ✅ Design style guide
+- ✅ Homepage mockup (desktop + mobile)
+- ✅ Page templates mockups
+- ✅ UI component library
+- ✅ All designs approved
+
+#### Phase 3: Content Creation (Weeks 3-5, parallel to design)
+
+**Week 3:**
+- Copywriting Phase 1
+  * Homepage copy
+  * Main navigation pages (About, Contact)
+  * Solutions pages outline detailed
+- Photography planning
+  * Shot list
+  * Schedule session
+- Video planning
+  * Script/storyboard
+  * Schedule production
+
+**Week 4:**
+- Copywriting Phase 2
+  * All Solutions pages
+  * All Industry pages
+  * Technology page
+- Photography session
+  * Shoot all необходимые photos
+- Video production
+  * Filming
+
+**Week 5:**
+- Copywriting Phase 3
+  * Case studies (3-5)
+  * Blog posts (5 initial)
+  * FAQ content
+- Photo editing & optimization
+- Video editing
+- Create/source animations (Lottie files)
+- Infographics design
+- Review & revisions
+- Final content approval
+
+**Deliverables:**
+- ✅ All website copy (Google Doc или final format)
+- ✅ Optimized photos (WebP + JPEG)
+- ✅ Videos (YouTube uploads)
+- ✅ Graphics, icons, animations
+- ✅ Lead magnet PDFs
+- ✅ Content approved
+
+#### Phase 4: Development (Weeks 4-7)
+
+**Week 4-5: Frontend Development**
+- WordPress installation & configuration
+  * Theme installation
+  * Plugins installation & setup
+  * Basic settings configuration
+- Homepage build
+  * Hero section с animations
+  * All homepage sections
+  * Responsive для all devices
+- Global elements
+  * Header/Navigation
+  * Footer
+  * 404 page
+  * Legal pages
+
+**Week 5-6: Template Development**
+- Solutions page template
+- Industry page template
+- Case Study template
+  * Listing page
+  * Single page
+- Blog template
+  * Listing page
+  * Single post
+  * Category archive
+- About page
+- Contact page
+  * Forms integration
+  * Map embed (если applicable)
+  * Calendly integration
+- Resources hub page
+
+**Week 6-7: Functionality & Integrations**
+- Custom Post Types (Solutions, Industries, Case Studies)
+- Advanced Custom Fields setup
+- Interactive elements:
+  * ROI Calculator
+  * Case Study filter
+  * Technology stack diagram (interactive)
+- Animations implementation:
+  * GSAP ScrollTrigger
+  * Lottie animations
+  * Three.js elements (если applicable)
+  * Particles background
+- Forms setup & testing
+  * Contact form
+  * Newsletter signup
+  * Download forms
+- Integrations:
+  * Email marketing platform
+  * CRM
+  * Analytics (GA4, GTM)
+  * Live chat widget
+  * Social media
+- Performance optimization
+  * Image optimization
+  * CSS/JS minification
+  * Caching setup
+  * CDN configuration
+
+**Week 7: Staging Site Complete**
+
+**Deliverables:**
+- ✅ Fully functional website (staging)
+- ✅ All templates built
+- ✅ All integrations working
+- ✅ Animations implemented
+- ✅ Forms functional
+
+#### Phase 5: Testing & QA (Week 7-8)
+
+**Week 7:**
+- Functionality testing
+  * All links working
+  * All forms submitting correctly
+  * All animations working smoothly
+  * Navigation working (desktop + mobile)
+  * Search functionality (если есть)
+- Cross-browser testing
+  * Chrome (desktop + mobile)
+  * Safari (desktop + mobile iOS)
+  * Firefox
+  * Edge
+  * Samsung Internet (optional, если UAE users)
+- Device testing
+  * Desktop (1920px, 1366px, 1024px)
+  * Tablet (iPad, Android)
+  * Mobile (iPhone, Android various sizes)
+- Integration testing
+  * Forms → Email/CRM
+  * Analytics tracking events
+  * Live chat loading
+  * Calendar booking
+  * Video embeds
+
+**Week 8:**
+- Performance testing
+  * Google Lighthouse (all pages)
+  * GTmetrix
+  * WebPageTest
+  * Core Web Vitals check
+  * Mobile performance
+- SEO audit
+  * Meta tags all pages
+  * Heading structure
+  * Image alt text
+  * Schema markup validation
+  * XML sitemap check
+  * Robots.txt
+  * Internal linking
+  * Mobile-friendliness
+- Security audit
+  * SSL configuration check
+  * Security headers
+  * Plugin vulnerability check
+  * File permissions
+  * Login security
+  * Backup system test
+- Accessibility testing
+  * WCAG 2.1 compliance (Level AA target)
+  * Keyboard navigation
+  * Screen reader compatibility
+  * Color contrast
+  * Form labels
+
+**Bug tracking & fixes:**
+- All issues logged (spreadsheet или project management tool)
+- Prioritized (Critical, High, Medium, Low)
+- Fixed в порядке приоритета
+- Re-test после fixes
+
+**Deliverables:**
+- ✅ QA report с all issues
+- ✅ All critical & high issues fixed
+- ✅ Performance optimized (90+ score)
+- ✅ SEO checklist complete
+- ✅ Security audit passed
+- ✅ Accessibility improvements implemented
+- ✅ Sign-off на testing
+
+#### Phase 6: Content Population (Week 8)
+
+**Parallel с QA, после templates готовы:**
+
+- Import/create all pages
+  * Homepage (уже должна быть)
+  * Solutions (4 pages)
+  * Industries (6 pages)
+  * Technology
+  * About
+  * Contact
+  * Resources hub
+  * FAQ
+  * Legal pages
+- Create all Case Studies (3-5)
+- Publish blog posts (5 initial)
+- Upload media library:
+  * All images correctly named, alt text
+  * Videos embedded
+  * PDFs uploaded
+- Internal linking pass
+  * Ensure all strategic internal links в place
+- Final proofreading
+  * Typos, grammar
+  * Broken links check
+  * Formatting consistency
+
+**Deliverables:**
+- ✅ All content published
+- ✅ All media uploaded
+- ✅ Internal linking complete
+- ✅ Final proofread done
+
+#### Phase 7: Final Review & Launch Prep (Week 8-9)
+
+**Week 8:**
+- Client review (staging site)
+  * Walk-through presentation
+  * Feedback collection
+  * Minor revisions (cosmetic, content tweaks)
+- Pre-launch checklist:
+  ✅ Favicon uploaded
+  ✅ Social media images (OG tags)
+  ✅ 404 page working
+  ✅ All forms tested end-to-end
+  ✅ Analytics tracking codes confirmed
+  ✅ Google Search Console setup
+  ✅ XML sitemap submitted
+  ✅ Backup system confirmed working
+  ✅ SSL certificate valid
+  ✅ Email delivery working (SMTP configured)
+  ✅ CDN active
+  ✅ Performance final check (90+ score)
+  ✅ Mobile final check
+  ✅ Security final check
+
+**Week 9: Launch**
+- Final backup (staging)
+- DNS preparation
+  * Update nameservers (or A/CNAME records)
+  * Lower TTL before switch (if changing DNS)
+- Go-live
+  * Migrate staging → production (or switch DNS)
+  * Verify все working на live URL
+  * Submit sitemap (production URL)
+- Post-launch smoke testing
+  * Homepage loads
+  * Key pages load
+  * Forms submit
+  * Analytics tracking
+- Launch announcement
+  * Blog post (optional)
+  * Social media posts
+  * Email to existing contacts (если есть)
+  * Update LinkedIn profile, etc.
+
+**Deliverables:**
+- ✅ Website live на production domain
+- ✅ All post-launch checks passed
+- ✅ Client sign-off
+- ✅ Launch announcement (если applicable)
+
+#### Phase 8: Post-Launch Support (Weeks 9-12)
+
+**Week 9-10:**
+- Monitor closely
+  * Traffic (GA4)
+  * Forms submissions
+  * Error logs
+  * Uptime
+  * Performance (any degradation?)
+- Fix any emergent issues
+  * Browser-specific bugs
+  * User-reported issues
+  * Performance bottlenecks
+- Client training
+  * WordPress admin walkthrough
+  * How to add/edit pages
+  * How to publish blog posts
+  * How to update team members
+  * How to manage forms submissions
+  * How to add case studies
+  * Basic troubleshooting
+
+**Week 10-12:**
+- Ongoing support
+  * Answer questions
+  * Minor adjustments
+  * Content assistance (если contracted)
+- Optimization
+  * Review analytics data
+  * A/B testing recommendations
+  * SEO improvements (based on Search Console data)
+- Documentation handoff
+  * Website maintenance guide
+  * Content update procedures
+  * Contact list (hosting, domain, support)
+  * Backup restoration guide
+  * Plugin update procedures
+
+**Deliverables:**
+- ✅ Training documentation
+- ✅ All post-launch issues resolved
+- ✅ Client comfortable с admin area
+- ✅ Ongoing support plan established
+- ✅ Project officially closed
+
+### 15.3. Milestones & Payments (suggested)
+
+**Payment Schedule:**
+
+| Milestone | Deliverable | Payment |
+|-----------|-------------|---------|
+| Project Start | Signed contract, ТЗ approved | 30% |
+| Design Approval | All designs approved | 20% |
+| Development Complete | Staging site functional | 30% |
+| Launch | Site live, training complete | 20% |
+
+**Alternative (for agencies):**
+- 50% upfront
+- 50% on launch
+
+### 15.4. Risks & Contingencies
+
+**Potential Risks:**
+
+1. **Content delays**
+   - Risk: Photos/copy not ready in time
+   - Mitigation: Start content early, use placeholders if necessary, parallel workstreams
+
+2. **Scope creep**
+   - Risk: Adding features not in original ТЗ
+   - Mitigation: Change request process, additional quotes for extra work
+
+3. **Third-party integration issues**
+   - Risk: API changes, service downtime
+   - Mitigation: Test early, have backup options, document dependencies
+
+4. **Performance issues**
+   - Risk: Site slow despite optimization
+   - Mitigation: Performance budget from start, regular testing, scalable hosting
+
+5. **Browser compatibility**
+   - Risk: Issues на specific browsers
+   - Mitigation: Test early and often, use modern standards
+
+6. **Client availability**
+   - Risk: Delays в feedback/approval
+   - Mitigation: Set clear expectations, scheduled review meetings, buffer time
+
+**Buffer Time:**
+- Add 1-2 weeks buffer для unexpected issues
+- Timeline shows 8-9 weeks, реалистично plan for 10-12 weeks
+
+---
+
+## 16. ТРЕБОВАНИЯ К ХОСТИНГУ
+
+### 16.1. Сервер Requirements
+
+**Минимальные требования:**
+- PHP: 8.1 или выше
+- MySQL: 8.0+ или MariaDB 10.6+
+- HTTPS support (SSL)
+- Apache 2.4+ (с mod_rewrite) или Nginx 1.20+
+- Memory: 256 MB PHP memory limit (512 MB recommended)
+- Disk space: 10 GB minimum (20 GB+ recommended с room для роста)
+
+**Рекомендуемые характеристики:**
+- Managed WordPress hosting
+- SSD storage
+- HTTP/2 support
+- PHP 8.2
+- Database на separate server (или managed database)
+- Automated backups included
+- Staging environment included
+- CDN integration
+- WordPress-specific caching
+
+### 16.2. Рекомендуемые хостинг провайдеры
+
+**Tier 1 (Premium, Managed WordPress):**
+
+**WP Engine**
+- Excellent performance
+- Managed WordPress специфично
+- Staging environments
+- Automated backups & security
+- 24/7 expert support
+- CDN included
+- Price: ~$30-100+/month (зависит от traffic)
+
+**Kinsta**
+- Google Cloud infrastructure
+- Very fast
+- Staging sites
+- Automated backups
+- Security features built-in
+- 24/7 support
+- Price: ~$35-100+/month
+
+**Tier 2 (Good Performance, Affordable):**
+
+**SiteGround**
+- WordPress optimized
+- Good performance
+- Decent support
+- Staging available (higher plans)
+- Free SSL, CDN
+- Price: ~$15-40/month
+
+**Cloudways**
+- Managed cloud hosting (DigitalOcean, AWS, Google Cloud)
+- Flexible, scalable
+- Good performance
+- Staging included
+- Price: ~$12-80+/month (pay as you grow)
+
+**Tier 3 (Budget, для начала если ограничен бюджет):**
+
+**Hostinger**
+- Affordable
+- Decent performance
+- WordPress optimized plans
+- Price: ~$3-10/month
+- Note: Может потребоваться upgrade при росте traffic
+
+### 16.3. Hosting Checklist
+
+**Must-Have Features:**
+- ✅ PHP 8.1+
+- ✅ MySQL 8.0+ / MariaDB 10.6+
+- ✅ Free SSL certificate (Let's Encrypt или included)
+- ✅ Daily automated backups
+- ✅ 99.9%+ uptime guarantee
+- ✅ Staging environment (или ability to create)
+- ✅ SSH access (для advanced management)
+- ✅ Git support (optional, для version control)
+- ✅ WP-CLI support
+- ✅ One-click WordPress install
+- ✅ Email accounts (или integration с email service)
+
+**Nice-to-Have:**
+- ✅ CDN included или easy integration
+- ✅ Redis/Memcached (object caching)
+- ✅ Malware scanning
+- ✅ DDoS protection
+- ✅ Automatic WordPress updates (managed)
+- ✅ Performance monitoring
+- ✅ Multiple PHP versions (ability to switch)
+
+### 16.4. Domain
+
+**Domain Registration:**
+- Register domain: **baztit.com** (primary)
+- Consider также:
+  * baztit.ae (UAE specific, optional)
+  * baztitrobotics.com (если .com недоступен)
+
+**Domain Registrar (рекомендации):**
+- Namecheap
+- Google Domains (теперь Squarespace Domains)
+- Cloudflare Registrar (at-cost pricing)
+- GoDaddy (avoid если возможно, aggressive upselling)
+
+**DNS Management:**
+- Use Cloudflare для DNS (free, fast, DDoS protection)
+- Или registrar's DNS (если надежный)
+
+**Email:**
+- Google Workspace (recommended, professional, $6/user/month)
+  * email@baztit.com
+  * Professional appearance
+  * Integration с Google services
+- Microsoft 365 (альтернатива, $6-12.50/user/month)
+- Zoho Mail (budget option, $1/user/month)
+- Avoid hosting's free email (часто ненадежный)
+
+### 16.5. CDN (Content Delivery Network)
+
+**Cloudflare (Recommended):**
+- Free tier very generous
+- Global CDN
+- DDoS protection
+- SSL (flexible или full)
+- Firewall rules
+- Analytics
+- Easy setup (change nameservers)
+
+**Alternatives:**
+- BunnyCDN (affordable, $1/month + bandwidth)
+- AWS CloudFront (scalable, pay-as-you-go)
+- StackPath (CDN + security)
+
+**Setup:**
+- Point domain nameservers to Cloudflare
+- Configure origin server
+- Enable CDN caching rules
+- Setup page rules (для WordPress admin, не cache)
+
+### 16.6. Monitoring & Uptime
+
+**Uptime Monitoring:**
+- UptimeRobot (free, check every 5 min)
+- Pingdom
+- StatusCake
+- Alerts: Email, SMS, Slack
+
+**Monitor:**
+- Homepage availability
+- Key pages (Contact, Solutions)
+- API endpoints (если applicable)
+- SSL certificate expiry
+
+**Goal: 99.9% uptime** (< 45 minutes downtime/month)
+
+### 16.7. Staging Environment
+
+**Requirements:**
+- Subdomain: staging.baztit.com или stage.baztit.com
+- Same setup as production (WordPress version, plugins)
+- Password protected (HTTP auth)
+- Noindex (prevent search engines)
+
+**Use for:**
+- Testing updates (plugins, themes, WordPress core)
+- Content preview before publishing
+- Major design changes
+- Client review
+
+**Workflow:**
+1. Make changes на staging
+2. Test thoroughly
+3. Client review & approve
+4. Deploy to production (carefully!)
+
+**Deployment:**
+- Manual (export/import)
+- Plugin (WP Migrate DB, All-in-One WP Migration)
+- Git (если version control setup)
+
+---
+
+## 17. ПОСЛЕПРОЕКТНАЯ ПОДДЕРЖКА
+
+### 17.1. Support Packages (рекомендуемые)
+
+**Package 1: Essential Support (Maintenance)**
+
+**Включает:**
+- WordPress core updates (monthly)
+- Plugin updates (weekly check, monthly update)
+- Theme updates (as needed)
+- Security monitoring
+- Uptime monitoring
+- Monthly backup verification
+- Monthly performance check
+- Priority email support (response within 24 hours)
+
+**Не включает:**
+- Content updates
+- Design changes
+- New features
+
+**Price:** ~$100-200/month
+
+**Package 2: Standard Support (Maintenance + Content)**
+
+**Включает всё из Essential, плюс:**
+- Content updates:
+  * 2-4 blog posts/month (if provided content)
+  * Page content updates (up to 5 hours/month)
+  * New case studies upload
+  * Team member updates
+- Image optimization
+- SEO basic maintenance (meta tags updates)
+- Monthly analytics report
+- Phone support (limited hours)
+
+**Price:** ~$300-500/month
+
+**Package 3: Premium Support (Full Service)**
+
+**Включает всё из Standard, плюс:**
+- Content creation:
+  * 4-6 blog posts/month (full service: research, writing, publishing)
+  * Social media content (LinkedIn posts)
+- SEO management:
+  * Keyword monitoring
+  * Content optimization
+  * Link building efforts
+- Conversion optimization:
+  * A/B testing recommendations
+  * Form optimization
+  * CTA improvements
+- Marketing support:
+  * Email campaign assistance
+  * Landing page creation
+- Dedicated account manager
+- Priority phone support
+
+**Price:** ~$1,000-2,000+/month
+
+### 17.2. Training
+
+**WordPress Admin Training (2-3 hours):**
+
+**Session 1: Basics (1-1.5 hours)**
+- Logging in, dashboard overview
+- Pages vs Posts
+- Adding/editing pages
+- Uploading images, documents
+- Using Elementor (basic editing)
+- Publishing vs saving draft
+
+**Session 2: Content Management (1-1.5 hours)**
+- Adding blog posts
+  * Categories, tags
+  * Featured images
+  * SEO fields (Yoast/Rank Math)
+- Adding case studies (custom post type)
+- Adding team members
+- Managing forms submissions
+- Updating contact info
+
+**Session 3: Advanced (optional, 1 hour)**
+- Menu management
+- Widget areas
+- Users & roles
+- Plugin management (basic)
+- Backup restoration
+
+**Delivery:**
+- Screen share (Zoom/Teams)
+- Recorded for future reference
+- PDF guide/checklist provided
+
+### 17.3. Documentation Handoff
+
+**Documents to Provide:**
+
+1. **Website Overview Document**
+   - Site structure
+   - Page templates used
+   - Custom post types
+   - Key plugins & їх purpose
+
+2. **Admin Guide**
+   - How to add/edit pages
+   - How to publish blog posts
+   - How to add case studies
+   - How to update team members
+   - How to manage forms
+
+3. **Technical Documentation**
+   - Hosting details (login, control panel)
+   - Domain registrar info
+   - Email configuration
+   - FTP/SSH credentials (secure)
+   - Database credentials
+   - Analytics access
+   - Third-party integrations (CRM, Email marketing, etc.)
+
+4. **Maintenance Guide**
+   - Update procedures (WordPress, plugins, themes)
+   - Backup procedures
+   - Security checklist
+   - Performance optimization tips
+   - Common troubleshooting
+
+5. **Backup & Recovery Guide**
+   - Where backups stored
+   - How to restore from backup
+   - Emergency contacts
+
+6. **Content Style Guide** (см. Content раздел)
+
+7. **Contact List**
+   - Web developer/agency contact
+   - Hosting support
+   - Domain support
+   - Email support
+   - Emergency contacts
+
+**Format:**
+- PDF (primary)
+- Google Docs (если client prefers editable)
+- Password-protected for sensitive info
+
+### 17.4. Ongoing Optimization
+
+**Month 1-3 Post-Launch:**
+- Monitor analytics closely
+- Identify high-performing pages
+- Identify high exit pages (optimize)
+- Track conversion rates
+- Adjust based on data
+
+**SEO Ongoing:**
+- Monitor keyword rankings (monthly)
+- Add content регулярно (blog posts)
+- Build backlinks
+- Update old content (refresh)
+- Track organic traffic growth
+
+**Performance Monitoring:**
+- Monthly Lighthouse checks
+- Address any performance degradation
+- Optimize new content
+
+**Security:**
+- Regular malware scans
+- Monitor failed login attempts
+- Keep everything updated
+- Review security logs
+
+**Conversion Optimization:**
+- A/B test CTA buttons
+- Test form lengths
+- Improve page load times
+- Heat map analysis (Hotjar/Clarity)
+- User session recordings
+
+### 17.5. Warranty Period
+
+**30-Day Warranty:**
+- Fix any bugs discovered in first 30 days (free)
+- Performance issues addressed
+- Browser compatibility fixes
+- Security vulnerabilities patched
+- Does NOT include:
+  * Design change requests
+  * New feature additions
+  * Content changes beyond fixes
+  * Issues caused by client modifications
+
+**After Warranty:**
+- Bug fixes: Charged hourly или monthly support package
+- Enhancements: Quoted separately
+
+### 17.6. Future Enhancements (Roadmap)
+
+**Phase 2 Features (3-6 months post-launch):**
+- Client portal (if applicable)
+- Advanced calculator tools
+- Interactive product configurator (like Vention)
+- Video testimonials section
+- Webinar integration
+- Partner/reseller portal
+- Multi-language support (Arabic)
+- Advanced filtering (solutions by industry, etc.)
+- Customer reviews/ratings система
+
+**Phase 3 Features (6-12 months):**
+- E-commerce functionality (if selling standard products)
+- Customer account system
+- Project tracking portal
+- Knowledge base/documentation center
+- Community forum
+- Mobile app (если makes sense)
+
+**Ongoing:**
+- Regular content additions (blog, case studies)
+- New case studies as projects complete
+- Industry pages expansion
+- Video content library
+- Webinar series
+
+---
+
+## 18. ПРИЛОЖЕНИЯ
+
+### 18.1. Glossary
+
+**Ключевые термины проекта:**
+
+- **Above the fold** - Часть страницы, видимая без скролла
+- **Alt text** - Alternative text для изображений (для accessibility и SEO)
+- **CDN** - Content Delivery Network, система распределенных серверов для быстрой доставки контента
+- **CMS** - Content Management System (WordPress)
+- **Core Web Vitals** - Ключевые метрики производительности (LCP, FID, CLS)
+- **CPT** - Custom Post Type (кастомный тип контента в WordPress)
+- **CTA** - Call-to-Action, призыв к действию
+- **Lazy Loading** - Отложенная загрузка изображений (при прокрутке)
+- **Responsive** - Адаптивный дизайн (для разных экранов)
+- **Schema Markup** - Структурированные данные для поисковых систем
+- **Staging** - Тестовая копия сайта
+- **UX** - User Experience, пользовательский опыт
+- **WAF** - Web Application Firewall
+- **WebP** - Современный формат изображений (лучше сжатие)
+
+### 18.2. Browser Support Matrix
+
+**Supported Browsers:**
+
+| Browser | Version | Market Share (approx) |
+|---------|---------|----------------------|
+| Chrome (Desktop) | Latest 2 versions | 65% |
+| Safari (Desktop) | Latest 2 versions | 10% |
+| Firefox | Latest 2 versions | 8% |
+| Edge | Latest 2 versions | 5% |
+| Chrome (Mobile) | Latest 2 versions | 40% |
+| Safari (iOS) | Latest 2 versions | 25% |
+| Samsung Internet | Latest version | 5% |
+
+**Not Supported:**
+- Internet Explorer (deprecated)
+- Legacy browsers (>2 years old)
+
+**Testing Priority:**
+1. Chrome (desktop + Android)
+2. Safari (desktop + iOS)
+3. Firefox
+4. Edge
+5. Samsung Internet (if relevant to UAE market)
+
+### 18.3. Accessibility Standards
+
+**Target: WCAG 2.1 Level AA**
+
+**Key Requirements:**
+- ✅ Color contrast ratio 4.5:1 (text) / 3:1 (large text, UI elements)
+- ✅ Keyboard navigation (all interactive elements)
+- ✅ Focus indicators visible
+- ✅ Skip to main content link
+- ✅ Form labels associated with inputs
+- ✅ Alt text для images
+- ✅ Headings hierarchy (no skipped levels)
+- ✅ Link purpose clear from context
+- ✅ Error identification и suggestions
+- ✅ No autoplay audio/video (или user control)
+- ✅ Resize text up to 200% без loss of functionality
+- ✅ Sufficient touch target size (min 44×44px)
+
+**Tools для проверки:**
+- WAVE (browser extension)
+- axe DevTools
+- Lighthouse accessibility audit
+- Screen reader testing (NVDA, JAWS, VoiceOver)
+
+### 18.4. Legal Compliance
+
+**GDPR (если EU visitors):**
+- ✅ Cookie consent banner
+- ✅ Privacy policy (comprehensive)
+- ✅ Data processing transparency
+- ✅ Right to access, delete data
+- ✅ Secure data storage
+
+**UAE Data Protection:**
+- Comply with UAE Federal Decree-Law No. 45 of 2021 (если applicable)
+- Secure handling личных данных
+- Clear consent mechanisms
+
+**Copyright:**
+- Все images licensed или original
+- Third-party content properly attributed
+- Fonts licensed (Google Fonts open source)
+
+### 18.5. Contact Information
+
+**Client:**
+- Name: Nick Shvedov
+- Company: Baztit Robotics
+- Email: [to be filled]
+- Phone: [to be filled]
+- LinkedIn: linkedin.com/in/volknick/
+
+**Project Stakeholders:**
+- Technical Lead: [name]
+- Content Manager: [name]
+- Designer: [name]
+- Developer: [name]
+- Project Manager: [name]
+
+**Service Providers:**
+- Domain Registrar: [to be determined]
+- Hosting: [to be determined]
+- Email: [to be determined]
+- CDN: Cloudflare (planned)
+- Analytics: Google Analytics 4
+- CRM: [to be determined]
+
+### 18.6. Resource Links
+
+**Design Inspiration:**
+- Korus Consulting: https://korusconsulting.ru
+- Vention: https://vention.io
+- Methods Machine Tools: https://www.methodsmachine.com
+- DBS Automation Examples: https://www.dbswebsite.com/blog/great-examples-of-automation-website-design/
+
+**Technical Resources:**
+- GSAP Documentation: https://greensock.com/docs/
+- Three.js Examples: https://threejs.org/examples/
+- Lottie Files: https://lottiefiles.com
+- WordPress Codex: https://codex.wordpress.org
+- Elementor Documentation: https://elementor.com/help/
+
+**SEO Tools:**
+- Google Search Console: https://search.google.com/search-console
+- Google Analytics: https://analytics.google.com
+- Ahrefs: https://ahrefs.com
+- SEMrush: https://www.semrush.com
+
+**Performance Tools:**
+- Google PageSpeed Insights: https://pagespeed.web.dev
+- GTmetrix: https://gtmetrix.com
+- WebPageTest: https://www.webpagetest.org
+
+**Accessibility:**
+- WCAG Guidelines: https://www.w3.org/WAI/WCAG21/quickref/
+- WAVE Tool: https://wave.webaim.org
+
+---
+
+## 19. SIGN-OFF & APPROVAL
+
+**This document constitutes the complete technical specification for the Baztit Robotics website project.**
+
+**Client Approval:**
+
+I have reviewed and approve this Technical Specification document and authorize the project team to proceed with the development based on these requirements.
+
+**Client Signature:** ___________________________
+
+**Name:** Nick Shvedov
+
+**Date:** ___________________________
+
+**Agency/Developer Approval:**
+
+We have reviewed this Technical Specification and commit to delivering the project according to these requirements within the agreed timeline and budget.
+
+**Signature:** ___________________________
+
+**Name:** ___________________________
+
+**Company:** ___________________________
+
+**Date:** ___________________________
+
+---
+
+**Project Code:** BAZT-WEB-001
+
+**Document Version:** 1.0
+
+**Last Updated:** 13 January 2026
+
+**Total Pages:** [автоматически при final PDF]
+
+---
+
+## CHANGELOG
+
+### Version 1.0 (13 January 2026)
+- Initial Technical Specification document created
+- All sections completed:
+  * Company background
+  * Goals & objectives
+  * Target audience
+  * Technical platform
+  * Site structure
+  * Design requirements
+  * Animations & interactions
+  * Functional requirements (all pages)
+  * Performance requirements
+  * SEO requirements
+  * Security
+  * Integrations
+  * Content requirements
+  * Development timeline
+  * Hosting requirements
+  * Post-launch support
+- Logo concepts generated
+- Ready for client review
+
+### Future Versions
+- [Changes будут logged here as ТЗ evolves]
+
+---
+
+**END OF TECHNICAL SPECIFICATION**
+
+---
+
+# NOTES FOR DEVELOPMENT TEAM
+
+## Priority Features (Must-Have для Launch)
+
+**Critical Path:**
+1. Homepage с hero animation (3D или video)
+2. Solutions pages (all 4)
+3. Contact page с working forms
+4. At least 2 case studies
+5. Mobile responsive всё
+6. Performance optimization (90+ score)
+7. Basic SEO (meta tags, sitemap)
+
+**Can Be Added Post-Launch (Phase 2):**
+- Advanced animations (если time constraint)
+- ROI Calculator (interactive)
+- Blog (can start с 3 posts minimum)
+- All 6 industry pages (start с 3 priority)
+- Video content (если production delays)
+
+## Development Tips
+
+**Performance First:**
+- Optimize images from the start
+- Lazy load by default
+- Test на mobile regularly
+- Monitor Lighthouse score weekly
+
+**Modular Approach:**
+- Use Elementor global widgets где возможно
+- Create reusable templates
+- Document custom code
+- Use child theme
+
+**Testing:**
+- Test forms end-to-end daily
+- Cross-browser test weekly
+- Mobile test на real devices
+- Analytics tracking verify early
+
+**Client Communication:**
+- Weekly progress updates
+- Demo staging site regularly
+- Get feedback early and often
+- Document all change requests
+
+---
+
+**Questions or Clarifications?**
+
+Contact: +375255092206 - Telegram and WhatsApp
+Email: nick.volk@baztit-robotics.org
+Phone: +971551055453

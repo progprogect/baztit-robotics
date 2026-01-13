@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="description" content="Contact Baztit Robotics - Get in touch with our engineering team for custom automation solutions"/>
+    <title>Contact Us - Baztit Robotics</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0a2461",
+                        "accent": "#FF6B35",
+                        "secondary-accent": "#3BCEAC",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0B1019",
+                        "card-dark": "#151b26",
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/main.css"/>
+    <link rel="stylesheet" href="../assets/css/components.css"/>
+    <link rel="stylesheet" href="../assets/css/utilities.css"/>
+    <link rel="stylesheet" href="../assets/css/animations.css"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-body">
+    <div class="relative min-h-screen flex flex-col w-full overflow-x-hidden">
+        
+        <!-- Header -->
+        <header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 bg-[#0a2461]/90 backdrop-blur-md border-b border-white/10">
+            <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8">
+                <div class="flex items-center gap-3">
+                    <a href="../index.html" class="flex items-center gap-3">
+                        <div class="flex size-10 items-center justify-center rounded bg-accent text-white">
+                            <span class="material-symbols-outlined text-[28px]">precision_manufacturing</span>
+                        </div>
+                        <h1 class="text-white text-xl font-display font-bold tracking-tight">Baztit Robotics</h1>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-10">
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="solutions/">Solutions</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="industries/">Industries</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="technology.html">Technology</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="case-studies/">Case Studies</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="resources.html">Resources</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="about.html">About</a>
+                    <a class="text-gray-300 hover:text-white text-sm font-medium transition-colors" href="contact.html">Contact</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a href="contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-10 px-6 text-white text-sm font-bold font-display tracking-wide uppercase">
+                        Request Quote
+                    </a>
+                </div>
+                <button class="mobile-menu-button md:hidden text-white" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <div class="mobile-menu hidden md:hidden fixed inset-0 z-50 bg-background-dark pt-20">
+                <nav class="flex flex-col gap-6 px-6 py-8">
+                    <a class="text-white text-lg font-medium transition-colors" href="solutions/">Solutions</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="industries/">Industries</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="technology.html">Technology</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="case-studies/">Case Studies</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="resources.html">Resources</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="about.html">About</a>
+                    <a class="text-white text-lg font-medium transition-colors" href="contact.html">Contact</a>
+                    <a href="contact.html" class="flex items-center justify-center rounded-sm bg-accent hover:bg-accent/90 transition-colors h-12 px-6 text-white text-base font-bold font-display tracking-wide uppercase mt-4">
+                        Request Quote
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="relative pt-32 pb-16 px-6 lg:px-8 bg-gradient-to-b from-background-dark to-background-dark/95">
+            <div class="max-w-7xl mx-auto text-center">
+                <h1 class="text-white font-display font-bold text-5xl lg:text-6xl leading-tight mb-6">
+                    Get in Touch
+                </h1>
+                <p class="text-gray-300 text-xl max-w-3xl mx-auto leading-relaxed">
+                    Contact our engineering team to discuss your automation requirements
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="py-24 px-6 lg:px-8 bg-white dark:bg-background-dark">
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div>
+                        <h2 class="text-slate-900 dark:text-white font-display font-bold text-3xl mb-6">Send us a Message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="company" class="form-label">Company Name</label>
+                                <input type="text" id="company" name="company" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <select id="subject" name="subject" class="form-select" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="quote">Request Quote</option>
+                                    <option value="consultation">Schedule Consultation</option>
+                                    <option value="support">Technical Support</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="6" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox" name="consent" required>
+                                    <span class="text-sm text-slate-600 dark:text-gray-400">I agree to the <a href="#" class="text-accent">Privacy Policy</a></span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div>
+                        <h2 class="text-slate-900 dark:text-white font-display font-bold text-3xl mb-6">Contact Information</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                                    <span class="material-symbols-outlined text-[24px]">mail</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-slate-900 dark:text-white font-semibold mb-1">Email</h3>
+                                    <a href="mailto:info@baztit.com" class="text-slate-600 dark:text-gray-400 hover:text-accent transition-colors">info@baztit.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                                    <span class="material-symbols-outlined text-[24px]">phone</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-slate-900 dark:text-white font-semibold mb-1">Phone</h3>
+                                    <a href="tel:+971-XXX-XXXX" class="text-slate-600 dark:text-gray-400 hover:text-accent transition-colors">+971-XXX-XXXX</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="flex size-12 items-center justify-center rounded bg-accent/10 text-accent">
+                                    <span class="material-symbols-outlined text-[24px]">location_on</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-slate-900 dark:text-white font-semibold mb-1">Location</h3>
+                                    <p class="text-slate-600 dark:text-gray-400">Dubai, UAE</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-background-dark border-t border-white/10 py-12 px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-3">
+                        <div class="flex size-8 items-center justify-center rounded bg-white/5 text-white">
+                            <span class="material-symbols-outlined text-[20px]">precision_manufacturing</span>
+                        </div>
+                        <span class="text-gray-400 text-sm">© 2026 Baztit Robotics. All rights reserved.</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/components/navigation.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
