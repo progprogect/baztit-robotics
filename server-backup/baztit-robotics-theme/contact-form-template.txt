@@ -1,0 +1,93 @@
+Contact Form 7 Template для Baztit Robotics
+
+Скопируйте этот код в Contact Form 7 при создании формы:
+
+---
+
+[text* your-name placeholder "Full Name *"]
+[email* your-email placeholder "Email Address *"]
+[tel your-phone placeholder "Phone Number"]
+[text your-company placeholder "Company Name"]
+[select* your-subject "General Inquiry" "Request Quote" "Schedule Consultation" "Technical Support" "Partnership Opportunity"]
+[textarea* your-message placeholder "Message *"]
+[checkbox* consent "I agree to the Privacy Policy and consent to being contacted."]
+[submit "Send Message"]
+
+---
+
+Настройки полей:
+
+1. Name (your-name):
+   - Тип: Text
+   - Обязательное поле: Да
+   - Placeholder: "Full Name *"
+
+2. Email (your-email):
+   - Тип: Email
+   - Обязательное поле: Да
+   - Placeholder: "Email Address *"
+
+3. Phone (your-phone):
+   - Тип: Tel
+   - Обязательное поле: Нет
+   - Placeholder: "Phone Number"
+
+4. Company (your-company):
+   - Тип: Text
+   - Обязательное поле: Нет
+   - Placeholder: "Company Name"
+
+5. Subject (your-subject):
+   - Тип: Select
+   - Обязательное поле: Да
+   - Варианты:
+     * General Inquiry
+     * Request Quote
+     * Schedule Consultation
+     * Technical Support
+     * Partnership Opportunity
+
+6. Message (your-message):
+   - Тип: Textarea
+   - Обязательное поле: Да
+   - Placeholder: "Message *"
+   - Строк: 6
+
+7. Consent (consent):
+   - Тип: Checkbox
+   - Обязательное поле: Да
+   - Текст: "I agree to the Privacy Policy and consent to being contacted."
+
+8. Submit:
+   - Текст кнопки: "Send Message"
+
+---
+
+Настройка Email уведомлений:
+
+Mail (1):
+- To: [your-email]
+- From: Baztit Robotics <noreply@baztit.com>
+- Subject: New Contact Form Submission from [your-name]
+- Message body:
+  From: [your-name]
+  Email: [your-email]
+  Phone: [your-phone]
+  Company: [your-company]
+  Subject: [your-subject]
+  
+  Message:
+  [your-message]
+
+Mail (2) - Auto-reply:
+- To: [your-email]
+- From: Baztit Robotics <info@baztit.com>
+- Subject: Thank you for contacting Baztit Robotics
+- Message body:
+  Dear [your-name],
+  
+  Thank you for contacting Baztit Robotics. We have received your message and will get back to you within 24 hours.
+  
+  Best regards,
+  Baztit Robotics Team
+

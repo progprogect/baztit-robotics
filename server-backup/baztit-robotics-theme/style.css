@@ -1,0 +1,43 @@
+/*
+Theme Name: Baztit Robotics
+Theme URI: https://baztit.com
+Author: Baztit Robotics
+Author URI: https://baztit.com
+Description: Custom WordPress theme for Baztit Robotics - Industrial Automation Solutions. Built with modern design principles, SEO optimization, and full content management capabilities.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 7.4
+License: Proprietary
+License URI: https://baztit.com
+Text Domain: baztit-robotics
+Tags: industrial, robotics, automation, business, custom-menu, featured-images, threaded-comments, translation-ready
+
+Baztit Robotics WordPress Theme
+Copyright 2026 Baztit Robotics
+*/
+
+/* 
+ * This file contains only the theme header information.
+ * All styles are located in assets/css/ directory:
+ * - main.css
+ * - components.css
+ * - utilities.css
+ * - animations.css
+ */
+
+/* Override WordPress default styles */
+.wp-block-library,
+.wp-block-library-theme,
+.classic-theme-styles,
+.global-styles {
+	display: none !important;
+}
+
+/* Ensure our styles take precedence */
+body {
+	font-family: "Inter", sans-serif !important;
+	-webkit-font-smoothing: antialiased !important;
+	-moz-osx-font-smoothing: grayscale !important;
+}
+
